@@ -1,0 +1,2472 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Trắc Nghiệm Pháp Luật Đại Cương</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tone.js cho hiệu ứng âm thanh -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- MathJax cấu hình hiển thị công thức chuẩn LaTeX -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' },
+            startup: {
+                typeset: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+    <style>
+        :root {
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 0;
+            height: 100dvh;
+            overflow: hidden;
+            overscroll-behavior: none;
+        }
+
+        /* Ẩn thanh cuộn nhưng vẫn cho phép cuộn mượt */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Chống tràn công thức MathJax trên màn hình 390px */
+        mjx-container {
+            max-width: 100% !important;
+            overflow-x: auto !important;
+            overflow-y: hidden !important;
+            display: inline-grid !important;
+            vertical-align: middle;
+        }
+        mjx-container[display="true"] {
+            display: block !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* SVG minh họa chuẩn kích thước mobile */
+        .diagram-container svg {
+            max-width: 100%;
+            max-height: 160px;
+            width: auto;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+        }
+
+        /* Tối ưu vùng an toàn iPhone 13 (390x844) */
+        .app-header {
+            padding-top: calc(6px + var(--safe-top));
+        }
+
+        .app-footer {
+            padding-bottom: calc(8px + var(--safe-bottom));
+        }
+
+        /* Animation nhẹ cho giải thích và nút */
+        @keyframes fadeInSlide {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-explain {
+            animation: fadeInSlide 0.22s ease-out forwards;
+        }
+
+        /* Tùy chỉnh nút đáp án ngón cái */
+        .option-btn {
+            min-height: 50px;
+            transition: transform 0.08s ease, background-color 0.15s ease, border-color 0.15s ease;
+        }
+        .option-btn:active {
+            transform: scale(0.985);
+        }
+    </style>
+</head>
+<body class="flex flex-col h-[100dvh] w-full max-w-2xl mx-auto bg-slate-50 shadow-xl border-x border-slate-200/80">
+
+    <!-- ==================== COMPACT HEADER (< 145px trên iPhone 13) ==================== -->
+    <header class="app-header bg-white border-b border-slate-200 shrink-0 z-20 px-3 pb-1.5">
+        <!-- Dòng 1: Tiêu đề gọn + Điểm số / Trạng thái + Âm thanh (Cao ~34px) -->
+        <div class="flex items-center justify-between h-8 mb-1">
+            <div class="flex items-center gap-1.5 min-w-0">
+                <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-indigo-600 text-white font-bold text-xs shrink-0">⚖️</span>
+                <h1 class="text-[14px] font-extrabold text-slate-800 tracking-tight truncate">Pháp Luật Đại Cương</h1>
+                <span id="mode-badge" class="text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 shrink-0">Ôn tập</span>
+            </div>
+
+            <div class="flex items-center gap-1.5 shrink-0">
+                <!-- Hiển thị điểm realtime -->
+                <div id="score-pill" class="flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-800 px-2 py-0.5 rounded-lg text-[11px] font-bold">
+                    <span id="score-label">Đúng:</span>
+                    <span id="score-value">0/0</span>
+                </div>
+                <!-- Nút bật/tắt âm thanh -->
+                <button id="btn-sound" onclick="toggleSound()" title="Bật/Tắt âm thanh" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-700 transition">
+                    <span id="sound-icon" class="text-sm">🔊</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dòng 2: Thanh công cụ chức năng cuộn ngang mượt mà (Cao ~32px) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 mb-1.5 whitespace-nowrap">
+            <button id="btn-mock" onclick="handleMockExamBtn()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-indigo-600 text-white shadow-xs active:scale-95 transition shrink-0">
+                <span>📝</span> <span id="mock-btn-text">Tạo đề</span>
+            </button>
+            <button id="btn-exit-mock" onclick="exitMockExam()" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-700 text-white active:scale-95 transition shrink-0">
+                <span>🚪</span> <span>Thoát đề</span>
+            </button>
+            <button id="btn-autonext" onclick="toggleAutoNext()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 active:scale-95 transition shrink-0">
+                <span>⚡</span> <span>Tự qua câu</span>
+            </button>
+            <button id="btn-suddendeath" onclick="toggleSuddenDeath()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 active:scale-95 transition shrink-0">
+                <span>💀</span> <span>Cực đoan</span>
+            </button>
+            <button id="btn-shuffle" onclick="shufflePart1Options()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 active:scale-95 transition shrink-0">
+                <span>🔀</span> <span>Xáo đáp án</span>
+            </button>
+            <button onclick="confirmResetProgress()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-rose-50 text-rose-600 border border-rose-200 active:scale-95 transition shrink-0">
+                <span>↺</span> <span>Làm lại</span>
+            </button>
+        </div>
+
+        <!-- Dòng 3: Tab chọn Phần I / Phần II / Phần III (Cao ~32px) -->
+        <div class="grid grid-cols-3 gap-1.5 bg-slate-100 p-0.5 rounded-xl">
+            <button id="tab-part-1" onclick="switchPart(1)" class="py-1 px-2 rounded-lg text-[11.5px] font-bold transition text-center truncate bg-white text-indigo-700 shadow-xs">
+                Phần I (<span id="count-p1">0</span>)
+            </button>
+            <button id="tab-part-2" onclick="switchPart(2)" class="py-1 px-2 rounded-lg text-[11.5px] font-bold transition text-center truncate text-slate-600 hover:text-slate-900">
+                Phần II (<span id="count-p2">0</span>)
+            </button>
+            <button id="tab-part-3" onclick="switchPart(3)" class="py-1 px-2 rounded-lg text-[11.5px] font-bold transition text-center truncate text-slate-600 hover:text-slate-900">
+                Phần III (<span id="count-p3">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== THANH DANH SÁCH SỐ CÂU HỎI 1 HÀNG (34x34px) ==================== -->
+    <div class="bg-white/95 border-b border-slate-200 px-2.5 py-1.5 shrink-0">
+        <div id="question-strip" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth">
+            <!-- Các ô số 34x34px được render bằng JS -->
+        </div>
+    </div>
+
+    <!-- ==================== VÙNG TRUNG TÂM: ĐỀ BÀI + ĐÁP ÁN + GIẢI THÍCH ==================== -->
+    <main id="main-scroll" class="flex-1 overflow-y-auto px-3 py-2.5 space-y-3">
+        <!-- Thẻ thông tin câu hỏi -->
+        <div class="bg-white rounded-2xl p-3.5 shadow-xs border border-slate-200/90">
+            <div class="flex items-center justify-between gap-2 mb-2">
+                <span id="q-tag" class="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700">
+                    Câu 1 • Phần I
+                </span>
+                <span id="q-topic" class="text-[11px] font-medium text-slate-500 truncate max-w-[60%]">
+                    Lý luận Nhà nước & Pháp luật
+                </span>
+            </div>
+
+            <!-- Nội dung câu hỏi: Cỡ 15px, line-height 1.5 -->
+            <div id="q-text" class="text-[15px] leading-[1.5] font-semibold text-slate-900 break-words">
+                Đang tải câu hỏi...
+            </div>
+
+            <!-- Khung đồ thị / sơ đồ minh họa SVG (nếu có) -->
+            <div id="q-svg" class="diagram-container hidden mt-3 p-2 bg-slate-50 rounded-xl border border-slate-200/80">
+            </div>
+        </div>
+
+        <!-- Vùng tương tác trả lời (Thay đổi theo Phần I, II, III) -->
+        <div id="answer-area" class="space-y-2.5">
+            <!-- Render bằng JS -->
+        </div>
+
+        <!-- Khung giải thích chi tiết (Hiển thị ngay sau khi chấm) -->
+        <div id="explanation-box" class="hidden animate-explain rounded-2xl p-3.5 border shadow-xs">
+            <div class="flex items-center gap-2 mb-1.5">
+                <span id="exp-icon" class="text-base">💡</span>
+                <h3 id="exp-title" class="text-[13.5px] font-extrabold">Giải thích chi tiết</h3>
+            </div>
+            <div id="exp-content" class="text-[13.5px] leading-[1.55] text-slate-700 space-y-1.5">
+            </div>
+        </div>
+
+        <!-- Khoảng đệm cuối để không bị che bởi thanh điều hướng đáy -->
+        <div class="h-4"></div>
+    </main>
+
+    <!-- ==================== THANH ĐIỀU HƯỚNG ĐÁY SIÊU MẢNH ==================== -->
+    <footer class="app-footer bg-white border-t border-slate-200 px-3 pt-2 shrink-0 z-20">
+        <div class="flex items-center justify-between gap-2">
+            <button id="btn-prev" onclick="prevQuestion()" class="flex-1 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 font-bold text-[13px] flex items-center justify-center gap-1 transition disabled:opacity-40 disabled:pointer-events-none">
+                <span>←</span> <span>Trước</span>
+            </button>
+
+            <div class="px-3 h-10 rounded-xl bg-slate-50 border border-slate-200 flex flex-col items-center justify-center min-w-[84px]">
+                <span id="footer-pos" class="text-[12.5px] font-extrabold text-slate-800 leading-tight">1 / 60</span>
+                <span id="footer-part-name" class="text-[10px] font-medium text-slate-500 leading-tight">Phần I</span>
+            </div>
+
+            <button id="btn-next" onclick="nextQuestion()" class="flex-1 h-10 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white font-bold text-[13px] flex items-center justify-center gap-1 shadow-xs transition disabled:opacity-40 disabled:pointer-events-none">
+                <span>Câu tiếp theo</span> <span>→</span>
+            </button>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL THÔNG BÁO (SUDDEN DEATH / XÁC NHẬN / KẾT QUẢ) ==================== -->
+    <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-5 shadow-2xl border border-slate-100 animate-explain space-y-3.5 max-h-[85dvh] flex flex-col">
+            <div class="flex items-center gap-2.5 shrink-0">
+                <div id="modal-badge" class="w-10 h-10 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl font-bold shrink-0">
+                    💀
+                </div>
+                <div>
+                    <h2 id="modal-title" class="text-[16px] font-extrabold text-slate-900 leading-snug">Chế độ Cực đoan!</h2>
+                    <p id="modal-subtitle" class="text-[12px] text-slate-500">Bạn đã trả lời sai câu hỏi này</p>
+                </div>
+            </div>
+
+            <div id="modal-body" class="text-[13.5px] leading-[1.55] text-slate-700 overflow-y-auto bg-slate-50 p-3 rounded-2xl border border-slate-200/80 space-y-2">
+            </div>
+
+            <div id="modal-actions" class="flex items-center gap-2 pt-1 shrink-0">
+                <!-- Nút hành động render bằng JS -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+    /**
+     * =========================================================================
+     * 1. KHO SƠ ĐỒ MINH HỌA SVG SẮC NÉT (MAX-HEIGHT 160PX, RESPONSIVE)
+     * =========================================================================
+     */
+    const SVG_DIAGRAMS = {
+        // Sơ đồ 1: Cơ cấu 3 bộ phận của Quy phạm pháp luật
+        qppl_structure: `
+        <svg viewBox="0 0 360 130" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="6" width="350" height="28" rx="8" fill="#4f46e5"/>
+            <text x="180" y="24" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">CƠ CẤU QUY PHẠM PHÁP LUẬT (3 BỘ PHẬN)</text>
+            
+            <!-- Giả định -->
+            <rect x="8" y="46" width="108" height="76" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+            <text x="62" y="66" fill="#3730a3" font-size="11.5" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">1. GIẢ ĐỊNH</text>
+            <text x="62" y="84" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">Ai? Khi nào?</text>
+            <text x="62" y="98" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">Điều kiện, hoàn</text>
+            <text x="62" y="111" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">cảnh tác động</text>
+
+            <path d="M118 84 L125 84" stroke="#6366f1" stroke-width="2" marker-end="url(#arrow)"/>
+
+            <!-- Quy định -->
+            <rect x="126" y="46" width="108" height="76" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+            <text x="180" y="66" fill="#065f46" font-size="11.5" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">2. QUY ĐỊNH</text>
+            <text x="180" y="84" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">Mệnh lệnh NN:</text>
+            <text x="180" y="98" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">Được làm gì / Phải</text>
+            <text x="180" y="111" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">làm gì / Cấm làm</text>
+
+            <!-- Chế tài -->
+            <rect x="244" y="46" width="108" height="76" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.5"/>
+            <text x="298" y="66" fill="#9f1239" font-size="11.5" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">3. CHẾ TÀI</text>
+            <text x="298" y="84" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">Hậu quả bất lợi</text>
+            <text x="298" y="98" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">nếu vi phạm</text>
+            <text x="298" y="111" fill="#475569" font-size="9.5" text-anchor="middle" font-family="Inter, sans-serif">(Biện pháp cưỡng chế)</text>
+        </svg>`,
+
+        // Sơ đồ 2: Tháp hiệu lực văn bản quy phạm pháp luật Việt Nam
+        legal_hierarchy: `
+        <svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="180,8 125,38 235,38" fill="#dc2626"/>
+            <text x="180" y="31" fill="#fff" font-size="10.5" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">HIẾN PHÁP</text>
+            
+            <polygon points="120,42 240,42 265,72 95,72" fill="#ea580c"/>
+            <text x="180" y="61" fill="#fff" font-size="10.5" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">BỘ LUẬT, LUẬT, NGHỊ QUYẾT QH</text>
+            
+            <polygon points="90,76 270,76 298,108 62,108" fill="#2563eb"/>
+            <text x="180" y="96" fill="#fff" font-size="10" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">PHÁP LỆNH UBTVQH • LỆNH CTN • NGHỊ ĐỊNH CP</text>
+            
+            <polygon points="57,112 303,112 335,144 25,144" fill="#0d9488"/>
+            <text x="180" y="132" fill="#fff" font-size="10" font-weight="700" text-anchor="middle" font-family="Inter, sans-serif">QUYẾT ĐỊNH TTg • THÔNG TƯ BỘ TRƯỞNG • NQ HĐND</text>
+        </svg>`,
+
+        // Sơ đồ 3: Bộ máy Nhà nước CHXHCN Việt Nam
+        state_apparatus: `
+        <svg viewBox="0 0 360 145" xmlns="http://www.w3.org/2000/svg">
+            <rect x="115" y="4" width="130" height="28" rx="7" fill="#b91c1c"/>
+            <text x="180" y="22" fill="#fff" font-size="11" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">QUỐC HỘI (Lập hiến, Lập pháp)</text>
+            
+            <line x1="180" y1="32" x2="180" y2="48" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="45" y1="48" x2="315" y2="48" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="45" y1="48" x2="45" y2="60" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="135" y1="48" x2="135" y2="60" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="225" y1="48" x2="225" y2="60" stroke="#64748b" stroke-width="1.5"/>
+            <line x1="315" y1="48" x2="315" y2="60" stroke="#64748b" stroke-width="1.5"/>
+
+            <rect x="6" y="60" width="78" height="44" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+            <text x="45" y="79" fill="#92400e" font-size="9.5" font-weight="800" text-anchor="middle">CHỦ TỊCH</text>
+            <text x="45" y="92" fill="#92400e" font-size="9.5" font-weight="800" text-anchor="middle">NƯỚC</text>
+
+            <rect x="92" y="60" width="86" height="44" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+            <text x="135" y="79" fill="#1e40af" font-size="9.5" font-weight="800" text-anchor="middle">CHÍNH PHỦ</text>
+            <text x="135" y="92" fill="#1e3a8a" font-size="8.5" text-anchor="middle">(Hành pháp)</text>
+
+            <rect x="184" y="60" width="82" height="44" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+            <text x="225" y="79" fill="#166534" font-size="9.5" font-weight="800" text-anchor="middle">TAND TỐI CAO</text>
+            <text x="225" y="92" fill="#14532d" font-size="8.5" text-anchor="middle">(Xét xử)</text>
+
+            <rect x="272" y="60" width="82" height="44" rx="7" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.3"/>
+            <text x="313" y="79" fill="#6b21a8" font-size="9.5" font-weight="800" text-anchor="middle">VKSND TC</text>
+            <text x="313" y="92" fill="#581c87" font-size="8.5" text-anchor="middle">(Công tố)</text>
+
+            <rect x="40" y="114" width="280" height="24" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+            <text x="180" y="130" fill="#334155" font-size="9.5" font-weight="700" text-anchor="middle">Chính quyền địa phương 3 cấp: Tỉnh • Huyện • Xã (HĐND &amp; UBND)</text>
+        </svg>`,
+
+        // Sơ đồ 4: Phân loại 4 loại tội phạm & Khung hình phạt cao nhất (BLHS)
+        crime_classification: `
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg">
+            <text x="180" y="16" fill="#0f172a" font-size="11" font-weight="800" text-anchor="middle" font-family="Inter, sans-serif">PHÂN LOẠI TỘI PHẠM &amp; KHUNG HÌNH PHẠT TỐI ĐA</text>
+            
+            <rect x="8" y="28" width="80" height="98" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+            <text x="48" y="46" fill="#065f46" font-size="9.5" font-weight="800" text-anchor="middle">ÍT NGHIÊM</text>
+            <text x="48" y="58" fill="#065f46" font-size="9.5" font-weight="800" text-anchor="middle">TRỌNG</text>
+            <line x1="18" y1="66" x2="78" y2="66" stroke="#a7f3d0"/>
+            <text x="48" y="83" fill="#047857" font-size="11" font-weight="800" text-anchor="middle">≤ 3 năm</text>
+            <text x="48" y="102" fill="#475569" font-size="8.5" text-anchor="middle">Thời hiệu:</text>
+            <text x="48" y="114" fill="#0f172a" font-size="9.5" font-weight="700" text-anchor="middle">5 năm</text>
+
+            <rect x="96" y="28" width="80" height="98" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+            <text x="136" y="46" fill="#1e40af" font-size="9.5" font-weight="800" text-anchor="middle">NGHIÊM</text>
+            <text x="136" y="58" fill="#1e40af" font-size="9.5" font-weight="800" text-anchor="middle">TRỌNG</text>
+            <line x1="106" y1="66" x2="166" y2="66" stroke="#bfdbfe"/>
+            <text x="136" y="83" fill="#1d4ed8" font-size="11" font-weight="800" text-anchor="middle">&gt;3 đến 7 năm</text>
+            <text x="136" y="102" fill="#475569" font-size="8.5" text-anchor="middle">Thời hiệu:</text>
+            <text x="136" y="114" fill="#0f172a" font-size="9.5" font-weight="700" text-anchor="middle">10 năm</text>
+
+            <rect x="184" y="28" width="80" height="98" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.4"/>
+            <text x="224" y="46" fill="#92400e" font-size="9.5" font-weight="800" text-anchor="middle">RẤT NGHIÊM</text>
+            <text x="224" y="58" fill="#92400e" font-size="9.5" font-weight="800" text-anchor="middle">TRỌNG</text>
+            <line x1="194" y1="66" x2="254" y2="66" stroke="#fde68a"/>
+            <text x="224" y="83" fill="#b45309" font-size="11" font-weight="800" text-anchor="middle">&gt;7 đến 15 năm</text>
+            <text x="224" y="102" fill="#475569" font-size="8.5" text-anchor="middle">Thời hiệu:</text>
+            <text x="224" y="114" fill="#0f172a" font-size="9.5" font-weight="700" text-anchor="middle">15 năm</text>
+
+            <rect x="272" y="28" width="80" height="98" rx="8" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.4"/>
+            <text x="312" y="46" fill="#9f1239" font-size="9.5" font-weight="800" text-anchor="middle">ĐẶC BIỆT</text>
+            <text x="312" y="58" fill="#9f1239" font-size="9.5" font-weight="800" text-anchor="middle">NGHIÊM TRỌNG</text>
+            <line x1="282" y1="66" x2="342" y2="66" stroke="#fecdd3"/>
+            <text x="312" y="83" fill="#be123c" font-size="10" font-weight="800" text-anchor="middle">&gt;15 năm / Chung thân</text>
+            <text x="312" y="102" fill="#475569" font-size="8.5" text-anchor="middle">Thời hiệu:</text>
+            <text x="312" y="114" fill="#0f172a" font-size="9.5" font-weight="700" text-anchor="middle">20 năm</text>
+        </svg>`,
+
+        // Sơ đồ 5: Trình tự tố tụng hình sự
+        criminal_procedure: `
+        <svg viewBox="0 0 360 95" xmlns="http://www.w3.org/2000/svg">
+            <text x="180" y="16" fill="#0f172a" font-size="11" font-weight="800" text-anchor="middle">4 GIAI ĐOẠN TỐ TỤNG HÌNH SỰ CƠ BẢN</text>
+            
+            <rect x="6" y="30" width="76" height="52" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.4"/>
+            <text x="44" y="53" fill="#312e81" font-size="10.5" font-weight="800" text-anchor="middle">1. KHỞI TỐ</text>
+            <text x="44" y="68" fill="#4338ca" font-size="8.5" text-anchor="middle">Vụ án / Bị can</text>
+
+            <text x="88" y="60" fill="#4f46e5" font-size="14" font-weight="800" text-anchor="middle">→</text>
+
+            <rect x="96" y="30" width="76" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+            <text x="134" y="53" fill="#1e3a8a" font-size="10.5" font-weight="800" text-anchor="middle">2. ĐIỀU TRA</text>
+            <text x="134" y="68" fill="#1d4ed8" font-size="8.5" text-anchor="middle">Kết luận ĐT</text>
+
+            <text x="178" y="60" fill="#2563eb" font-size="14" font-weight="800" text-anchor="middle">→</text>
+
+            <rect x="186" y="30" width="76" height="52" rx="8" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.4"/>
+            <text x="224" y="53" fill="#581c87" font-size="10.5" font-weight="800" text-anchor="middle">3. TRUY TỐ</text>
+            <text x="224" y="68" fill="#7e22ce" font-size="8.5" text-anchor="middle">Cáo trạng VKS</text>
+
+            <text x="268" y="60" fill="#9333ea" font-size="14" font-weight="800" text-anchor="middle">→</text>
+
+            <rect x="276" y="30" width="78" height="52" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.4"/>
+            <text x="315" y="53" fill="#881337" font-size="10.5" font-weight="800" text-anchor="middle">4. XÉT XỬ</text>
+            <text x="315" y="68" fill="#be123c" font-size="8.5" text-anchor="middle">Tòa án (Bị cáo)</text>
+        </svg>`
+    };
+
+    /**
+     * =========================================================================
+     * 2. NGÂN HÀNG CÂU HỎI ĐẦY ĐỦ 3 PHẦN (TRÍCH XUẤT CHUẨN TỪ 450 CÂU PDF)
+     * =========================================================================
+     */
+    const QUESTION_BANK = {
+        // PHẦN I: 72 CÂU TRẮC NGHIỆM NHIỀU LỰA CHỌN (BAO PHỦ ĐỦ 8 CHƯƠNG TỪ CÂU 1 - 450 PDF)
+        part1: [
+            {
+                id: "P1-01",
+                pdfNum: 1,
+                topic: "Nguồn gốc & Bản chất Nhà nước",
+                text: "Các học thuyết, quan điểm về Nhà nước có mục tiêu:",
+                options: [
+                    "Lý giải sự ra đời, tồn tại và phát triển của Nhà nước.",
+                    "Lý giải sự phát triển của xã hội.",
+                    "Lý giải thuyết khoa học về Nhà nước.",
+                    "Bảo vệ Nhà nước của giai cấp thống trị."
+                ],
+                correct: 0,
+                explain: "Theo lý luận chung về Nhà nước và Pháp luật (Câu 1 PDF), các học thuyết về Nhà nước ra đời nhằm mục tiêu giải thích nguồn gốc ra đời, bản chất tồn tại và quy luật phát triển của Nhà nước trong lịch sử."
+            },
+            {
+                id: "P1-02",
+                pdfNum: 2,
+                topic: "Học thuyết về Nhà nước",
+                text: "Quan điểm nào cho rằng Nhà nước được tổ chức như một gia đình:",
+                options: [
+                    "Học thuyết thần quyền.",
+                    "Học thuyết gia trưởng.",
+                    "Học thuyết khế ước xã hội.",
+                    "Học thuyết Mác - Lênin."
+                ],
+                correct: 1,
+                explain: "Học thuyết gia trưởng cho rằng Nhà nước xuất hiện từ sự phát triển của gia đình, quyền lực nhà nước về bản chất giống như quyền lực của người gia trưởng đối với các thành viên trong gia đình."
+            },
+            {
+                id: "P1-03",
+                pdfNum: 3,
+                topic: "Học thuyết về Nhà nước",
+                text: "Học thuyết khẳng định Nhà nước được hình thành bởi đấng tối cao:",
+                options: [
+                    "Học thuyết thần quyền.",
+                    "Học thuyết gia trưởng.",
+                    "Học thuyết khế ước xã hội.",
+                    "Học thuyết Mác - Lênin."
+                ],
+                correct: 0,
+                explain: "Học thuyết thần quyền (Thuyết thần học) giải thích rằng Thượng đế là người sắp đặt trật tự xã hội, tạo ra Nhà nước để bảo vệ trật tự chung, quyền lực nhà nước là vĩnh cửu và bất biến."
+            },
+            {
+                id: "P1-04",
+                pdfNum: 5,
+                topic: "Đặc trưng của Nhà nước",
+                text: "Đây không phải đặc trưng của Nhà nước:",
+                options: [
+                    "Nhà nước thiết lập quyền lực công cộng đặc biệt.",
+                    "Nhà nước có chủ quyền quốc gia.",
+                    "Nhà nước phân chia dân cư theo tôn giáo.",
+                    "Nhà nước ban hành pháp luật và quản lý xã hội bằng pháp luật."
+                ],
+                correct: 2,
+                explain: "Nhà nước phân chia dân cư theo đơn vị hành chính lãnh thổ (tỉnh, huyện, xã...) chứ KHÔNG phân chia dân cư theo tôn giáo, huyết thống hay nghề nghiệp."
+            },
+            {
+                id: "P1-05",
+                pdfNum: 6,
+                topic: "Học thuyết Mác - Lênin",
+                text: "Nguyên nhân xuất hiện của Nhà nước theo quan điểm Mác - Lênin là:",
+                options: [
+                    "Sự hình thành và phát triển của tư hữu (và mâu thuẫn giai cấp đối kháng).",
+                    "Kinh tế phát triển, dẫn đến xã hội thay đổi.",
+                    "Sự phát triển của sản xuất và hình thành giai cấp.",
+                    "Sự hình thành chế độ tư hữu và đấu tranh giai cấp."
+                ],
+                correct: 0,
+                explain: "Theo đáp án chuẩn trong ngân hàng đề (Câu 6 PDF): Sự xuất hiện chế độ tư hữu làm xã hội phân hóa thành các giai cấp đối kháng, dẫn đến sự ra đời của Nhà nước để điều hòa và giữ trật tự xã hội."
+            },
+            {
+                id: "P1-06",
+                pdfNum: 7,
+                topic: "Bản chất Nhà nước",
+                text: "Nội dung bản chất của Nhà nước bao gồm:",
+                options: [
+                    "Tính giai cấp của Nhà nước.",
+                    "Tính xã hội của Nhà nước.",
+                    "Tính giai cấp và tính xã hội của Nhà nước.",
+                    "Sự tương tác giữa tính giai cấp và tính xã hội."
+                ],
+                correct: 2,
+                explain: "Bản chất của bất kỳ Nhà nước nào cũng là sự thống nhất biện chứng của hai thuộc tính cơ bản: Tính giai cấp (bảo vệ lợi ích giai cấp thống trị) và Tính xã hội (giải quyết các vấn đề chung của cộng đồng)."
+            },
+            {
+                id: "P1-07",
+                pdfNum: 11,
+                topic: "Bộ máy Nhà nước CHXHCN Việt Nam",
+                text: "Tòa án nhân dân có chức năng:",
+                svg: "state_apparatus",
+                options: [
+                    "Thực hành quyền công tố.",
+                    "Chức năng xét xử.",
+                    "Chức năng lập pháp, hành pháp và tư pháp.",
+                    "Chức năng hành pháp."
+                ],
+                correct: 1,
+                explain: "Theo Điều 102 Hiến pháp 2013: Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp."
+            },
+            {
+                id: "P1-08",
+                pdfNum: 13,
+                topic: "Bộ máy Nhà nước CHXHCN Việt Nam",
+                text: "Quốc hội Việt Nam có chức năng:",
+                options: [
+                    "Lập hiến, lập pháp.",
+                    "Quyết định các vấn đề quan trọng của đất nước.",
+                    "Giám sát tối cao.",
+                    "Lập hiến, lập pháp, Quyết định các vấn đề quan trọng của đất nước và giám sát tối cao."
+                ],
+                correct: 3,
+                explain: "Theo Điều 69 Hiến pháp 2013, Quốc hội thực hiện quyền lập hiến, quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao đối với hoạt động của Nhà nước."
+            },
+            {
+                id: "P1-09",
+                pdfNum: 14,
+                topic: "Bộ máy Nhà nước CHXHCN Việt Nam",
+                text: "Viện kiểm sát nhân dân có chức năng:",
+                options: [
+                    "Thực hành quyền công tố.",
+                    "Kiểm sát hoạt động tuân theo pháp luật.",
+                    "Thực hành quyền công tố và kiểm sát hoạt động tuân theo pháp luật (hoạt động tư pháp).",
+                    "Xét xử."
+                ],
+                correct: 2,
+                explain: "Theo Điều 107 Hiến pháp 2013, Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+            },
+            {
+                id: "P1-10",
+                pdfNum: 15,
+                topic: "Bộ máy Nhà nước CHXHCN Việt Nam",
+                text: "Chức danh nào là nguyên thủ quốc gia ở Việt Nam:",
+                options: [
+                    "Tổng bí thư.",
+                    "Chủ tịch nước.",
+                    "Chủ tịch Quốc hội.",
+                    "Thủ tướng Chính phủ."
+                ],
+                correct: 1,
+                explain: "Điều 86 Hiến pháp 2013 quy định: Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại."
+            },
+            {
+                id: "P1-11",
+                pdfNum: 16,
+                topic: "Hiến pháp 2013",
+                text: "Nhiệm kỳ Quốc hội nước CHXHCN Việt Nam hiện nay là:",
+                options: [
+                    "4 năm.",
+                    "5 năm.",
+                    "6 năm.",
+                    "7 năm."
+                ],
+                correct: 1,
+                explain: "Theo Điều 71 Hiến pháp 2013, nhiệm kỳ của mỗi khóa Quốc hội là $5$ năm. Nhiệm kỳ của Chủ tịch nước, Chính phủ cũng theo nhiệm kỳ của Quốc hội ($5$ năm)."
+            },
+            {
+                id: "P1-12",
+                pdfNum: 19,
+                topic: "Kiểu Nhà nước",
+                text: "Kiểu Nhà nước đầu tiên trong lịch sử là:",
+                options: [
+                    "Nhà nước phong kiến.",
+                    "Nhà nước tư sản.",
+                    "Nhà nước chủ nô.",
+                    "Nhà nước xã hội chủ nghĩa."
+                ],
+                correct: 2,
+                explain: "Lịch sử xã hội loài người trải qua 4 kiểu nhà nước theo trình tự: Chủ nô $\\rightarrow$ Phong kiến $\\rightarrow$ Tư sản $\\rightarrow$ Xã hội chủ nghĩa."
+            },
+            {
+                id: "P1-13",
+                pdfNum: 23,
+                topic: "Hình thức cấu trúc Nhà nước",
+                text: "Ở khu vực Đông Nam Á có những Nhà nước theo hình thức cấu trúc Nhà nước liên bang:",
+                options: [
+                    "Myanmar.",
+                    "Malaysia.",
+                    "Myanmar, Malaysia.",
+                    "Việt Nam."
+                ],
+                correct: 2,
+                explain: "Tại Đông Nam Á, chỉ có 2 quốc gia tổ chức theo cấu trúc Nhà nước liên bang là Myanmar và Malaysia; các quốc gia còn lại (như Việt Nam, Thái Lan, Lào...) là Nhà nước đơn nhất."
+            },
+            {
+                id: "P1-14",
+                pdfNum: 24,
+                topic: "Hình thức chính thể",
+                text: "Ở khu vực Đông Nam Á, quốc gia nào sau đây có chính thể quân chủ:",
+                options: [
+                    "Thái Lan.",
+                    "Malaysia.",
+                    "Brunei.",
+                    "Thái Lan, Malaysia, Brunei (và Campuchia)."
+                ],
+                correct: 3,
+                explain: "Trong danh sách đáp án (Câu 24 PDF), cả Thái Lan, Malaysia và Brunei đều có chính thể quân chủ (Vua/Quốc vương là nguyên thủ quốc gia)."
+            },
+            {
+                id: "P1-15",
+                pdfNum: 34,
+                topic: "Quyền công dân",
+                text: "Công dân từ bao nhiêu tuổi trở lên có quyền ứng cử đại biểu Quốc hội CHXHCN Việt Nam:",
+                options: [
+                    "Đủ 18 tuổi.",
+                    "Đủ 19 tuổi.",
+                    "Đủ 20 tuổi.",
+                    "Đủ 21 tuổi."
+                ],
+                correct: 3,
+                explain: "Điều 27 Hiến pháp 2013 quy định: Công dân đủ $18$ tuổi trở lên có quyền bầu cử và đủ $21$ tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân."
+            },
+            {
+                id: "P1-16",
+                pdfNum: 40,
+                topic: "Thuộc tính của Pháp luật",
+                text: "Pháp luật có thuộc tính cơ bản là:",
+                options: [
+                    "Tính cưỡng chế.",
+                    "Tính xác định chặt chẽ về hình thức.",
+                    "Tính quy phạm và phổ biến.",
+                    "Tính cưỡng chế, tính xác định chặt chẽ về hình thức, tính quy phạm và phổ biến."
+                ],
+                correct: 3,
+                explain: "Pháp luật có 3 thuộc tính cơ bản phân biệt với các quy phạm xã hội khác: (1) Tính quy phạm phổ biến; (2) Tính xác định chặt chẽ về mặt hình thức; (3) Tính được bảo đảm thực hiện bằng Nhà nước (tính cưỡng chế)."
+            },
+            {
+                id: "P1-17",
+                pdfNum: 48,
+                topic: "Hình thức Pháp luật",
+                text: "Hình thức pháp luật xuất hiện sớm nhất và được sử dụng nhiều trong các nhà nước chủ nô và nhà nước phong kiến là:",
+                options: [
+                    "Văn bản quy phạm pháp luật.",
+                    "Tiền lệ pháp.",
+                    "Tập quán pháp.",
+                    "Án lệ."
+                ],
+                correct: 2,
+                explain: "Tập quán pháp là hình thức pháp luật ra đời sớm nhất do Nhà nước thừa nhận các phong tục tập quán sẵn có trong xã hội và nâng lên thành pháp luật."
+            },
+            {
+                id: "P1-18",
+                pdfNum: 50,
+                topic: "Hệ thống Văn bản QPPL",
+                text: "Nghị định là văn bản quy phạm pháp luật do cơ quan Nhà nước có thẩm quyền nào ban hành?",
+                svg: "legal_hierarchy",
+                options: [
+                    "Chính phủ.",
+                    "Ủy ban Thường vụ Quốc hội.",
+                    "Thủ tướng Chính phủ.",
+                    "Chủ tịch nước."
+                ],
+                correct: 0,
+                explain: "Theo Luật Ban hành văn bản quy phạm pháp luật: Chính phủ ban hành Nghị định; UBTVQH ban hành Pháp lệnh, Nghị quyết; Thủ tướng ban hành Quyết định; Chủ tịch nước ban hành Lệnh, Quyết định."
+            },
+            {
+                id: "P1-19",
+                pdfNum: 51,
+                topic: "Án lệ tại Việt Nam",
+                text: "Ở Việt Nam hiện nay, thẩm quyền thông qua án lệ thuộc về:",
+                options: [
+                    "Hội đồng thẩm phán Tòa án nhân dân cấp cao.",
+                    "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+                    "Chánh án Tòa án nhân dân tối cao.",
+                    "Chánh án Tòa án nhân dân cấp cao."
+                ],
+                correct: 1,
+                explain: "Hội đồng Thẩm phán TAND tối cao có thẩm quyền lựa chọn, thông qua án lệ; sau đó Chánh án TAND tối cao sẽ công bố án lệ để các Tòa án nghiên cứu, áp dụng."
+            },
+            {
+                id: "P1-20",
+                pdfNum: 58,
+                topic: "Hệ thống Văn bản QPPL",
+                text: "Văn bản nào có giá trị pháp lý cao nhất trong các văn bản quy phạm pháp luật ở nước ta:",
+                options: [
+                    "Hiến pháp.",
+                    "Luật.",
+                    "Nghị định.",
+                    "Thông tư."
+                ],
+                correct: 0,
+                explain: "Điều 119 Hiến pháp 2013 khẳng định: Hiến pháp là luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lý cao nhất. Mọi văn bản pháp luật khác phải phù hợp với Hiến pháp."
+            },
+            {
+                id: "P1-21",
+                pdfNum: 77,
+                topic: "Hệ thống Pháp luật",
+                text: "Thành tố nhỏ nhất cấu thành nên hệ thống pháp luật là:",
+                options: [
+                    "Quy phạm pháp luật.",
+                    "Ngành luật.",
+                    "Chế định pháp luật.",
+                    "Hệ thống pháp luật."
+                ],
+                correct: 0,
+                explain: "Cấu trúc bên trong của hệ thống pháp luật từ nhỏ đến lớn gồm: Quy phạm pháp luật $\\rightarrow$ Chế định pháp luật $\\rightarrow$ Ngành luật $\\rightarrow$ Hệ thống pháp luật."
+            },
+            {
+                id: "P1-22",
+                pdfNum: 91,
+                topic: "Quan hệ Pháp luật",
+                text: "Thành phần của quan hệ pháp luật bao gồm:",
+                options: [
+                    "Khách thể, chủ thể, nội dung của quan hệ pháp luật.",
+                    "Mặt khách quan, chủ thể, nội dung của quan hệ pháp luật.",
+                    "Mặt chủ quan, chủ thể, nội dung của quan hệ pháp luật.",
+                    "Giả định, quy định, chế tài."
+                ],
+                correct: 0,
+                explain: "Cấu thành của một quan hệ pháp luật gồm 3 yếu tố: Chủ thể (các bên tham gia), Khách thể (lợi ích mà các bên hướng tới) và Nội dung (quyền và nghĩa vụ pháp lý của các bên)."
+            },
+            {
+                id: "P1-23",
+                pdfNum: 92,
+                topic: "Năng lực chủ thể",
+                text: "Năng lực pháp luật của cá nhân xuất hiện từ khi nào:",
+                options: [
+                    "Từ khi cá nhân đạt đủ 15 tuổi.",
+                    "Từ khi cá nhân đủ 18 tuổi.",
+                    "Từ khi cá nhân sinh ra đến khi cá nhân mất đi.",
+                    "Từ khi cá nhân thành thai."
+                ],
+                correct: 2,
+                explain: "Theo Điều 16 BLDS 2015: Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết."
+            },
+            {
+                id: "P1-24",
+                pdfNum: 101,
+                topic: "Tư cách Pháp nhân",
+                text: "Trong các tổ chức dưới đây, tổ chức nào không có tư cách pháp nhân:",
+                options: [
+                    "Công ty TNHH MTV ABC.",
+                    "Hội đồng nhân dân tỉnh X.",
+                    "Doanh nghiệp tư nhân XYZ.",
+                    "Mặt trận Tổ quốc Việt Nam."
+                ],
+                correct: 2,
+                explain: "Theo Luật Doanh nghiệp, Doanh nghiệp tư nhân do một cá nhân làm chủ và tự chịu trách nhiệm bằng toàn bộ tài sản của mình (không có tài sản độc lập), nên KHÔNG có tư cách pháp nhân."
+            },
+            {
+                id: "P1-25",
+                pdfNum: 106,
+                topic: "Sự kiện Pháp lý",
+                text: "Trong các trường hợp dưới đây, trường hợp nào được xem là sự biến pháp lý:",
+                options: [
+                    "A cướp giật tài sản của B.",
+                    "A bị lũ cuốn trôi và mất tích.",
+                    "A hủy hoại tài sản của B.",
+                    "A dùng cây đập vào đầu B cho đến chết."
+                ],
+                correct: 1,
+                explain: "Sự biến pháp lý là những hiện tượng tự nhiên (thiên tai, lũ lụt, cái chết tự nhiên...) xảy ra không phụ thuộc vào ý chí của con người nhưng làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật."
+            },
+            {
+                id: "P1-26",
+                pdfNum: 117,
+                topic: "Cơ cấu Quy phạm Pháp luật",
+                text: "Cơ cấu của một quy phạm pháp luật gồm có các bộ phận sau:",
+                svg: "qppl_structure",
+                options: [
+                    "Giả định, quy định, quy phạm.",
+                    "Quy định, quy phạm, chế tài.",
+                    "Giả định, chế tài, quy phạm.",
+                    "Giả định, quy định, chế tài."
+                ],
+                correct: 3,
+                explain: "Một quy phạm pháp luật đầy đủ bao gồm 3 bộ phận: Giả định (nêu điều kiện, hoàn cảnh), Quy định (nêu cách xử sự bắt buộc/cho phép) và Chế tài (nêu biện pháp xử lý khi vi phạm)."
+            },
+            {
+                id: "P1-27",
+                pdfNum: 126,
+                topic: "Phân tích Quy phạm Pháp luật",
+                text: "Khoản 1, Điều 125 BLHS 2015: “Người nào giết người trong trạng thái tinh thần bị kích động mạnh do hành vi trái pháp luật nghiêm trọng của nạn nhân... thì bị phạt tù từ 06 tháng đến 03 năm.” Quy phạm này gồm có:",
+                options: [
+                    "Giả định và chế tài.",
+                    "Giả định, quy định và chế tài.",
+                    "Chế tài, quy định và giả định.",
+                    "Chỉ có chế tài."
+                ],
+                correct: 0,
+                explain: "Bộ phận Giả định là 'Người nào giết người trong trạng thái tinh thần bị kích động mạnh...', Bộ phận Chế tài là 'thì bị phạt tù từ 06 tháng đến 03 năm'. Bộ phận Quy định (cấm giết người) được ẩn đi."
+            },
+            {
+                id: "P1-28",
+                pdfNum: 137,
+                topic: "Thực hiện Pháp luật",
+                text: "Thi hành pháp luật là hình thức thực hiện pháp luật, trong đó:",
+                options: [
+                    "Chủ thể thực hiện cách xử sự mà pháp luật cho phép.",
+                    "Chủ thể kiềm chế mình không thực hiện hành vi pháp luật cấm.",
+                    "Chủ thể bằng hành động tích cực thực hiện hành vi pháp luật yêu cầu.",
+                    "Chủ thể áp dụng quy định pháp luật để giải quyết các vụ việc."
+                ],
+                correct: 2,
+                explain: "Phân biệt 4 hình thức: Tuân thủ (kiềm chế không làm điều cấm); Thi hành (chủ động làm điều bắt buộc); Sử dụng (thực hiện quyền cho phép); Áp dụng (cơ quan có thẩm quyền giải quyết vụ việc)."
+            },
+            {
+                id: "P1-29",
+                pdfNum: 149,
+                topic: "Vi phạm Pháp luật",
+                text: "Biểu hiện quan trọng nhất thuộc mặt chủ quan của vi phạm pháp luật là:",
+                options: [
+                    "Động cơ.",
+                    "Mục đích.",
+                    "Lỗi.",
+                    "Độ tuổi."
+                ],
+                correct: 2,
+                explain: "Mặt chủ quan gồm Lỗi, Động cơ, Mục đích. Trong đó Lỗi là dấu hiệu bắt buộc và quan trọng nhất phản ánh thái độ tâm lý của chủ thể đối với hành vi trái pháp luật và hậu quả."
+            },
+            {
+                id: "P1-30",
+                pdfNum: 153,
+                topic: "Xác định Lỗi",
+                text: "Sau khi gây tai nạn cho nạn nhân, tài xế A thực hiện hành vi lùi xe và điều khiển xe chèn qua người nạn nhân hai lần khiến nạn nhân tử vong. Lỗi của A là:",
+                options: [
+                    "Cố ý trực tiếp.",
+                    "Cố ý gián tiếp.",
+                    "Vô ý do cẩu thả.",
+                    "Vô ý do quá tự tin."
+                ],
+                correct: 0,
+                explain: "Tài xế A nhận thức rõ hành vi lùi xe chèn qua người sẽ gây chết người, thấy trước hậu quả và mong muốn hậu quả chết người xảy ra để trốn tránh trách nhiệm bồi thường $\\rightarrow$ Lỗi cố ý trực tiếp."
+            },
+            {
+                id: "P1-31",
+                pdfNum: 158,
+                topic: "Tình thế cấp thiết",
+                text: "Vì gấp rút đưa người chấn thương do tai nạn tới bệnh viện, anh A đã có hành vi điều khiển xe ô tô vượt đèn đỏ. Xác định lỗi của anh A:",
+                options: [
+                    "Cố ý trực tiếp.",
+                    "Cố ý gián tiếp.",
+                    "Không có lỗi (Tình thế cấp thiết).",
+                    "Vô ý do cẩu thả."
+                ],
+                correct: 2,
+                explain: "Hành vi vượt đèn đỏ để cứu tính mạng người bị nạn thuộc trường hợp Tình thế cấp thiết (gây thiệt hại nhỏ hơn thiệt hại cần ngăn ngừa) nên được loại trừ trách nhiệm pháp lý, không có lỗi."
+            },
+            {
+                id: "P1-32",
+                pdfNum: 160,
+                topic: "Vi phạm Pháp luật",
+                text: "Cấu thành của vi phạm pháp luật gồm:",
+                options: [
+                    "Mặt khách quan và mặt chủ quan.",
+                    "Chủ thể và khách thể.",
+                    "Giả định, quy định, chế tài.",
+                    "Mặt khách quan và mặt chủ quan, chủ thể và khách thể."
+                ],
+                correct: 3,
+                explain: "Cấu thành vi phạm pháp luật gồm 4 yếu tố: Mặt khách quan, Mặt chủ quan, Chủ thể và Khách thể."
+            },
+            {
+                id: "P1-33",
+                pdfNum: 173,
+                topic: "Trách nhiệm Pháp lý",
+                text: "Anh A sau khi uống rượu điều khiển xe trên đường quốc lộ bị CSGT kiểm tra nồng độ cồn, kết quả đo được là $0,6\\text{ mg/l}$ khí thở (chưa gây tai nạn). Trách nhiệm pháp lý áp dụng cho anh A là:",
+                options: [
+                    "Trách nhiệm hình sự.",
+                    "Trách nhiệm hành chính.",
+                    "Trách nhiệm dân sự.",
+                    "Trách nhiệm kỷ luật."
+                ],
+                correct: 1,
+                explain: "Hành vi điều khiển xe khi có nồng độ cồn vượt mức ($> 0,4\\text{ mg/l}$ khí thở) nhưng chưa gây thiệt hại nghiêm trọng về tính mạng/sức khỏe/tài sản sẽ bị xử phạt vi phạm hành chính."
+            },
+            {
+                id: "P1-34",
+                pdfNum: 191,
+                topic: "Luật Hiến pháp",
+                text: "Hiến pháp năm 2013 có bao nhiêu chương, điều:",
+                options: [
+                    "11 chương với 120 điều.",
+                    "11 chương với 121 điều.",
+                    "12 chương với 122 điều.",
+                    "13 chương với 123 điều."
+                ],
+                correct: 0,
+                explain: "Hiến pháp nước CHXHCN Việt Nam năm 2013 được Quốc hội khóa XIII thông qua ngày 28/11/2013, có hiệu lực từ 01/01/2014, gồm $11$ chương và $120$ điều."
+            },
+            {
+                id: "P1-35",
+                pdfNum: 193,
+                topic: "Lịch sử Lập hiến Việt Nam",
+                text: "Kể từ khi thành lập đến nay, nước CHXHCN Việt Nam đã có bao nhiêu bản Hiến pháp:",
+                options: [
+                    "3 bản.",
+                    "4 bản.",
+                    "5 bản.",
+                    "6 bản."
+                ],
+                correct: 2,
+                explain: "Nước ta đã ban hành $5$ bản Hiến pháp vào các năm: $1946$, $1959$, $1980$, $1992$ và $2013$."
+            },
+            {
+                id: "P1-36",
+                pdfNum: 202,
+                topic: "Luật Hành chính",
+                text: "Phương pháp điều chỉnh của Luật Hành chính là:",
+                options: [
+                    "Mệnh lệnh - phục tùng.",
+                    "Bình đẳng - hợp tác.",
+                    "Bình đẳng - thỏa thuận.",
+                    "Mệnh lệnh - thỏa thuận."
+                ],
+                correct: 0,
+                explain: "Do đặc thù quản lý hành chính nhà nước dựa trên quan hệ chấp hành - điều hành, phương pháp điều chỉnh đặc trưng của Luật Hành chính là Mệnh lệnh - phục tùng (quyền uy)."
+            },
+            {
+                id: "P1-37",
+                pdfNum: 203,
+                topic: "Luật Hành chính",
+                text: "Độ tuổi chịu trách nhiệm hành chính đầy đủ (cả lỗi cố ý và vô ý) là:",
+                options: [
+                    "Đủ 14 tuổi.",
+                    "Đủ 16 tuổi.",
+                    "Đủ 18 tuổi.",
+                    "Đủ 20 tuổi."
+                ],
+                correct: 1,
+                explain: "Theo Luật Xử lý vi phạm hành chính: Người từ đủ $14$ đến dưới $16$ tuổi chỉ chịu trách nhiệm hành chính về vi phạm do cố ý; người từ đủ $16$ tuổi trở lên bị xử phạt về mọi vi phạm hành chính."
+            },
+            {
+                id: "P1-38",
+                pdfNum: 229,
+                topic: "Luật Dân sự",
+                text: "Có mấy nguyên tắc cơ bản của pháp luật Dân sự (BLDS 2015):",
+                options: [
+                    "2 nguyên tắc.",
+                    "3 nguyên tắc.",
+                    "5 nguyên tắc.",
+                    "7 nguyên tắc."
+                ],
+                correct: 2,
+                explain: "Điều 3 Bộ luật Dân sự 2015 quy định $5$ nguyên tắc cơ bản: Bình đẳng; Tự do tự nguyện cam kết thỏa thuận; Thiện chí trung thực; Không xâm phạm lợi ích quốc gia/công cộng/người khác; Tự chịu trách nhiệm."
+            },
+            {
+                id: "P1-39",
+                pdfNum: 232,
+                topic: "Luật Dân sự",
+                text: "Phương pháp nào sau đây điều chỉnh ngành luật Dân sự?",
+                options: [
+                    "Phương pháp quyền uy.",
+                    "Phương pháp thỏa thuận.",
+                    "Phương pháp tự định đoạt.",
+                    "Phương pháp thỏa thuận và phương pháp tự định đoạt."
+                ],
+                correct: 3,
+                explain: "Các chủ thể trong quan hệ dân sự có địa vị pháp lý bình đẳng nên phương pháp điều chỉnh chủ yếu là bình đẳng, thỏa thuận và tự định đoạt."
+            },
+            {
+                id: "P1-40",
+                pdfNum: 256,
+                topic: "Tài sản trong BLDS 2015",
+                text: "Theo Bộ luật Dân sự 2015, “tài sản” được hiểu như thế nào và bao gồm những gì?",
+                options: [
+                    "Tài sản chỉ là vật và tiền.",
+                    "Tài sản chỉ là bất động sản.",
+                    "Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản. Tài sản bao gồm bất động sản và động sản.",
+                    "Tài sản phải là vật hiện hữu."
+                ],
+                correct: 2,
+                explain: "Điều 105 BLDS 2015: Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản. Tài sản bao gồm bất động sản và động sản (có thể là tài sản hiện có và tài sản hình thành trong tương lai)."
+            },
+            {
+                id: "P1-41",
+                pdfNum: 262,
+                topic: "Thừa kế (BLDS 2015)",
+                text: "Bộ luật Dân sự năm 2015 quy định có mấy hàng thừa kế theo pháp luật:",
+                options: [
+                    "4 hàng thừa kế.",
+                    "5 hàng thừa kế.",
+                    "3 hàng thừa kế.",
+                    "2 hàng thừa kế."
+                ],
+                correct: 2,
+                explain: "Điều 651 BLDS 2015 quy định có $3$ hàng thừa kế theo pháp luật (Hàng thứ nhất, Hàng thứ hai, Hàng thứ ba). Những người ở hàng thừa kế sau chỉ được hưởng thừa kế nếu không còn ai ở hàng thừa kế trước."
+            },
+            {
+                id: "P1-42",
+                pdfNum: 263,
+                topic: "Thừa kế (BLDS 2015)",
+                text: "Những người thừa kế theo pháp luật được quy định theo “hàng thừa kế thứ nhất” gồm:",
+                options: [
+                    "Ông nội, bà nội, ông ngoại, bà ngoại, anh ruột, chị ruột, em ruột.",
+                    "Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết.",
+                    "Cụ nội, cụ ngoại, bác ruột, chú ruột, cậu ruột, cô ruột, dì ruột.",
+                    "Con nuôi, bác ruột, chú ruột, cậu ruột."
+                ],
+                correct: 1,
+                explain: "Hàng thừa kế thứ nhất gồm những người gần gũi nhất: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết (không phân biệt con trong giá thú hay ngoài giá thú)."
+            },
+            {
+                id: "P1-43",
+                pdfNum: 278,
+                topic: "Bảo đảm thực hiện nghĩa vụ",
+                text: "Bộ luật Dân sự năm 2015 quy định có bao nhiêu biện pháp bảo đảm thực hiện nghĩa vụ?",
+                options: [
+                    "07 biện pháp.",
+                    "08 biện pháp.",
+                    "09 biện pháp.",
+                    "06 biện pháp."
+                ],
+                correct: 2,
+                explain: "Điều 292 BLDS 2015 quy định $09$ biện pháp bảo đảm: Cầm cố tài sản; Thế chấp tài sản; Đặt cọc; Ký cược; Ký quỹ; Bảo lưu quyền sở hữu; Bảo lãnh; Tín chấp; Cầm giữ tài sản."
+            },
+            {
+                id: "P1-44",
+                pdfNum: 290,
+                topic: "Thừa kế theo di chúc",
+                text: "Vào tháng 03/2020, ông Bất Tử trong lúc bị đột quỵ có lập di chúc miệng. Sau đó ông phục hồi sức khỏe, minh mẫn bình thường. Di chúc miệng của ông sẽ mặc nhiên bị hủy bỏ từ thời điểm nào?",
+                options: [
+                    "Tháng 5/2020.",
+                    "Tháng 6/2020 (sau 03 tháng).",
+                    "Tháng 6/2021.",
+                    "Tháng 5/2022."
+                ],
+                correct: 1,
+                explain: "Khoản 2 Điều 629 BLDS 2015: Sau $03$ tháng kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ ($03/2020 + 3\\text{ tháng} = 06/2020$)."
+            },
+            {
+                id: "P1-45",
+                pdfNum: 299,
+                topic: "Luật Lao động 2019",
+                text: "Theo Bộ luật Lao động hiện hành (2019), có bao nhiêu loại hợp đồng lao động:",
+                options: [
+                    "1 loại.",
+                    "2 loại.",
+                    "3 loại.",
+                    "4 loại."
+                ],
+                correct: 1,
+                explain: "Điều 20 BLLĐ 2019 quy định chỉ còn $2$ loại hợp đồng lao động: (1) Hợp đồng lao động không xác định thời hạn và (2) Hợp đồng lao động xác định thời hạn (không quá 36 tháng). BLLĐ 2019 đã bỏ hợp đồng mùa vụ."
+            },
+            {
+                id: "P1-46",
+                pdfNum: 303,
+                topic: "Thời giờ làm việc (BLLĐ 2019)",
+                text: "Thời giờ làm việc và làm thêm tối đa trong một ngày là bao nhiêu:",
+                options: [
+                    "Không quá 12 giờ/ngày.",
+                    "Không quá 8 giờ/ngày.",
+                    "Không giới hạn, tùy thuộc thỏa thuận.",
+                    "Không quá 10 giờ/ngày."
+                ],
+                correct: 0,
+                explain: "Giờ làm việc bình thường không quá $8\\text{ giờ/ngày}$ và giờ làm thêm không quá $50\\%$ giờ làm việc bình thường ($4\\text{ giờ/ngày}$). Tổng cộng tối đa $8 + 4 = 12\\text{ giờ/ngày}$."
+            },
+            {
+                id: "P1-47",
+                pdfNum: 305,
+                topic: "Thời giờ làm việc ban đêm",
+                text: "Thời giờ làm việc ban đêm theo Bộ luật Lao động 2019 được tính từ:",
+                options: [
+                    "18 giờ tối trở đi.",
+                    "18 giờ tối trở đi đến hết 5 giờ sáng hôm sau.",
+                    "22 giờ tối đến hết 6 giờ sáng hôm sau.",
+                    "19 giờ tối trở đi."
+                ],
+                correct: 2,
+                explain: "Điều 106 BLLĐ 2019: Giờ làm việc ban đêm được tính từ $22\\text{ giờ}$ đến $06\\text{ giờ}$ sáng ngày hôm sau."
+            },
+            {
+                id: "P1-48",
+                pdfNum: 306,
+                topic: "Đơn phương chấm dứt HĐLĐ",
+                text: "Khi người lao động làm việc theo hợp đồng lao động không xác định thời hạn muốn đơn phương chấm dứt hợp đồng phải báo trước bao nhiêu ngày:",
+                options: [
+                    "Ít nhất 15 ngày.",
+                    "Ít nhất 30 ngày.",
+                    "Ít nhất 45 ngày.",
+                    "Không cần báo trước."
+                ],
+                correct: 2,
+                explain: "Điều 35 BLLĐ 2019: Báo trước ít nhất $45$ ngày đối với HĐLĐ không xác định thời hạn; ít nhất $30$ ngày đối với HĐLĐ xác định thời hạn từ 12-36 tháng; ít nhất $03$ ngày làm việc đối với HĐLĐ dưới 12 tháng."
+            },
+            {
+                id: "P1-49",
+                pdfNum: 312,
+                topic: "Tiền lương làm thêm giờ",
+                text: "Người lao động làm thêm giờ vào ngày nghỉ hàng tuần thì tiền lương được xác định như thế nào?",
+                options: [
+                    "Ít nhất bằng 150% lương ngày làm việc bình thường.",
+                    "Ít nhất bằng 200% lương ngày làm việc bình thường.",
+                    "Ít nhất bằng 300% lương ngày làm việc bình thường.",
+                    "Ít nhất bằng 100%."
+                ],
+                correct: 1,
+                explain: "Điều 98 BLLĐ 2019: Làm thêm ngày thường ít nhất $150\\%$; ngày nghỉ hằng tuần ít nhất $200\\%$; ngày nghỉ lễ, tết ít nhất $300\\%$ (chưa kể tiền lương ngày lễ)."
+            },
+            {
+                id: "P1-50",
+                pdfNum: 321,
+                topic: "Nghỉ lễ, tết (BLLĐ 2019)",
+                text: "Trong một năm người lao động được nghỉ lễ, tết có hưởng nguyên lương tối thiểu bao nhiêu ngày?",
+                options: [
+                    "8 ngày.",
+                    "9 ngày.",
+                    "10 ngày.",
+                    "11 ngày."
+                ],
+                correct: 3,
+                explain: "Điều 112 BLLĐ 2019 bổ sung thêm 01 ngày nghỉ dịp Quốc khánh 2/9 (nghỉ 02 ngày), nâng tổng số ngày nghỉ lễ, tết trong năm lên $11$ ngày."
+            },
+            {
+                id: "P1-51",
+                pdfNum: 327,
+                topic: "Bảo hiểm bắt buộc",
+                text: "Tỷ lệ đóng bảo hiểm (BHYT, BHXH, BHTN) của người sử dụng lao động hiện nay là bao nhiêu?",
+                options: [
+                    "20%.",
+                    "21%.",
+                    "21,5%.",
+                    "22,5%."
+                ],
+                correct: 2,
+                explain: "Theo quy định hiện hành (Câu 327 PDF): Doanh nghiệp đóng $21,5\\%$ (gồm $17,5\\%$ BHXH, $3\\%$ BHYT, $1\\%$ BHTN) và người lao động đóng $10,5\\%$ (gồm $8\\%$ BHXH, $1,5\\%$ BHYT, $1\\%$ BHTN)."
+            },
+            {
+                id: "P1-52",
+                pdfNum: 334,
+                topic: "Luật Hôn nhân & Gia đình 2014",
+                text: "Luật Hôn nhân và gia đình năm 2014 quy định nam nữ được kết hôn khi đạt độ tuổi nào?",
+                options: [
+                    "Nam từ đủ 19 tuổi, nữ từ đủ 18 tuổi.",
+                    "Nam từ 20 tuổi, nữ từ 18 tuổi.",
+                    "Nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi.",
+                    "Nữ từ 18 tuổi trở lên, nam từ 19 tuổi trở lên."
+                ],
+                correct: 2,
+                explain: "Điểm a Khoản 1 Điều 8 Luật HNGĐ 2014 quy định điều kiện kết hôn về độ tuổi: Nam từ đủ $20$ tuổi trở lên, nữ từ đủ $18$ tuổi trở lên."
+            },
+            {
+                id: "P1-53",
+                pdfNum: 336,
+                topic: "Đăng ký kết hôn",
+                text: "Cơ quan có thẩm quyền đăng ký kết hôn trong nước là:",
+                options: [
+                    "Thôn, bản, khối phố.",
+                    "UBND cấp xã nơi một trong hai bên nam, nữ cư trú.",
+                    "UBND cấp huyện nơi một trong hai bên nam, nữ cư trú.",
+                    "Nhà thờ hoặc cơ sở tôn giáo."
+                ],
+                correct: 1,
+                explain: "Điều 17 Luật Hộ tịch 2014: Ủy ban nhân dân cấp xã nơi cư trú của một trong hai bên nam, nữ thực hiện đăng ký kết hôn (trường hợp có yếu tố nước ngoài thuộc thẩm quyền UBND cấp huyện)."
+            },
+            {
+                id: "P1-54",
+                pdfNum: 355,
+                topic: "Ly hôn (Luật HNGĐ 2014)",
+                text: "Trường hợp nào người chồng không có quyền yêu cầu ly hôn?",
+                options: [
+                    "Vợ đang nuôi con dưới 12 tháng tuổi.",
+                    "Vợ đang mang thai.",
+                    "Vợ đang mang thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi.",
+                    "Vợ bị hạn chế năng lực hành vi dân sự."
+                ],
+                correct: 2,
+                explain: "Khoản 3 Điều 51 Luật HNGĐ 2014: Chồng không có quyền yêu cầu ly hôn trong trường hợp vợ đang có thai, sinh con hoặc đang nuôi con dưới $12$ tháng tuổi (nhằm bảo vệ bà mẹ và trẻ sơ sinh)."
+            },
+            {
+                id: "P1-55",
+                pdfNum: 368,
+                topic: "Nuôi con sau ly hôn",
+                text: "A và B là vợ chồng. Khi làm thủ tục ly hôn, AB có con chung là cháu C (15 tháng tuổi). Cháu C sẽ do ai trực tiếp nuôi dưỡng?",
+                options: [
+                    "Do anh A nuôi dưỡng.",
+                    "Do chị B (người mẹ) trực tiếp nuôi dưỡng vì cháu C dưới 36 tháng tuổi.",
+                    "Do ông bà nội nuôi dưỡng.",
+                    "Bắt buộc chia đôi thời gian nuôi."
+                ],
+                correct: 1,
+                explain: "Khoản 3 Điều 81 Luật HNGĐ 2014: Con dưới $36$ tháng tuổi được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con hoặc cha mẹ có thỏa thuận khác."
+            },
+            {
+                id: "P1-56",
+                pdfNum: 376,
+                topic: "Tiền lương thử việc",
+                text: "Trong thời gian thử việc người lao động được trả lương như thế nào?",
+                options: [
+                    "Mức lương cơ bản.",
+                    "Mức lương do hai bên thỏa thuận nhưng không quy định mức tối thiểu.",
+                    "Do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+                    "Bằng 70% mức lương chính thức."
+                ],
+                correct: 2,
+                explain: "Điều 26 BLLĐ 2019: Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng $85\\%$ mức lương của công việc đó."
+            },
+            {
+                id: "P1-57",
+                pdfNum: 380,
+                topic: "Luật Hình sự",
+                text: "Độ tuổi tối thiểu chịu trách nhiệm hình sự là từ đủ:",
+                options: [
+                    "12 tuổi.",
+                    "14 tuổi.",
+                    "16 tuổi.",
+                    "18 tuổi."
+                ],
+                correct: 1,
+                explain: "Điều 12 BLHS 2015: Người từ đủ $16$ tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm; người từ đủ $14$ tuổi đến dưới $16$ tuổi phải chịu TNHS về tội phạm rất nghiêm trọng hoặc đặc biệt nghiêm trọng đối với một số tội danh luật định."
+            },
+            {
+                id: "P1-58",
+                pdfNum: 383,
+                topic: "Phân loại Tội phạm (BLHS)",
+                text: "Tùy theo tính chất và mức độ nguy hiểm cho xã hội, tội phạm hình sự được chia thành các loại:",
+                svg: "crime_classification",
+                options: [
+                    "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng.",
+                    "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng.",
+                    "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng.",
+                    "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng."
+                ],
+                correct: 3,
+                explain: "Điều 9 BLHS 2015 phân loại tội phạm thành $4$ loại dựa vào mức cao nhất của khung hình phạt: Ít nghiêm trọng ($\\le 3$ năm), Nghiêm trọng ($>3$ đến $7$ năm), Rất nghiêm trọng ($>7$ đến $15$ năm), Đặc biệt nghiêm trọng ($>15$ năm, chung thân, tử hình)."
+            },
+            {
+                id: "P1-59",
+                pdfNum: 387,
+                topic: "Thời hiệu truy cứu TNHS",
+                text: "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm ít nghiêm trọng là:",
+                options: [
+                    "3 năm.",
+                    "5 năm.",
+                    "7 năm.",
+                    "10 năm."
+                ],
+                correct: 1,
+                explain: "Điều 27 BLHS 2015: Thời hiệu truy cứu TNHS là $05$ năm (ít nghiêm trọng), $10$ năm (nghiêm trọng), $15$ năm (rất nghiêm trọng), $20$ năm (đặc biệt nghiêm trọng)."
+            },
+            {
+                id: "P1-60",
+                pdfNum: 393,
+                topic: "Nguyên tắc áp dụng hình phạt",
+                text: "Nguyên tắc áp dụng hình phạt chính và hình phạt bổ sung trong pháp luật hình sự là:",
+                options: [
+                    "Có thể áp dụng một lúc nhiều hình phạt chính và nhiều hình phạt bổ sung.",
+                    "Có thể áp dụng một lúc nhiều hình phạt chính và chỉ một hình phạt bổ sung.",
+                    "Chỉ có thể áp dụng một hình phạt chính và một hình phạt bổ sung.",
+                    "Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng một hình phạt chính và có thể bị áp dụng một hoặc nhiều hình phạt bổ sung."
+                ],
+                correct: 3,
+                explain: "Khoản 3 Điều 32 BLHS 2015: Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng một hình phạt chính và có thể bị áp dụng một hoặc một số hình phạt bổ sung."
+            },
+            {
+                id: "P1-61",
+                pdfNum: 403,
+                topic: "Hình phạt Tử hình",
+                text: "Hình phạt tử hình không áp dụng cho:",
+                options: [
+                    "Người dưới 18 tuổi khi phạm tội.",
+                    "Người từ đủ 75 tuổi trở lên khi phạm tội hoặc khi xét xử.",
+                    "Phụ nữ có thai hoặc phụ nữ đang nuôi con dưới 36 tháng tuổi.",
+                    "Cả 3 đối tượng trên (Dưới 18 tuổi, từ đủ 75 tuổi trở lên, phụ nữ có thai/nuôi con dưới 36 tháng tuổi)."
+                ],
+                correct: 3,
+                explain: "Điều 40 BLHS 2015 quy định tính nhân đạo: Không áp dụng hình phạt tử hình đối với người dưới $18$ tuổi khi phạm tội, phụ nữ có thai, phụ nữ đang nuôi con dưới $36$ tháng tuổi hoặc người đủ $75$ tuổi trở lên."
+            },
+            {
+                id: "P1-62",
+                pdfNum: 406,
+                topic: "Tố tụng Hình sự",
+                text: "Trình tự tố tụng hình sự được sắp xếp theo thứ tự nào sau đây:",
+                svg: "criminal_procedure",
+                options: [
+                    "Điều tra - khởi tố - truy tố - xét xử.",
+                    "Khởi tố - truy tố - điều tra - xét xử.",
+                    "Truy tố - điều tra - khởi tố - xét xử.",
+                    "Khởi tố - điều tra - truy tố - xét xử."
+                ],
+                correct: 3,
+                explain: "Trình tự giải quyết một vụ án hình sự diễn ra qua các giai đoạn: Khởi tố vụ án $\\rightarrow$ Điều tra $\\rightarrow$ Truy tố (Viện kiểm sát) $\\rightarrow$ Xét xử (Tòa án) $\\rightarrow$ Thi hành án."
+            },
+            {
+                id: "P1-63",
+                pdfNum: 413,
+                topic: "Thuật ngữ Tố tụng Hình sự",
+                text: "Khi có quyết định đưa vụ án ra xét xử, người có hành vi phạm tội được gọi là:",
+                options: [
+                    "Người phạm tội.",
+                    "Bị can.",
+                    "Bị cáo.",
+                    "Bị án."
+                ],
+                correct: 2,
+                explain: "Phân biệt chuẩn: Khi có quyết định khởi tố bị can gọi là Bị can; khi Tòa án ra quyết định đưa vụ án ra xét xử gọi là Bị cáo; khi bản án kết tội có hiệu lực gọi là Người bị kết án (bị án)."
+            },
+            {
+                id: "P1-64",
+                pdfNum: 423,
+                topic: "Nguyên tắc suy đoán vô tội",
+                text: "Một người chỉ có thể được xem là có tội khi:",
+                options: [
+                    "Bị cơ quan công an thi hành lệnh bắt.",
+                    "Bị cơ quan điều tra ra quyết định khởi tố.",
+                    "Có hành vi vi phạm pháp luật hình sự.",
+                    "Bị Tòa án kết tội bằng bản án đã có hiệu lực pháp luật."
+                ],
+                correct: 3,
+                explain: "Điều 31 Hiến pháp 2013: Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật."
+            },
+            {
+                id: "P1-65",
+                pdfNum: 439,
+                topic: "Luật Phòng, chống tham nhũng",
+                text: "Thế nào là tham nhũng theo Luật Phòng, chống tham nhũng 2018?",
+                options: [
+                    "Là hành vi của cán bộ, công chức nhà nước đã lợi dụng chức vụ vì vụ lợi.",
+                    "Là hành vi lợi dụng chức vụ, quyền hạn để vụ lợi của bất kỳ ai.",
+                    "Là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi.",
+                    "Là hành vi cửa quyền, hách dịch của nhân viên hành chính."
+                ],
+                correct: 2,
+                explain: "Khoản 1 Điều 3 Luật PCTN 2018: Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi (bao gồm cả khu vực nhà nước và ngoài nhà nước)."
+            },
+            {
+                id: "P1-66",
+                pdfNum: 442,
+                topic: "Luật Phòng, chống tham nhũng",
+                text: "Người đứng đầu, cấp phó của người đứng đầu cơ quan nhà nước không được bố trí những người nào giữ chức vụ quản lý nhân sự, kế toán, thủ quỹ, thủ kho tại cơ quan mình:",
+                options: [
+                    "Chỉ vợ hoặc chồng.",
+                    "Vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột.",
+                    "Chỉ bố, mẹ, con ruột.",
+                    "Chỉ con, anh, chị, em ruột."
+                ],
+                correct: 1,
+                explain: "Điều 20 Luật PCTN 2018 quy định quy tắc ứng xử: Người đứng đầu, cấp phó không được bố trí vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột giữ chức vụ quản lý tổ chức nhân sự, kế toán, thủ quỹ, thủ kho."
+            }
+        ],
+
+        // PHẦN II: 8 CÂU TRẮC NGHIỆM ĐÚNG/SAI (MỖI CÂU 4 Ý a, b, c, d BÁM SÁT NGÂN HÀNG PDF)
+        part2: [
+            {
+                id: "P2-01",
+                topic: "Bản chất, Đặc trưng Nhà nước & Bộ máy Nhà nước",
+                text: "Cho các nhận định sau về Nhà nước và Bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam theo Hiến pháp năm 2013:",
+                svg: "state_apparatus",
+                statements: [
+                    { label: "a)", text: "Nhà nước phân chia dân cư theo đơn vị hành chính lãnh thổ và ban hành thuế để duy trì bộ máy nhà nước, phát triển đất nước.", answer: true },
+                    { label: "b)", text: "Nhiệm kỳ của Quốc hội, Chủ tịch nước, Thủ tướng Chính phủ và Chánh án TAND tối cao đều là 5 năm.", answer: true },
+                    { label: "c)", text: "Thủ tướng Chính phủ do nhân dân cả nước trực tiếp bầu ra theo nguyên tắc phổ thông đầu phiếu.", answer: false },
+                    { label: "d)", text: "Công dân Việt Nam đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử đại biểu Quốc hội.", answer: true }
+                ],
+                explain: "• Ý a) ĐÚNG: Nhà nước quản lý dân cư theo lãnh thổ và thu thuế bằng quyền lực công cộng đặc biệt (Câu 5, 37 PDF).\n• Ý b) ĐÚNG: Theo Hiến pháp 2013, nhiệm kỳ Quốc hội, Chủ tịch nước, Thủ tướng, Chánh án TAND tối cao đều là 5 năm (Câu 16-18 PDF).\n• Ý c) SAI: Thủ tướng Chính phủ do Quốc hội bầu trong số đại biểu Quốc hội theo đề nghị của Chủ tịch nước, không phải dân trực tiếp bầu (Câu 21, 219 PDF).\n• Ý d) ĐÚNG: Đủ 18 tuổi bầu cử, đủ 21 tuổi ứng cử (Câu 34, 35 PDF)."
+            },
+            {
+                id: "P2-02",
+                topic: "Hệ thống Văn bản QPPL & Áp dụng Pháp luật",
+                text: "Xét hệ thống văn bản quy phạm pháp luật và các hình thức thực hiện pháp luật tại Việt Nam:",
+                svg: "legal_hierarchy",
+                statements: [
+                    { label: "a)", text: "Hiến pháp là văn bản có giá trị pháp lý cao nhất; Chính phủ ban hành Nghị định, Bộ trưởng ban hành Thông tư.", answer: true },
+                    { label: "b)", text: "Ở Việt Nam hiện nay, Chánh án Tòa án nhân dân tối cao có thẩm quyền thông qua án lệ và Hội đồng thẩm phán TAND tối cao công bố án lệ.", answer: false },
+                    { label: "c)", text: "Kiềm chế không thực hiện hành vi pháp luật cấm (như không trộm cắp, không lừa đảo) là hình thức tuân thủ pháp luật.", answer: true },
+                    { label: "d)", text: "Việc UBND cấp xã cấp Giấy chứng nhận kết hôn hoặc CSGT ra quyết định xử phạt vi phạm giao thông là hình thức áp dụng pháp luật.", answer: true }
+                ],
+                explain: "• Ý a) ĐÚNG: Hiến pháp tối cao; Chính phủ ban hành Nghị định; Bộ trưởng ban hành Thông tư (Câu 50, 58, 71 PDF).\n• Ý b) SAI: Ngược lại mới đúng — Hội đồng thẩm phán TAND tối cao thông qua án lệ, còn Chánh án TAND tối cao công bố án lệ (Câu 51, 52 PDF).\n• Ý c) ĐÚNG: Không làm điều luật cấm là Tuân thủ pháp luật (Câu 138, 141 PDF).\n• Ý d) ĐÚNG: Cơ quan nhà nước có thẩm quyền ra quyết định cá biệt là Áp dụng pháp luật (Câu 144, 147 PDF)."
+            },
+            {
+                id: "P2-03",
+                topic: "Cấu thành Vi phạm Pháp luật & Trách nhiệm Pháp lý",
+                text: "Phân tích cấu thành vi phạm pháp luật và các trường hợp loại trừ trách nhiệm pháp lý:",
+                statements: [
+                    { label: "a)", text: "Một điều luật bắt buộc phải thể hiện đầy đủ cả 3 bộ phận: Giả định, Quy định và Chế tài.", answer: false },
+                    { label: "b)", text: "Lỗi là dấu hiệu bắt buộc thuộc mặt chủ quan của vi phạm pháp luật; suy nghĩ trái pháp luật nhưng chưa biểu hiện thành hành vi thì không bị coi là vi phạm pháp luật.", answer: true },
+                    { label: "c)", text: "Người say rượu hoặc sử dụng ma túy dẫn đến mất khả năng nhận thức khi thực hiện hành vi trái pháp luật vẫn phải chịu trách nhiệm pháp lý.", answer: true },
+                    { label: "d)", text: "Doanh nghiệp tư nhân có tư cách pháp nhân độc lập và chỉ chịu trách nhiệm hữu hạn trong phạm vi vốn điều lệ.", answer: false }
+                ],
+                explain: "• Ý a) SAI: Một điều luật không nhất thiết phải có đủ cả 3 bộ phận, có thể ẩn đi phần quy định hoặc chế tài (Câu 124 PDF).\n• Ý b) ĐÚNG: Lỗi là yếu tố bắt buộc; pháp luật chỉ điều chỉnh hành vi chứ không trừng phạt tư tưởng/suy nghĩ (Câu 130, 152 PDF).\n• Ý c) ĐÚNG: Tự đặt mình vào tình trạng say rượu/ma túy không được miễn trách nhiệm pháp lý (Câu 174, 215 PDF).\n• Ý d) SAI: Doanh nghiệp tư nhân không có tư cách pháp nhân, chủ doanh nghiệp chịu trách nhiệm vô hạn (Câu 101 PDF)."
+            },
+            {
+                id: "P2-04",
+                topic: "Bộ luật Dân sự 2015: Tài sản & Thừa kế",
+                text: "Theo quy định của Bộ luật Dân sự năm 2015 về tài sản, giao dịch dân sự và thừa kế:",
+                statements: [
+                    { label: "a)", text: "Tài sản bao gồm vật, tiền, giấy tờ có giá và quyền tài sản; được phân loại thành bất động sản và động sản.", answer: true },
+                    { label: "b)", text: "Con dâu, con rể thuộc hàng thừa kế thứ nhất theo pháp luật của bố mẹ chồng hoặc bố mẹ vợ.", answer: false },
+                    { label: "c)", text: "Di chúc miệng mặc nhiên bị hủy bỏ nếu sau 03 tháng kể từ thời điểm lập di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt.", answer: true },
+                    { label: "d)", text: "Người không biết chữ muốn lập di chúc bằng văn bản thì di chúc đó bắt buộc phải được công chứng hoặc chứng thực.", answer: true }
+                ],
+                explain: "• Ý a) ĐÚNG: Điều 105 BLDS 2015 (Câu 256 PDF).\n• Ý b) SAI: Hàng thừa kế thứ nhất chỉ gồm vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi; không bao gồm con dâu, con rể (Câu 263 PDF).\n• Ý c) ĐÚNG: Khoản 2 Điều 629 BLDS 2015 quy định thời hạn 03 tháng (Câu 290 PDF).\n• Ý d) ĐÚNG: Điều 630 BLDS 2015 quy định di chúc của người không biết chữ phải được người làm chứng lập thành văn bản và có công chứng hoặc chứng thực (Câu 291 PDF)."
+            },
+            {
+                id: "P2-05",
+                topic: "Bộ luật Lao động 2019: Hợp đồng & Tiền lương",
+                text: "Theo Bộ luật Lao động năm 2019 về giao kết hợp đồng lao động, thời giờ làm việc và tiền lương:",
+                statements: [
+                    { label: "a)", text: "Bộ luật Lao động 2019 chỉ quy định 02 loại hợp đồng lao động là hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn (đã bỏ hợp đồng mùa vụ).", answer: true },
+                    { label: "b)", text: "Người lao động làm thêm giờ vào ngày nghỉ hằng tuần được hưởng lương ít nhất bằng 150% đơn giá tiền lương ngày làm việc bình thường.", answer: false },
+                    { label: "c)", text: "Thời giờ làm việc ban đêm được tính từ 22 giờ đến hết 06 giờ sáng ngày hôm sau.", answer: true },
+                    { label: "d)", text: "Người sử dụng lao động không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ hoặc yêu cầu người lao động đặt cọc tiền khi giao kết hợp đồng lao động.", answer: true }
+                ],
+                explain: "• Ý a) ĐÚNG: Điều 20 BLLĐ 2019 chỉ còn 2 loại HĐLĐ (Câu 299, 314 PDF).\n• Ý b) SAI: Làm thêm vào ngày nghỉ hằng tuần phải được trả ít nhất $200\\%$ (150% chỉ áp dụng cho ngày thường) (Câu 312, 313 PDF).\n• Ý c) ĐÚNG: Điều 106 BLLĐ 2019 (Câu 305 PDF).\n• Ý d) ĐÚNG: Điều 17 BLLĐ 2019 nghiêm cấm giữ bản chính giấy tờ và buộc đặt cọc (Câu 378 PDF)."
+            },
+            {
+                id: "P2-06",
+                topic: "Luật Hôn nhân và Gia đình 2014",
+                text: "Xét các quy định của Luật Hôn nhân và Gia đình năm 2014:",
+                statements: [
+                    { label: "a)", text: "Nam, nữ chung sống với nhau như vợ chồng từ năm 2010 đến nay và có con chung thì mặc nhiên được pháp luật công nhận là vợ chồng hợp pháp.", answer: false },
+                    { label: "b)", text: "Tài sản mà vợ hoặc chồng được thừa kế riêng hoặc được tặng cho riêng trong thời kỳ hôn nhân là tài sản riêng của người đó.", answer: true },
+                    { label: "c)", text: "Khi vợ chồng ly hôn, con dưới 36 tháng tuổi được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện hoặc có thỏa thuận khác.", answer: true },
+                    { label: "d)", text: "Người chồng không có quyền yêu cầu Tòa án giải quyết ly hôn khi vợ đang mang thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi.", answer: true }
+                ],
+                explain: "• Ý a) SAI: Nam nữ chung sống từ sau 03/01/1987 mà không đăng ký kết hôn thì không làm phát sinh quyền, nghĩa vụ giữa vợ và chồng (Câu 359 PDF).\n• Ý b) ĐÚNG: Điều 43 Luật HNGĐ 2014 (Câu 343 PDF).\n• Ý c) ĐÚNG: Khoản 3 Điều 81 Luật HNGĐ 2014 (Câu 368 PDF).\n• Ý d) ĐÚNG: Khoản 3 Điều 51 Luật HNGĐ 2014 (Câu 355 PDF)."
+            },
+            {
+                id: "P2-07",
+                topic: "Luật Hình sự & Tố tụng Hình sự",
+                text: "Cho các nhận định về tội phạm, hình phạt và trình tự tố tụng hình sự:",
+                svg: "crime_classification",
+                statements: [
+                    { label: "a)", text: "Chủ thể của tội phạm theo Bộ luật Hình sự 2015 chỉ có thể là cá nhân, không bao gồm pháp nhân.", answer: false },
+                    { label: "b)", text: "Hình phạt tử hình không áp dụng đối với người dưới 18 tuổi khi phạm tội, phụ nữ có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi và người từ đủ 75 tuổi trở lên.", answer: true },
+                    { label: "c)", text: "Trình tự tố tụng hình sự diễn ra theo thứ tự: Khởi tố → Điều tra → Truy tố → Xét xử.", answer: true },
+                    { label: "d)", text: "Tòa án nhân dân cấp huyện không có thẩm quyền xét xử sơ thẩm các vụ án về tội phạm đặc biệt nghiêm trọng và tội xâm phạm an ninh quốc gia.", answer: true }
+                ],
+                explain: "• Ý a) SAI: Chủ thể tội phạm gồm cả Cá nhân và Pháp nhân thương mại (Câu 381 PDF).\n• Ý b) ĐÚNG: Điều 40 BLHS 2015 (Câu 403 PDF).\n• Ý c) ĐÚNG: Trình tự chuẩn 4 giai đoạn (Câu 406 PDF).\n• Ý d) ĐÚNG: Điều 268 BLTTHS 2015 (Câu 416, 417 PDF)."
+            },
+            {
+                id: "P2-08",
+                topic: "Luật Phòng, chống tham nhũng 2018",
+                text: "Theo quy định của Luật Phòng, chống tham nhũng năm 2018:",
+                statements: [
+                    { label: "a)", text: "Đặc trưng cơ bản của hành vi tham nhũng là chủ thể phải là người có chức vụ, quyền hạn và lợi dụng chức vụ, quyền hạn đó vì vụ lợi.", answer: true },
+                    { label: "b)", text: "Người lao động thông thường không giữ chức vụ quản lý trong doanh nghiệp vẫn là chủ thể của hành vi tham nhũng.", answer: false },
+                    { label: "c)", text: "Cá nhân, tổ chức đều có quyền phản ánh về hành vi tham nhũng; cá nhân có quyền tố cáo hành vi tham nhũng theo quy định pháp luật.", answer: true },
+                    { label: "d)", text: "Người có hành vi tham nhũng có thể đồng thời phải chịu trách nhiệm kỷ luật và trách nhiệm hình sự.", answer: true }
+                ],
+                explain: "• Ý a) ĐÚNG: Điều 3 Luật PCTN 2018 (Câu 439, 446 PDF).\n• Ý b) SAI: Người lao động thông thường không thuộc đối tượng người có chức vụ, quyền hạn (Câu 444 PDF).\n• Ý c) ĐÚNG: Quy định về phản ánh và tố cáo tham nhũng (Câu 443 PDF).\n• Ý d) ĐÚNG: Người tham nhũng bị xử lý kỷ luật hoặc truy cứu trách nhiệm hình sự tùy mức độ (Câu 440 PDF)."
+            }
+        ],
+
+        // PHẦN III: 12 CÂU TRẮC NGHIỆM TRẢ LỜI NGẮN (SỐ LIỆU PHÁP LÝ & TÍNH TOÁN TỪ PDF)
+        part3: [
+            {
+                id: "P3-01",
+                topic: "Luật Lao động - Tính lương làm thêm giờ",
+                text: "Anh Minh có mức lương ngày làm việc bình thường là $400.000$ đồng/ngày. Trong tuần, anh Minh đi làm thêm trọn vẹn $1$ ngày nghỉ hằng tuần (Chủ nhật). Hỏi tiền lương làm thêm ngày Chủ nhật của anh Minh tối thiểu là bao nhiêu nghìn đồng? (Nhập số theo đơn vị nghìn đồng, ví dụ: 800)",
+                answer: 800,
+                tolerance: 0.1,
+                unit: "nghìn đồng",
+                explain: "Theo Điều 98 Bộ luật Lao động 2019 (Câu 312 PDF): Tiền lương làm thêm giờ vào ngày nghỉ hằng tuần ít nhất bằng $200\\%$ đơn giá tiền lương ngày bình thường.\nTính toán: $400 \\times 200\\% = 800$ (nghìn đồng)."
+            },
+            {
+                id: "P3-02",
+                topic: "Luật Lao động - Tính lương thử việc",
+                text: "Chị Lan ký hợp đồng thử việc vị trí Kế toán với mức lương chính thức của công việc đó là $10$ triệu đồng/tháng. Theo Bộ luật Lao động 2019, mức lương thử việc tối thiểu của chị Lan là bao nhiêu triệu đồng/tháng?",
+                answer: 8.5,
+                tolerance: 0.05,
+                unit: "triệu đồng",
+                explain: "Theo Điều 26 Bộ luật Lao động 2019 (Câu 376 PDF): Tiền lương thử việc ít nhất phải bằng $85\\%$ mức lương của công việc đó.\nTính toán: $10 \\times 85\\% = 8,5$ (triệu đồng)."
+            },
+            {
+                id: "P3-03",
+                topic: "Bảo hiểm xã hội, Y tế, Thất nghiệp",
+                text: "Một doanh nghiệp ký hợp đồng lao động với anh Nam với mức lương đóng bảo hiểm là $10$ triệu đồng/tháng. Biết tỷ lệ đóng bảo hiểm bắt buộc (BHXH, BHYT, BHTN) của người lao động là $10,5\\%$ và của doanh nghiệp là $21,5\\%$. Tổng số tiền bảo hiểm cả hai bên phải đóng hằng tháng là bao nhiêu triệu đồng?",
+                answer: 3.2,
+                tolerance: 0.05,
+                unit: "triệu đồng",
+                explain: "Tổng tỷ lệ đóng bảo hiểm bắt buộc của cả người sử dụng lao động và người lao động (Câu 327, 328 PDF) là:\n$$21,5\\% + 10,5\\% = 32\\%$$\nSố tiền đóng trên mức lương $10$ triệu đồng là: $10 \\times 32\\% = 3,2$ (triệu đồng)."
+            },
+            {
+                id: "P3-04",
+                topic: "Luật Hôn nhân & Gia đình - Độ tuổi kết hôn",
+                text: "Theo Luật Hôn nhân và Gia đình năm 2014, tổng số tuổi tối thiểu (tính theo tuổi tròn) của cả nam và nữ để đủ điều kiện đăng ký kết hôn là bao nhiêu tuổi?",
+                answer: 38,
+                tolerance: 0,
+                unit: "tuổi",
+                explain: "Theo Điều 8 Luật HNGĐ 2014 (Câu 334 PDF): Nam từ đủ $20$ tuổi trở lên, nữ từ đủ $18$ tuổi trở lên.\nTổng số tuổi tối thiểu của cả hai người là: $20 + 18 = 38$ (tuổi)."
+            },
+            {
+                id: "P3-05",
+                topic: "Luật Hiến pháp - Độ tuổi bầu cử & ứng cử",
+                text: "Theo Hiến pháp năm 2013, độ tuổi tối thiểu để công dân Việt Nam có quyền ứng cử đại biểu Quốc hội cao hơn độ tuổi tối thiểu có quyền bầu cử bao nhiêu tuổi?",
+                answer: 3,
+                tolerance: 0,
+                unit: "tuổi",
+                explain: "Theo Điều 27 Hiến pháp 2013 (Câu 34, 35 PDF): Công dân đủ $18$ tuổi trở lên có quyền bầu cử và đủ $21$ tuổi trở lên có quyền ứng cử.\nChênh lệch độ tuổi: $21 - 18 = 3$ (tuổi)."
+            },
+            {
+                id: "P3-06",
+                topic: "Luật Hình sự - Thời hiệu truy cứu TNHS",
+                text: "Anh K thực hiện hành vi phạm tội thuộc loại tội phạm nghiêm trọng (khung hình phạt cao nhất đến 7 năm tù). Theo Bộ luật Hình sự 2015, thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm này là bao nhiêu năm?",
+                answer: 10,
+                tolerance: 0,
+                unit: "năm",
+                explain: "Theo Điều 27 Bộ luật Hình sự 2015 (Câu 388 PDF): Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm nghiêm trọng là $10$ năm."
+            },
+            {
+                id: "P3-07",
+                topic: "Luật Lao động - Thời giờ làm việc tối đa",
+                text: "Theo Bộ luật Lao động năm 2019, tổng thời giờ làm việc bình thường và thời giờ làm thêm tối đa của người lao động trong một ngày là bao nhiêu giờ?",
+                answer: 12,
+                tolerance: 0,
+                unit: "giờ",
+                explain: "Theo Bộ luật Lao động 2019 (Câu 303, 304 PDF): Giờ làm việc bình thường tối đa $8\\text{ giờ/ngày}$ và giờ làm thêm tối đa $4\\text{ giờ/ngày}$. Tổng cộng là $8 + 4 = 12$ giờ."
+            },
+            {
+                id: "P3-08",
+                topic: "Luật Hiến pháp 2013",
+                text: "Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 gồm bao nhiêu điều luật?",
+                answer: 120,
+                tolerance: 0,
+                unit: "điều",
+                explain: "Hiến pháp năm 2013 gồm $11$ chương và $120$ điều (Câu 191 PDF)."
+            },
+            {
+                id: "P3-09",
+                topic: "Luật Dân sự - Chia thừa kế theo pháp luật",
+                text: "Ông An qua đời không để lại di chúc, di sản thừa kế hợp pháp của ông trị giá $900$ triệu đồng. Những người thừa kế thuộc hàng thừa kế thứ nhất còn sống gồm: vợ ông An và $2$ người con ruột. Hỏi mỗi người thừa kế được hưởng bao nhiêu triệu đồng?",
+                answer: 300,
+                tolerance: 0.1,
+                unit: "triệu đồng",
+                explain: "Theo Điều 651 BLDS 2015 (Câu 263 PDF): Hàng thừa kế thứ nhất gồm vợ và $2$ con ruột ($3$ suất thừa kế bằng nhau).\nMỗi người được hưởng: $\\dfrac{900}{3} = 300$ (triệu đồng)."
+            },
+            {
+                id: "P3-10",
+                topic: "Luật Lao động - Nghỉ lễ, tết",
+                text: "Theo Bộ luật Lao động năm 2019, trong một năm người lao động được nghỉ làm việc, hưởng nguyên lương vào các ngày lễ, tết tối thiểu bao nhiêu ngày?",
+                answer: 11,
+                tolerance: 0,
+                unit: "ngày",
+                explain: "Theo Điều 112 BLLĐ 2019 (Câu 321 PDF), người lao động được nghỉ lễ, tết hưởng nguyên lương tổng cộng $11$ ngày trong năm."
+            }
+        ]
+    };
+
+    /**
+     * =========================================================================
+     * 3. TRẠNG THÁI ỨNG DỤNG & LƯU TRỮ LOCALSTORAGE
+     * =========================================================================
+     */
+    const STORAGE_KEY = "pldc_quiz_app_v1";
+
+    let state = {
+        mode: "practice", // "practice" | "mock"
+        currentPart: 1,   // 1 | 2 | 3
+        currentIndex: 0,
+        settings: {
+            autoNext: false,
+            suddenDeath: false,
+            soundEnabled: true
+        },
+        // Bộ câu hỏi đang hiển thị (toàn bộ ngân hàng hoặc 18+4+6 của đề thi thử)
+        activeSet: {
+            part1: [],
+            part2: [],
+            part3: []
+        },
+        // Lưu câu trả lời của người dùng theo ID câu hỏi
+        answers: {
+            part1: {}, // { [id]: { selected: number, isCorrect: boolean } }
+            part2: {}, // { [id]: { choices: [bool|null x4], submitted: boolean, score: number, correctCount: number } }
+            part3: {}  // { [id]: { rawInput: string, numValue: number, isCorrect: boolean } }
+        }
+    };
+
+    let autoNextTimer = null;
+
+    // Khởi tạo dữ liệu mặc định từ QUESTION_BANK
+    function initDefaultSet() {
+        state.activeSet.part1 = JSON.parse(JSON.stringify(QUESTION_BANK.part1));
+        state.activeSet.part2 = JSON.parse(JSON.stringify(QUESTION_BANK.part2));
+        state.activeSet.part3 = JSON.parse(JSON.stringify(QUESTION_BANK.part3));
+    }
+
+    function saveState() {
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+            console.warn("Không thể lưu localStorage:", e);
+        }
+    }
+
+    function loadState() {
+        try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.activeSet && parsed.activeSet.part1?.length > 0) {
+                    state = { ...state, ...parsed };
+                    return;
+                }
+            }
+        } catch (e) {
+            console.warn("Lỗi đọc localStorage:", e);
+        }
+        initDefaultSet();
+    }
+
+    /**
+     * =========================================================================
+     * 4. HỆ THỐNG ÂM THANH TONE.JS (CHUÔNG VUI KHI ĐÚNG, ÂM TRẦM KHI SAI)
+     * =========================================================================
+     */
+    let synth = null;
+    async function playFeedbackSound(isCorrect) {
+        if (!state.settings.soundEnabled || typeof Tone === "undefined") return;
+        try {
+            if (Tone.context.state !== "running") {
+                await Tone.start();
+            }
+            if (!synth) {
+                synth = new Tone.PolySynth(Tone.Synth, {
+                    oscillator: { type: "triangle" },
+                    envelope: { attack: 0.01, decay: 0.15, sustain: 0.05, release: 0.3 }
+                }).toDestination();
+                synth.volume.value = -6;
+            }
+            const now = Tone.now();
+            if (isCorrect) {
+                // Hợp âm chuông vui tai (C5 -> E5 -> G5)
+                synth.triggerAttackRelease("C5", "16n", now);
+                synth.triggerAttackRelease("E5", "16n", now + 0.07);
+                synth.triggerAttackRelease("G5", "8n", now + 0.14);
+            } else {
+                // Âm trầm báo sai (F3 -> D3)
+                synth.triggerAttackRelease("F3", "16n", now);
+                synth.triggerAttackRelease("D3", "8n", now + 0.11);
+            }
+        } catch (e) {
+            // Bỏ qua nếu trình duyệt chặn autoplay audio
+        }
+    }
+
+    function toggleSound() {
+        state.settings.soundEnabled = !state.settings.soundEnabled;
+        saveState();
+        updateToolbarUI();
+        if (state.settings.soundEnabled) playFeedbackSound(true);
+    }
+
+    /**
+     * =========================================================================
+     * 5. CHẾ ĐỘ ĐỀ THI THỬ (THANG ĐIỂM 10: 18 P1 + 4 P2 + 6 P3) & TIỆN ÍCH
+     * =========================================================================
+     */
+    function shuffleArray(arr) {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+    }
+
+    function startMockExam() {
+        clearTimeout(autoNextTimer);
+        state.mode = "mock";
+        state.currentPart = 1;
+        state.currentIndex = 0;
+        state.answers = { part1: {}, part2: {}, part3: {} };
+
+        // Bốc ngẫu nhiên: 18 câu P1, 4 câu P2, 6 câu P3
+        state.activeSet.part1 = shuffleArray(JSON.parse(JSON.stringify(QUESTION_BANK.part1))).slice(0, 18);
+        state.activeSet.part2 = shuffleArray(JSON.parse(JSON.stringify(QUESTION_BANK.part2))).slice(0, 4);
+        state.activeSet.part3 = shuffleArray(JSON.parse(JSON.stringify(QUESTION_BANK.part3))).slice(0, 6);
+
+        saveState();
+        updateAllUI();
+    }
+
+    function handleMockExamBtn() {
+        if (state.mode === "mock") {
+            showModal({
+                icon: "📝",
+                iconBg: "bg-indigo-100 text-indigo-600",
+                title: "Tạo đề thi thử mới?",
+                subtitle: "Cấu trúc chuẩn: 18 câu P.I + 4 câu P.II + 6 câu P.III",
+                body: `<p>Hệ thống sẽ bốc ngẫu nhiên một đề thi mới theo thang điểm 10 và đặt lại điểm số hiện tại về <b>0,00 điểm</b>.</p>`,
+                actions: [
+                    { label: "Hủy", className: "flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs", onClick: closeModal },
+                    { label: "Tạo đề mới", className: "flex-1 py-2.5 rounded-xl bg-indigo-600 text-white font-bold text-xs", onClick: () => { closeModal(); startMockExam(); } }
+                ]
+            });
+        } else {
+            startMockExam();
+        }
+    }
+
+    function exitMockExam() {
+        clearTimeout(autoNextTimer);
+        state.mode = "practice";
+        state.currentPart = 1;
+        state.currentIndex = 0;
+        state.answers = { part1: {}, part2: {}, part3: {} };
+        initDefaultSet();
+        saveState();
+        updateAllUI();
+    }
+
+    function toggleAutoNext() {
+        state.settings.autoNext = !state.settings.autoNext;
+        saveState();
+        updateToolbarUI();
+    }
+
+    function toggleSuddenDeath() {
+        state.settings.suddenDeath = !state.settings.suddenDeath;
+        saveState();
+        updateToolbarUI();
+        if (state.settings.suddenDeath) {
+            showModal({
+                icon: "💀",
+                iconBg: "bg-rose-100 text-rose-600",
+                title: "Đã bật Chế độ Cực đoan!",
+                subtitle: "Thử thách sinh tử không khoan nhượng",
+                body: `<p>Khi bật chế độ này, nếu bạn trả lời <b>SAI</b> bất kỳ câu hỏi nào (ở cả Phần I, II hoặc III), toàn bộ tiến độ sẽ bị xóa sạch và bạn phải bắt đầu lại từ <b>Câu 1 - Phần I</b>!</p>`,
+                actions: [
+                    { label: "Sẵn sàng chinh phục", className: "w-full py-2.5 rounded-xl bg-rose-600 text-white font-bold text-xs", onClick: closeModal }
+                ]
+            });
+        }
+    }
+
+    function shufflePart1Options() {
+        // Xáo trộn 4 phương án A, B, C, D cho tất cả câu Phần I và cập nhật lại index đáp án đúng + lựa chọn đã chọn
+        state.activeSet.part1.forEach(q => {
+            const indexed = q.options.map((opt, idx) => ({
+                text: opt,
+                isCorrect: idx === q.correct,
+                oldIdx: idx
+            }));
+            const shuffled = shuffleArray(indexed);
+            q.options = shuffled.map(item => item.text);
+            q.correct = shuffled.findIndex(item => item.isCorrect);
+
+            const ans = state.answers.part1[q.id];
+            if (ans) {
+                ans.selected = shuffled.findIndex(item => item.oldIdx === ans.selected);
+            }
+        });
+        saveState();
+        renderCurrentQuestion();
+        renderQuestionStrip();
+    }
+
+    function confirmResetProgress() {
+        showModal({
+            icon: "↺",
+            iconBg: "bg-amber-100 text-amber-600",
+            title: "Làm lại từ đầu?",
+            subtitle: "Xóa toàn bộ lịch sử làm bài hiện tại",
+            body: `<p>Bạn có chắc chắn muốn xóa toàn bộ đáp án đã chọn và quay về <b>Câu 1 của Phần I</b> không?</p>`,
+            actions: [
+                { label: "Hủy", className: "flex-1 py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs", onClick: closeModal },
+                { label: "Xóa & Làm lại", className: "flex-1 py-2.5 rounded-xl bg-rose-600 text-white font-bold text-xs", onClick: () => { closeModal(); resetAllProgress(); } }
+            ]
+        });
+    }
+
+    function resetAllProgress() {
+        clearTimeout(autoNextTimer);
+        state.answers = { part1: {}, part2: {}, part3: {} };
+        state.currentPart = 1;
+        state.currentIndex = 0;
+        saveState();
+        updateAllUI();
+    }
+
+    // Xử lý khi sai trong chế độ Cực đoan (Sudden Death)
+    function triggerSuddenDeath(questionObj) {
+        clearTimeout(autoNextTimer);
+        showModal({
+            icon: "💀",
+            iconBg: "bg-rose-100 text-rose-600",
+            title: "CHẾ ĐỘ CỰC ĐOAN: BẠN ĐÃ SAI!",
+            subtitle: "Toàn bộ tiến độ sẽ được đặt lại về Câu 1 - Phần I",
+            body: `
+                <div class="font-semibold text-slate-900 mb-1">${questionObj.text}</div>
+                <div class="p-2.5 rounded-xl bg-white border border-rose-200 text-slate-700">
+                    <div class="font-bold text-rose-700 text-xs uppercase mb-1">💡 Giải thích đáp án đúng:</div>
+                    <div>${formatExplanationHTML(questionObj.explain)}</div>
+                </div>
+            `,
+            actions: [
+                {
+                    label: "Quay về Câu 1 Phần I",
+                    className: "w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shadow-sm",
+                    onClick: () => {
+                        closeModal();
+                        resetAllProgress();
+                    }
+                }
+            ]
+        });
+        typesetMath(document.getElementById("modal-body"));
+    }
+
+    /**
+     * =========================================================================
+     * 6. TÍNH ĐIỂM THỜI GIAN THỰC (THANG ĐIỂM 10 CHO ĐỀ THI THỬ / SỐ CÂU ĐÚNG)
+     * =========================================================================
+     */
+    function calculateScore() {
+        if (state.mode === "mock") {
+            let total = 0;
+            // Phần I: 0.25đ / câu đúng
+            state.activeSet.part1.forEach(q => {
+                if (state.answers.part1[q.id]?.isCorrect) total += 0.25;
+            });
+            // Phần II: 1 ý = 0.1đ; 2 ý = 0.25đ; 3 ý = 0.5đ; 4 ý = 1.0đ
+            state.activeSet.part2.forEach(q => {
+                const ans = state.answers.part2[q.id];
+                if (ans && ans.submitted) {
+                    total += ans.score;
+                }
+            });
+            // Phần III: 0.25đ / câu đúng
+            state.activeSet.part3.forEach(q => {
+                if (state.answers.part3[q.id]?.isCorrect) total += 0.25;
+            });
+            return {
+                label: "Điểm:",
+                value: `${total.toFixed(2).replace(".", ",")} / 10`
+            };
+        } else {
+            let correctCount = 0;
+            let answeredCount = 0;
+
+            state.activeSet.part1.forEach(q => {
+                const a = state.answers.part1[q.id];
+                if (a) { answeredCount++; if (a.isCorrect) correctCount++; }
+            });
+            state.activeSet.part2.forEach(q => {
+                const a = state.answers.part2[q.id];
+                if (a && a.submitted) { answeredCount++; if (a.correctCount === 4) correctCount++; }
+            });
+            state.activeSet.part3.forEach(q => {
+                const a = state.answers.part3[q.id];
+                if (a) { answeredCount++; if (a.isCorrect) correctCount++; }
+            });
+
+            return {
+                label: "Đúng:",
+                value: `${correctCount}/${answeredCount}`
+            };
+        }
+    }
+
+    /**
+     * =========================================================================
+     * 7. ĐIỀU HƯỚNG & CHUYỂN PHẦN / CHUYỂN CÂU
+     * =========================================================================
+     */
+    function getCurrentList() {
+        return state.activeSet[`part${state.currentPart}`] || [];
+    }
+
+    function switchPart(partNum) {
+        clearTimeout(autoNextTimer);
+        state.currentPart = partNum;
+        state.currentIndex = 0;
+        saveState();
+        updateAllUI();
+    }
+
+    function goToQuestion(idx) {
+        clearTimeout(autoNextTimer);
+        const list = getCurrentList();
+        if (idx >= 0 && idx < list.length) {
+            state.currentIndex = idx;
+            saveState();
+            renderQuestionStrip();
+            renderCurrentQuestion();
+            updateFooter();
+        }
+    }
+
+    function prevQuestion() {
+        if (state.currentIndex > 0) {
+            goToQuestion(state.currentIndex - 1);
+        } else if (state.currentPart > 1) {
+            state.currentPart -= 1;
+            const prevList = getCurrentList();
+            state.currentIndex = Math.max(0, prevList.length - 1);
+            saveState();
+            updateAllUI();
+        }
+    }
+
+    function nextQuestion() {
+        const list = getCurrentList();
+        if (state.currentIndex < list.length - 1) {
+            goToQuestion(state.currentIndex + 1);
+        } else if (state.currentPart < 3) {
+            state.currentPart += 1;
+            state.currentIndex = 0;
+            saveState();
+            updateAllUI();
+        }
+    }
+
+    function scheduleAutoNext() {
+        if (!state.settings.autoNext) return;
+        clearTimeout(autoNextTimer);
+        autoNextTimer = setTimeout(() => {
+            const list = getCurrentList();
+            if (state.currentIndex < list.length - 1 || state.currentPart < 3) {
+                nextQuestion();
+            }
+        }, 600);
+    }
+
+    /**
+     * =========================================================================
+     * 8. XỬ LÝ TRẢ LỜI CHO TỪNG ĐỊNH DẠNG (PHẦN I, II, III)
+     * =========================================================================
+     */
+    // PHẦN I: Chọn A, B, C, D chấm điểm tức thì
+    function selectPart1Option(optIndex) {
+        const list = getCurrentList();
+        const q = list[state.currentIndex];
+        if (!q) return;
+
+        // Cho phép bấm lại nếu muốn ôn tập (trừ chế độ thi thử đã chốt)
+        if (state.mode === "mock" && state.answers.part1[q.id]) return;
+
+        const isCorrect = optIndex === q.correct;
+        state.answers.part1[q.id] = {
+            selected: optIndex,
+            isCorrect
+        };
+        saveState();
+
+        playFeedbackSound(isCorrect);
+        updateScoreUI();
+        renderQuestionStrip();
+        renderCurrentQuestion();
+
+        if (!isCorrect && state.settings.suddenDeath) {
+            setTimeout(() => triggerSuddenDeath(q), 250);
+            return;
+        }
+
+        if (isCorrect) {
+            scheduleAutoNext();
+        }
+    }
+
+    // PHẦN II: Chọn Đúng / Sai cho từng ý a, b, c, d
+    function selectPart2Choice(stmtIdx, boolVal) {
+        const q = getCurrentList()[state.currentIndex];
+        if (!q) return;
+
+        let ans = state.answers.part2[q.id];
+        if (ans && ans.submitted && state.mode === "mock") return;
+
+        if (!ans || ans.submitted) {
+            ans = {
+                choices: [null, null, null, null],
+                submitted: false,
+                score: 0,
+                correctCount: 0
+            };
+        }
+        ans.choices[stmtIdx] = boolVal;
+        state.answers.part2[q.id] = ans;
+        saveState();
+        renderCurrentQuestion();
+    }
+
+    function submitPart2() {
+        const q = getCurrentList()[state.currentIndex];
+        if (!q) return;
+        const ans = state.answers.part2[q.id];
+        if (!ans || ans.choices.includes(null)) return;
+
+        let correctCount = 0;
+        q.statements.forEach((st, idx) => {
+            if (ans.choices[idx] === st.answer) correctCount++;
+        });
+
+        // Quy tắc tính điểm chuẩn THPT: 1 ý = 0.1; 2 ý = 0.25; 3 ý = 0.5; 4 ý = 1.0
+        const scoreMap = { 0: 0, 1: 0.1, 2: 0.25, 3: 0.5, 4: 1.0 };
+        ans.submitted = true;
+        ans.correctCount = correctCount;
+        ans.score = scoreMap[correctCount];
+
+        state.answers.part2[q.id] = ans;
+        saveState();
+
+        const isPerfect = correctCount === 4;
+        playFeedbackSound(isPerfect);
+        updateScoreUI();
+        renderQuestionStrip();
+        renderCurrentQuestion();
+
+        if (!isPerfect && state.settings.suddenDeath) {
+            setTimeout(() => triggerSuddenDeath(q), 300);
+            return;
+        }
+
+        if (isPerfect) {
+            scheduleAutoNext();
+        }
+    }
+
+    // PHẦN III: Trả lời ngắn (chấp nhận cả dấu phẩy và dấu chấm thập phân)
+    function submitPart3() {
+        const q = getCurrentList()[state.currentIndex];
+        if (!q) return;
+        if (state.mode === "mock" && state.answers.part3[q.id]) return;
+
+        const inputEl = document.getElementById("short-answer-input");
+        if (!inputEl) return;
+
+        const raw = inputEl.value.trim();
+        if (!raw) {
+            inputEl.focus();
+            inputEl.classList.add("ring-2", "ring-rose-500");
+            return;
+        }
+
+        // Chuẩn hóa dấu phẩy thành dấu chấm
+        const normalized = raw.replace(/\s+/g, "").replace(",", ".");
+        const numVal = parseFloat(normalized);
+
+        if (isNaN(numVal)) {
+            inputEl.focus();
+            inputEl.classList.add("ring-2", "ring-rose-500");
+            return;
+        }
+
+        const tol = q.tolerance !== undefined ? q.tolerance : 0.01;
+        const isCorrect = Math.abs(numVal - q.answer) <= tol;
+
+        state.answers.part3[q.id] = {
+            rawInput: raw,
+            numValue: numVal,
+            isCorrect
+        };
+        saveState();
+
+        playFeedbackSound(isCorrect);
+        updateScoreUI();
+        renderQuestionStrip();
+        renderCurrentQuestion();
+
+        if (!isCorrect && state.settings.suddenDeath) {
+            setTimeout(() => triggerSuddenDeath(q), 300);
+            return;
+        }
+
+        if (isCorrect) {
+            scheduleAutoNext();
+        }
+    }
+
+    /**
+     * =========================================================================
+     * 9. RENDER GIAO DIỆN & TỐI ƯU HIỂN THỊ MOBILE 390x844
+     * =========================================================================
+     */
+    function formatExplanationHTML(text) {
+        if (!text) return "";
+        return text.split("\n").map(line => `<p>${line}</p>`).join("");
+    }
+
+    function typesetMath(element) {
+        if (window.MathJax && window.MathJax.typesetPromise) {
+            window.MathJax.typesetPromise(element ? [element] : undefined).catch(() => {});
+        }
+    }
+
+    function updateToolbarUI() {
+        // Mode badge & Mock buttons
+        const modeBadge = document.getElementById("mode-badge");
+        const mockBtnText = document.getElementById("mock-btn-text");
+        const exitMockBtn = document.getElementById("btn-exit-mock");
+
+        if (state.mode === "mock") {
+            modeBadge.textContent = "Đề thi thử";
+            modeBadge.className = "text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-100 text-amber-800 border border-amber-300 shrink-0";
+            mockBtnText.textContent = "Đề khác";
+            exitMockBtn.classList.remove("hidden");
+        } else {
+            modeBadge.textContent = "Ôn tập";
+            modeBadge.className = "text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 shrink-0";
+            mockBtnText.textContent = "Tạo đề";
+            exitMockBtn.classList.add("hidden");
+        }
+
+        // Auto-next button
+        const btnAuto = document.getElementById("btn-autonext");
+        if (state.settings.autoNext) {
+            btnAuto.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-bold bg-emerald-600 text-white shadow-xs active:scale-95 transition shrink-0";
+        } else {
+            btnAuto.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 active:scale-95 transition shrink-0";
+        }
+
+        // Sudden Death button
+        const btnSD = document.getElementById("btn-suddendeath");
+        if (state.settings.suddenDeath) {
+            btnSD.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-bold bg-rose-600 text-white shadow-xs active:scale-95 transition shrink-0";
+        } else {
+            btnSD.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 active:scale-95 transition shrink-0";
+        }
+
+        // Sound icon
+        document.getElementById("sound-icon").textContent = state.settings.soundEnabled ? "🔊" : "🔇";
+
+        // Tabs counts & active state
+        document.getElementById("count-p1").textContent = state.activeSet.part1.length;
+        document.getElementById("count-p2").textContent = state.activeSet.part2.length;
+        document.getElementById("count-p3").textContent = state.activeSet.part3.length;
+
+        [1, 2, 3].forEach(p => {
+            const tab = document.getElementById(`tab-part-${p}`);
+            if (state.currentPart === p) {
+                tab.className = "py-1 px-2 rounded-lg text-[11.5px] font-bold transition text-center truncate bg-white text-indigo-700 shadow-xs";
+            } else {
+                tab.className = "py-1 px-2 rounded-lg text-[11.5px] font-bold transition text-center truncate text-slate-600 hover:text-slate-900";
+            }
+        });
+    }
+
+    function updateScoreUI() {
+        const sc = calculateScore();
+        document.getElementById("score-label").textContent = sc.label;
+        document.getElementById("score-value").textContent = sc.value;
+    }
+
+    function renderQuestionStrip() {
+        const strip = document.getElementById("question-strip");
+        const list = getCurrentList();
+        const partKey = `part${state.currentPart}`;
+
+        strip.innerHTML = list.map((q, idx) => {
+            const isCurrent = idx === state.currentIndex;
+            const ans = state.answers[partKey][q.id];
+
+            let statusClass = "bg-slate-100 text-slate-700 border-slate-200";
+            if (state.currentPart === 1 && ans) {
+                statusClass = ans.isCorrect
+                    ? "bg-emerald-500 text-white border-emerald-600"
+                    : "bg-rose-500 text-white border-rose-600";
+            } else if (state.currentPart === 2 && ans && ans.submitted) {
+                statusClass = ans.correctCount === 4
+                    ? "bg-emerald-500 text-white border-emerald-600"
+                    : (ans.correctCount > 0 ? "bg-amber-500 text-white border-amber-600" : "bg-rose-500 text-white border-rose-600");
+            } else if (state.currentPart === 3 && ans) {
+                statusClass = ans.isCorrect
+                    ? "bg-emerald-500 text-white border-emerald-600"
+                    : "bg-rose-500 text-white border-rose-600";
+            }
+
+            const ringClass = isCurrent ? "ring-2 ring-indigo-600 ring-offset-1 font-extrabold scale-105" : "font-semibold";
+
+            return `
+                <button
+                    id="strip-btn-${idx}"
+                    onclick="goToQuestion(${idx})"
+                    style="width:34px; height:34px; min-width:34px;"
+                    class="rounded-xl border text-[12px] flex items-center justify-center transition ${statusClass} ${ringClass}"
+                >
+                    ${idx + 1}
+                </button>
+            `;
+        }).join("");
+
+        // Tự động cuộn mượt đưa câu đang làm vào chính giữa thanh trượt
+        const activeBtn = document.getElementById(`strip-btn-${state.currentIndex}`);
+        if (activeBtn) {
+            activeBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
+    }
+
+    function renderCurrentQuestion() {
+        const list = getCurrentList();
+        const q = list[state.currentIndex];
+        if (!q) return;
+
+        // Cuộn vùng đề bài lên đầu mỗi khi chuyển câu
+        const mainScroll = document.getElementById("main-scroll");
+        if (mainScroll) mainScroll.scrollTop = 0;
+
+        // Header thông tin câu
+        const partRom = state.currentPart === 1 ? "Phần I" : (state.currentPart === 2 ? "Phần II" : "Phần III");
+        const pdfBadge = q.pdfNum ? ` • Câu ${q.pdfNum} PDF` : "";
+        document.getElementById("q-tag").textContent = `Câu ${state.currentIndex + 1} • ${partRom}${pdfBadge}`;
+        document.getElementById("q-topic").textContent = q.topic || "Pháp luật đại cương";
+        document.getElementById("q-text").innerHTML = q.text;
+
+        // Đồ thị / Sơ đồ SVG
+        const svgBox = document.getElementById("q-svg");
+        if (q.svg && SVG_DIAGRAMS[q.svg]) {
+            svgBox.innerHTML = SVG_DIAGRAMS[q.svg];
+            svgBox.classList.remove("hidden");
+        } else {
+            svgBox.innerHTML = "";
+            svgBox.classList.add("hidden");
+        }
+
+        const answerArea = document.getElementById("answer-area");
+        const expBox = document.getElementById("explanation-box");
+        const expIcon = document.getElementById("exp-icon");
+        const expTitle = document.getElementById("exp-title");
+        const expContent = document.getElementById("exp-content");
+
+        expBox.classList.add("hidden");
+
+        // ==================== RENDER PHẦN I: A, B, C, D ====================
+        if (state.currentPart === 1) {
+            const letters = ["A", "B", "C", "D"];
+            const ans = state.answers.part1[q.id];
+
+            answerArea.innerHTML = q.options.map((opt, idx) => {
+                let cardStyle = "bg-white border-slate-200 text-slate-800 hover:border-indigo-300";
+                let badgeStyle = "bg-slate-100 text-slate-700";
+
+                if (ans) {
+                    if (idx === q.correct) {
+                        cardStyle = "bg-emerald-50 border-emerald-500 text-emerald-950 font-semibold";
+                        badgeStyle = "bg-emerald-600 text-white";
+                    } else if (idx === ans.selected && !ans.isCorrect) {
+                        cardStyle = "bg-rose-50 border-rose-500 text-rose-950";
+                        badgeStyle = "bg-rose-600 text-white";
+                    } else {
+                        cardStyle = "bg-white/70 border-slate-200 text-slate-500";
+                    }
+                }
+
+                return `
+                    <button
+                        onclick="selectPart1Option(${idx})"
+                        class="option-btn w-full text-left p-3 rounded-2xl border-2 flex items-start gap-2.5 shadow-2xs ${cardStyle}"
+                    >
+                        <span class="w-7 h-7 rounded-xl text-[13px] font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${badgeStyle}">
+                            ${letters[idx]}
+                        </span>
+                        <span class="text-[14.5px] leading-[1.45] break-words flex-1">${opt}</span>
+                    </button>
+                `;
+            }).join("");
+
+            if (ans) {
+                expBox.classList.remove("hidden");
+                if (ans.isCorrect) {
+                    expBox.className = "animate-explain rounded-2xl p-3.5 border border-emerald-200 bg-emerald-50/80 shadow-xs";
+                    expIcon.textContent = "✅";
+                    expTitle.textContent = `Chính xác! Đáp án đúng là ${letters[q.correct]}`;
+                    expTitle.className = "text-[13.5px] font-extrabold text-emerald-800";
+                } else {
+                    expBox.className = "animate-explain rounded-2xl p-3.5 border border-rose-200 bg-rose-50/80 shadow-xs";
+                    expIcon.textContent = "❌";
+                    expTitle.textContent = `Chưa chính xác! Đáp án đúng là ${letters[q.correct]}`;
+                    expTitle.className = "text-[13.5px] font-extrabold text-rose-800";
+                }
+                expContent.innerHTML = formatExplanationHTML(q.explain);
+            }
+        }
+
+        // ==================== RENDER PHẦN II: ĐÚNG / SAI 4 Ý ====================
+        else if (state.currentPart === 2) {
+            const ans = state.answers.part2[q.id] || { choices: [null, null, null, null], submitted: false, score: 0, correctCount: 0 };
+            const allSelected = !ans.choices.includes(null);
+
+            const rowsHTML = q.statements.map((st, idx) => {
+                const userChoice = ans.choices[idx];
+                let rowBg = "bg-white border-slate-200";
+                let statusTag = "";
+
+                if (ans.submitted) {
+                    const ok = userChoice === st.answer;
+                    rowBg = ok ? "bg-emerald-50/70 border-emerald-300" : "bg-rose-50/70 border-rose-300";
+                    statusTag = ok
+                        ? `<span class="text-[11px] font-bold text-emerald-700">✓ Đúng ý (${st.answer ? "Đúng" : "Sai"})</span>`
+                        : `<span class="text-[11px] font-bold text-rose-700">✗ Đáp án: ${st.answer ? "Đúng" : "Sai"}</span>`;
+                }
+
+                const btnTrueStyle = userChoice === true
+                    ? (ans.submitted ? (st.answer === true ? "bg-emerald-600 text-white border-emerald-600" : "bg-rose-600 text-white border-rose-600") : "bg-indigo-600 text-white border-indigo-600")
+                    : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100";
+
+                const btnFalseStyle = userChoice === false
+                    ? (ans.submitted ? (st.answer === false ? "bg-emerald-600 text-white border-emerald-600" : "bg-rose-600 text-white border-rose-600") : "bg-indigo-600 text-white border-indigo-600")
+                    : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100";
+
+                return `
+                    <div class="p-3 rounded-2xl border ${rowBg} space-y-2 shadow-2xs">
+                        <div class="text-[14.5px] leading-[1.45] text-slate-800">
+                            <span class="font-extrabold text-indigo-700 mr-1">${st.label}</span>
+                            <span>${st.text}</span>
+                        </div>
+                        <div class="flex items-center justify-between gap-2 pt-0.5">
+                            <div class="flex items-center gap-2.5 flex-1">
+                                <button
+                                    onclick="selectPart2Choice(${idx}, true)"
+                                    class="option-btn flex-1 rounded-xl border-2 font-bold text-[13.5px] flex items-center justify-center gap-1 ${btnTrueStyle}"
+                                >
+                                    <span>Đúng</span>
+                                </button>
+                                <button
+                                    onclick="selectPart2Choice(${idx}, false)"
+                                    class="option-btn flex-1 rounded-xl border-2 font-bold text-[13.5px] flex items-center justify-center gap-1 ${btnFalseStyle}"
+                                >
+                                    <span>Sai</span>
+                                </button>
+                            </div>
+                        </div>
+                        ${statusTag ? `<div class="pt-0.5">${statusTag}</div>` : ""}
+                    </div>
+                `;
+            }).join("");
+
+            const submitBtnHTML = (!ans.submitted || state.mode === "practice") ? `
+                <button
+                    onclick="submitPart2()"
+                    ${!allSelected ? "disabled" : ""}
+                    class="w-full h-12 rounded-2xl bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 text-white font-extrabold text-[14px] shadow-sm transition active:scale-98"
+                >
+                    ${ans.submitted ? "Kiểm tra lại đáp án" : (allSelected ? "Kiểm tra kết quả (4/4 ý)" : "Hãy chọn Đúng/Sai đủ 4 ý a, b, c, d")}
+                </button>
+            ` : "";
+
+            answerArea.innerHTML = rowsHTML + submitBtnHTML;
+
+            if (ans.submitted) {
+                expBox.classList.remove("hidden");
+                const isPerfect = ans.correctCount === 4;
+                expBox.className = isPerfect
+                    ? "animate-explain rounded-2xl p-3.5 border border-emerald-200 bg-emerald-50/80 shadow-xs"
+                    : "animate-explain rounded-2xl p-3.5 border border-amber-200 bg-amber-50/80 shadow-xs";
+                expIcon.textContent = isPerfect ? "🎉" : "📌";
+                expTitle.textContent = `Đúng ${ans.correctCount}/4 ý (+${ans.score.toString().replace(".", ",")} điểm)`;
+                expTitle.className = isPerfect ? "text-[13.5px] font-extrabold text-emerald-800" : "text-[13.5px] font-extrabold text-amber-900";
+                expContent.innerHTML = formatExplanationHTML(q.explain);
+            }
+        }
+
+        // ==================== RENDER PHẦN III: TRẢ LỜI NGẮN ====================
+        else if (state.currentPart === 3) {
+            const ans = state.answers.part3[q.id];
+            const disabledAttr = (ans && state.mode === "mock") ? "disabled" : "";
+
+            answerArea.innerHTML = `
+                <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-2xs space-y-3">
+                    <label for="short-answer-input" class="block text-[12.5px] font-bold text-slate-600">
+                        Nhập đáp án số (hỗ trợ cả dấu phẩy "," và dấu chấm "."):
+                    </label>
+                    <div class="flex items-center gap-2">
+                        <input
+                            id="short-answer-input"
+                            type="text"
+                            inputmode="decimal"
+                            placeholder="VD: 8,5 hoặc 120"
+                            value="${ans ? ans.rawInput : ""}"
+                            ${disabledAttr}
+                            onkeydown="if(event.key==='Enter') submitPart3()"
+                            class="flex-1 h-12 px-3.5 rounded-xl border-2 border-slate-300 focus:border-indigo-600 focus:outline-hidden text-[16px] font-bold text-slate-900 bg-slate-50"
+                        />
+                        ${q.unit ? `<span class="text-[13px] font-bold text-slate-500 shrink-0">${q.unit}</span>` : ""}
+                    </div>
+                    ${(!ans || state.mode === "practice") ? `
+                        <button
+                            onclick="submitPart3()"
+                            class="w-full h-12 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-[14px] shadow-sm active:scale-98 transition"
+                        >
+                            Kiểm tra đáp án
+                        </button>
+                    ` : ""}
+                </div>
+            `;
+
+            if (ans) {
+                expBox.classList.remove("hidden");
+                if (ans.isCorrect) {
+                    expBox.className = "animate-explain rounded-2xl p-3.5 border border-emerald-200 bg-emerald-50/80 shadow-xs";
+                    expIcon.textContent = "✅";
+                    expTitle.textContent = `Chính xác! Đáp án là ${q.answer.toString().replace(".", ",")} ${q.unit || ""}`;
+                    expTitle.className = "text-[13.5px] font-extrabold text-emerald-800";
+                } else {
+                    expBox.className = "animate-explain rounded-2xl p-3.5 border border-rose-200 bg-rose-50/80 shadow-xs";
+                    expIcon.textContent = "❌";
+                    expTitle.textContent = `Chưa đúng! Đáp án chuẩn là ${q.answer.toString().replace(".", ",")} ${q.unit || ""}`;
+                    expTitle.className = "text-[13.5px] font-extrabold text-rose-800";
+                }
+                expContent.innerHTML = formatExplanationHTML(q.explain);
+            }
+        }
+
+        // Render lại công thức MathJax
+        typesetMath(document.getElementById("main-scroll"));
+    }
+
+    function updateFooter() {
+        const list = getCurrentList();
+        const partName = state.currentPart === 1 ? "Phần I • Trắc nghiệm" : (state.currentPart === 2 ? "Phần II • Đúng/Sai" : "Phần III • Trả lời ngắn");
+
+        document.getElementById("footer-pos").textContent = `${state.currentIndex + 1} / ${list.length}`;
+        document.getElementById("footer-part-name").textContent = partName;
+
+        const isFirst = state.currentPart === 1 && state.currentIndex === 0;
+        const isLast = state.currentPart === 3 && state.currentIndex === list.length - 1;
+
+        document.getElementById("btn-prev").disabled = isFirst;
+        document.getElementById("btn-next").disabled = isLast;
+    }
+
+    function updateAllUI() {
+        updateToolbarUI();
+        updateScoreUI();
+        renderQuestionStrip();
+        renderCurrentQuestion();
+        updateFooter();
+    }
+
+    /**
+     * =========================================================================
+     * 10. HỆ THỐNG MODAL TÙY CHỈNH (KHÔNG BAO GIỜ DÙNG ALERT/CONFIRM TRÌNH DUYỆT)
+     * =========================================================================
+     */
+    function showModal({ icon, iconBg, title, subtitle, body, actions }) {
+        const modal = document.getElementById("custom-modal");
+        const badge = document.getElementById("modal-badge");
+        badge.textContent = icon || "ℹ️";
+        badge.className = `w-10 h-10 rounded-2xl flex items-center justify-center text-xl font-bold shrink-0 ${iconBg || "bg-indigo-100 text-indigo-600"}`;
+
+        document.getElementById("modal-title").textContent = title || "";
+        document.getElementById("modal-subtitle").textContent = subtitle || "";
+        document.getElementById("modal-body").innerHTML = body || "";
+
+        const actionsEl = document.getElementById("modal-actions");
+        actionsEl.innerHTML = "";
+        (actions || []).forEach(act => {
+            const btn = document.createElement("button");
+            btn.textContent = act.label;
+            btn.className = act.className;
+            btn.onclick = act.onClick;
+            actionsEl.appendChild(btn);
+        });
+
+        modal.classList.remove("hidden");
+    }
+
+    function closeModal() {
+        document.getElementById("custom-modal").classList.add("hidden");
+    }
+
+    // Khởi chạy ứng dụng khi tải trang
+    window.addEventListener("DOMContentLoaded", () => {
+        loadState();
+        updateAllUI();
+    });
+    </script>
+</body>
+</html>

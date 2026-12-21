@@ -525,6 +525,2039 @@ const QUESTION_BANK = [
     answer: 2,
     explanation: "Đáp án theo tài liệu PDF: C.",
     theory: "Nguồn gốc pháp luật."
+  },
+  {
+    stt: 45,
+    question: "Trong lịch sử đã xuất hiện những kiểu pháp luật gì?",
+    options: [
+      "Pháp luật chủ nô, pháp luật phong kiến và pháp luật tư sản.",
+      "Pháp luật chủ nô, pháp luật phong kiến.",
+      "Pháp luật tư sản, pháp luật phong kiến.",
+      "Pháp luật chủ nô, pháp luật phong kiến, pháp luật tư sản và pháp luật xã hội chủ nghĩa."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Kiểu pháp luật."
+  },
+  {
+    stt: 46,
+    question: "Theo quan điểm chủ nghĩa Mác-Lênin, pháp luật chỉ có thể hình thành bằng con đường?",
+    options: [
+      "Cá nhân.",
+      "Pháp nhân.",
+      "Nhà nước.",
+      "Chính trị."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nguồn gốc pháp luật."
+  },
+  {
+    stt: 47,
+    question: "Pháp luật mang tính xã hội vì:",
+    options: [
+      "Pháp luật không phải là công cụ quản lý xã hội.",
+      "Pháp luật được hình thành do ý chí của pháp nhân.",
+      "Pháp luật là công cụ quản lý xã hội.",
+      "Pháp luật do giai cấp thống trị ban hành"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bản chất của pháp luật."
+  },
+  {
+    stt: 48,
+    question: "Hình thức pháp luật xuất hiện sớm nhất và được sử dụng nhiều trong các nhà nước chủ nô và nhà nước phong kiến là:",
+    options: [
+      "Văn bản quy phạm pháp luật.",
+      "Tiền lệ pháp.",
+      "Tập quán pháp.",
+      "Án lệ"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình thức pháp luật."
+  },
+  {
+    stt: 49,
+    question: "Văn bản nào là văn bản quy phạm pháp luật?",
+    options: [
+      "Công văn.",
+      "Bản án.",
+      "Lệnh của Chủ tịch nước.",
+      "Thông báo."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 50,
+    question: "Nghị định là văn bản quy phạm pháp luật do cơ quan Nhà nước có thẩm quyền nào ban hành?",
+    options: [
+      "Chính phủ.",
+      "Ủy ban Thường vụ Quốc hội.",
+      "Thủ tướng Chính phủ.",
+      "Chủ tịch nước."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 51,
+    question: "Ở Việt Nam hiện nay, thẩm quyền thông qua án lệ thuộc về...",
+    options: [
+      "Hội đồng thẩm phán Tòa án nhân dân cấp cao.",
+      "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "Chánh án Tòa án nhân dân tối cao.",
+      "Chánh án tòa án nhân dân cấp cao."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Án lệ."
+  },
+  {
+    stt: 52,
+    question: "Ở Việt Nam hiện nay, thẩm quyền công bố án lệ thuộc về...",
+    options: [
+      "Hội đồng thẩm phán Tòa án nhân dân cấp cao.",
+      "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "Chánh án Tòa án nhân dân tối cao.",
+      "Chánh án tòa án nhân dân cấp cao."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Án lệ."
+  },
+  {
+    stt: 53,
+    question: "Theo quan điểm chủ nghĩa Mác-Lênin \".......là hình thức Nhà nước thừa nhận một số tập quán đã lưu truyền trong xã hội, phù hợp với lợi ích của giai cấp thống trị và nâng chúng lên thành pháp luật”. Đây là khái niệm:",
+    options: [
+      "Tiền lệ pháp.",
+      "Văn bản quy phạm pháp luật.",
+      "Tập quán pháp.",
+      "Quy phạm pháp luật."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình thức pháp luật."
+  },
+  {
+    stt: 54,
+    question: "“Nhà nước thừa nhận các quyết định của cơ quan hành chính hoặc xét xử đã có hiệu lực pháp luật và lấy đó làm căn cứ pháp lý để áp dụng cho các vụ việc cùng tính chất xảy ra sau này trong trường hợp pháp luật không quy định hoặc quy định không rõ”. Đây là khái niệm:",
+    options: [
+      "Tập quán pháp.",
+      "Tiền lệ pháp.",
+      "Văn bản quy phạm pháp luật.",
+      "Quy phạm pháp luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hình thức pháp luật."
+  },
+  {
+    stt: 55,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật 2015 thì văn bản nào sau đây là văn bản quy phạm pháp luật:",
+    options: [
+      "Hiến pháp, Tờ trình.",
+      "Luật, Công văn.",
+      "Nghị quyết của Quốc hội, Thông báo.",
+      "Hiến pháp, Luật, Nghị quyết của Quốc hội."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 56,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật Việt Nam, Quốc hội là cơ quan có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức:",
+    options: [
+      "Hiến pháp, Luật, Nghị quyết.",
+      "Pháp lệnh, Nghị quyết.",
+      "Lệnh, Quyết định.",
+      "Nghị định, Lệnh."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 57,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật Việt Nam, Chủ tịch nước có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức:",
+    options: [
+      "Lệnh, Nghị định.",
+      "Lệnh, Pháp lệnh.",
+      "Lệnh, Quyết định.",
+      "Lệnh, Thông tư."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 58,
+    question: "Văn bản nào có giá trị pháp lý cao nhất trong các văn bản quy phạm pháp luật ở nước ta:",
+    options: [
+      "Hiến pháp.",
+      "Luật.",
+      "Nghị định.",
+      "Thông tư."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hệ thống văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 59,
+    question: "Nhận định nào sai khi nói về vai trò của pháp luật?",
+    options: [
+      "Pháp luật là cơ sở để thiết lập, củng cố và tăng cường quyền lực Nhà nước.",
+      "Pháp luật là phương tiện để Nhà nước quản lí kinh tế, xã hội.",
+      "Pháp luật không tạo ra môi trường ổn định cho việc thiết lập mối quan hệ giữa các nước.",
+      "Pháp luật là phương tiện để nhân dân bảo vệ quyền chính đáng của mình."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Vai trò của pháp luật."
+  },
+  {
+    stt: 60,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật thì văn bản nào sau đây là văn bản dưới luật",
+    options: [
+      "Nghị định",
+      "Thông tư",
+      "Pháp lệnh",
+      "Nghị định, Thông tư và Pháp lệnh"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 61,
+    question: "Để đảm bảo nguyên tắc thống nhất trong việc xây dựng và áp dụng pháp luật thì cần phải:",
+    options: [
+      "Tôn trọng tính tối cao của Hiến pháp và Luật.",
+      "Đảm bảo tính thống nhất của pháp luật.",
+      "Tôn trọng tính tối cao của Hiến pháp và Luật; Đảm bảo tính thống nhất của pháp luật.",
+      "Sử dụng ngôn ngữ pháp lý trong các văn bản quy phạm pháp luật."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nguyên tắc xây dựng và áp dụng pháp luật."
+  },
+  {
+    stt: 62,
+    question: "Tính giai cấp của pháp luật thể hiện ở chỗ:",
+    options: [
+      "Pháp luật là sản phẩm của xã hội có giai cấp.",
+      "Pháp luật là ý chí của giai cấp thống trị.",
+      "Pháp luật là công cụ để điều chỉnh các mối quan hệ xã hội.",
+      "Pháp luật là ý chí, sản phẩm của giai cấp thống trị để điều chỉnh các mối quan hệ xã hội."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bản chất của pháp luật."
+  },
+  {
+    stt: 63,
+    question: "Pháp luật và pháp chế có mối quan hệ như thế nào?",
+    options: [
+      "Pháp luật và pháp chế là hai phạm trù đồng nhất với nhau.",
+      "Pháp luật là tiền đề của pháp chế, còn pháp chế là phương tiện để bảo đảm cho pháp luật được thực hiện.",
+      "Pháp luật và pháp chế là hai phạm trù độc lập và không có quan hệ với nhau.",
+      "Tình trạng pháp chế không phụ thuộc vào pháp luật mà chỉ phụ thuộc vào ý thức pháp luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Pháp luật và pháp chế."
+  },
+  {
+    stt: 64,
+    question: "Pháp luật và đạo đức có điểm gì khác nhau?",
+    options: [
+      "Pháp luật điều chỉnh quan hệ xã hội còn đạo đức thì không điều chỉnh quan hệ xã hội.",
+      "Pháp luật mang tính bắt buộc chung còn đạo đức thì không mang tính bắt buộc chung.",
+      "Pháp luật là quy tắc xử sự của con người trong xã hội còn đạo đức không là quy tắc xử sự của con người trong xã hội.",
+      "Đều là quy tắc xử sự"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Pháp luật và đạo đức."
+  },
+  {
+    stt: 65,
+    question: "Vai trò, giá trị xã hội của pháp luật được biểu hiện như thế nào?",
+    options: [
+      "Pháp luật phải thể hiện ý chí bảo vệ lợi ích của tất cả các thành viên trong xã hội.",
+      "Pháp luật phải điều chỉnh được tất cả các quan hệ phát sinh trong đời sống xã hội.",
+      "Pháp luật thể hiện ý chí của giai cấp thống trị.",
+      "Pháp luật thể hiện ý chí của Nhà nước"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Vai trò của pháp luật."
+  },
+  {
+    stt: 66,
+    question: "Pháp luật tồn tại trong điều kiện xã hội như thế nào?",
+    options: [
+      "Trong bất kỳ hình thái kinh tế - xã hội nào cũng tồn tại pháp luật.",
+      "Pháp luật chỉ tồn tại trong chế độ xã hội có người bóc lột người.",
+      "Pháp luật chỉ tồn tại khi xã hội có sự phân chia thành giai cấp.",
+      "Khi xã hội xuất hiện nhà nước"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Nguồn gốc và tồn tại của pháp luật."
+  },
+  {
+    stt: 67,
+    question: "Hiểu như thế nào về bản chất giai cấp của pháp luật?",
+    options: [
+      "Pháp luật là sự thể hiện ý chí của giai cấp thống trị, nhằm bảo vệ lợi ích của giai cấp thống trị.",
+      "Pháp luật là khuôn mẫu, quy tắc xử sự đối với mọi công dân.",
+      "Pháp luật phản ánh các quy luật khách quan của đời sống kinh tế, xã hội.",
+      "Là công cụ quản lý xã hội"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bản chất của pháp luật."
+  },
+  {
+    stt: 68,
+    question: "Nhà nước bảo đảm cho pháp luật được thực hiện bằng những biện pháp nào?",
+    options: [
+      "Chỉ bằng biện pháp cưỡng chế Nhà nước mới bảo đảm cho pháp luật được thực hiện.",
+      "Nhà nước bóc lột thì áp dụng biện pháp cưỡng chế còn Nhà nước xã hội chủ nghĩa thì chỉ áp dụng biện pháp giáo dục, thuyết phục, không áp dụng biện pháp cưỡng chế.",
+      "Phải kết hợp nhiều biện pháp: giáo dục, thuyết phục, khuyến khích và cưỡng chế bắt buộc.",
+      "Biện pháp thuyết phục."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bảo đảm thực hiện pháp luật."
+  },
+  {
+    stt: 69,
+    question: "Tính quy phạm phổ biến của pháp luật xuất phát từ nguyên nhân:",
+    options: [
+      "Pháp luật không bắt buộc sử dụng ngôn ngữ pháp lý.",
+      "Pháp luật thể hiện ý chí, quyền lực của giai cấp thống trị.",
+      "Pháp luật không bắt buộc ban hành theo trình tự.",
+      "Pháp luật không mang tính giai cấp."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 70,
+    question: "Theo quan điểm chủ nghĩa Mác-Lênin, nhận định nào sau đây sai:",
+    options: [
+      "Chỉ có pháp luật mới có tính quy phạm.",
+      "Pháp luật có tính quy phạm phổ biến.",
+      "Có tính cưỡng chế",
+      "Có tính khách quan"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 71,
+    question: "Bộ Giáo dục và Đào tạo có quyền ban hành văn bản quy phạm pháp luật nào sau đây?",
+    options: [
+      "Luật Giáo dục.",
+      "Nghị định.",
+      "Thông tư.",
+      "Nghị quyết."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 72,
+    question: "Một nhóm quy phạm pháp luật có đặc điểm giống nhau để điều chỉnh một nhóm quan hệ xã hội tương ứng trong phạm vi một ngành luật hoặc nhiều ngành luật được gọi là:",
+    options: [
+      "Hệ thống pháp luật.",
+      "Ngành luật.",
+      "Chế định pháp luật.",
+      "Quy phạm pháp luật."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 73,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật Việt Nam, Thủ tướng chính phủ có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức:",
+    options: [
+      "Quyết định.",
+      "Nghị định.",
+      "Nghị quyết.",
+      "Thông tư."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 74,
+    question: "Theo Luật ban hành văn bản quy phạm pháp luật Việt Nam, Hội đồng nhân dân là cơ quan có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức:",
+    options: [
+      "Nghị định.",
+      "Chỉ thị.",
+      "Lệnh.",
+      "Nghị quyết."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 75,
+    question: "Quy tắc xử sự do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội, đó chính là:",
+    options: [
+      "Quy phạm pháp luật.",
+      "Chế định pháp luật.",
+      "Ngành luật.",
+      "Hệ thống pháp luật."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quy phạm pháp luật."
+  },
+  {
+    stt: 76,
+    question: "Tổng hợp các quy phạm pháp luật điều chỉnh các lĩnh vực khác nhau của đời sống xã hội, đó chính là:",
+    options: [
+      "Quy phạm pháp luật.",
+      "Ngành luật.",
+      "Chế định pháp luật.",
+      "Hệ thống pháp luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 77,
+    question: "Thành tố nhỏ nhất cấu thành nên hệ thống pháp luật là:",
+    options: [
+      "Quy phạm pháp luật.",
+      "Ngành luật.",
+      "Chế định pháp luật",
+      "Hệ thống pháp luật"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 78,
+    question: "Nhận định nào sau đây là đúng về ngành luật:",
+    options: [
+      "Một quan hệ xã hội luôn là đối tượng điều chỉnh của một ngành luật.",
+      "Một quan hệ xã hội có thể là đối tượng điều chỉnh của nhiều ngành luật.",
+      "Các ngành luật khác nhau sẽ có phương pháp điều chỉnh hoàn toàn khác nhau.",
+      "Ngành luật là đơn vị cấu trúc bên ngoài của hệ thống pháp luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 79,
+    question: "Tính quy phạm phổ biến là đặc tính của:",
+    options: [
+      "Pháp luật.",
+      "Đạo đức.",
+      "Tôn giáo.",
+      "Tổ chức xã hội."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 80,
+    question: "Điều 33 Hiến pháp năm 2013 nêu rõ: “Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm”. Quy định này thể hiện thuộc tính nào của pháp luật:",
+    options: [
+      "Tính quy phạm phổ biến.",
+      "Tính xác định chặt chẽ về mặt hình thức.",
+      "Tính đảm bảo thực hiện bằng quyền lực nhà nước.",
+      "Tính khách quan."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 81,
+    question: "Pháp luật được xây dựng theo thủ tục, thẩm quyền một cách chặt chẽ và minh bạch, ngôn ngữ pháp lý rõ ràng, chính xác, một nghĩa,...là thể hiện thuộc tính nào sau đây của pháp luật:",
+    options: [
+      "Tính quy phạm phổ biến.",
+      "Tính khách quan.",
+      "Tính xác định chặt chẽ về mặt hình thức.",
+      "Tính được đảm bảo thực hiện bằng nhà nước."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 82,
+    question: "Luật lao động là một....trong hệ thống pháp luật Việt Nam:",
+    options: [
+      "Hệ thống pháp luật.",
+      "Chế định pháp luật.",
+      "Quy phạm pháp luật.",
+      "Ngành luật."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 83,
+    question: "Hình thức pháp luật chủ yếu được áp dụng ở Việt Nam là:",
+    options: [
+      "Văn bản quy phạm pháp luật.",
+      "Tập quán pháp.",
+      "Án lệ.",
+      "Học thuyết pháp lý."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hình thức pháp luật."
+  },
+  {
+    stt: 84,
+    question: "Pháp luật phát sinh và tồn tại trong xã hội:",
+    options: [
+      "Có Nhà nước.",
+      "Không có giai cấp.",
+      "Không có Nhà nước",
+      "Khi xuất hiện loài người."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Nguồn gốc pháp luật."
+  },
+  {
+    stt: 85,
+    question: "Việt Nam không áp dụng hình thức pháp luật:",
+    options: [
+      "Tiền lệ pháp.",
+      "Học thuyết pháp lý.",
+      "Văn bản quy phạm pháp luật.",
+      "Luật tập quán."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hình thức pháp luật."
+  },
+  {
+    stt: 86,
+    question: "Hình phạt trong Bộ Luật Hình sự là hậu quả pháp lý áp dụng cho những hành vi vi phạm pháp luật hình sự, thể hiện đặc trưng nào của pháp luật:",
+    options: [
+      "Tính quy phạm phổ biến.",
+      "Tính xác định chặt chẽ về mặt hình thức.",
+      "Tính đảm bảo thực hiện bằng quyền lực nhà nước.",
+      "Tính khách quan."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thuộc tính của pháp luật."
+  },
+  {
+    stt: 87,
+    question: "Điền vào chỗ trống, Hồ Chí Minh từng nói: “Pháp luật của ta là pháp luật thật sự dân chủ, vì nó bảo vệ... ...rộng rãi cho nhân dân lao động”.",
+    options: [
+      "Quyền và lợi ích hợp pháp.",
+      "Quyền và lợi ích chính đáng.",
+      "Quyền và nghĩa vụ.",
+      "Quyền tự do, dân chủ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bản chất pháp luật Việt Nam."
+  },
+  {
+    stt: 89,
+    question: "Pháp luật và đạo đức có quan hệ...",
+    options: [
+      "Chặt chẽ với nhau, người tuân thủ pháp luật là người có đạo đức, ngược lại người đạo đức là người tuân thủ pháp luật.",
+      "Pháp luật là phương tiện đặc thù để thể hiện và bảo vệ các giá trị đạo đức.",
+      "Đạo đức là nền tảng hình thành nhân cách, pháp luật là nền tảng đảm bảo trật tự xã hội.",
+      "Chặt chẽ với nhau, người tuân thủ pháp luật là người có đạo đức, ngược lại người đạo đức là người tuân thủ pháp luật; Pháp luật là phương tiện đặc thù để thể hiện và bảo vệ các giá trị đạo đức; Đạo đức là nền tảng hình thành nhân cách, pháp luật là nền tảng đảm bảo trật tự xã hội."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Pháp luật và đạo đức."
+  },
+  {
+    stt: 90,
+    question: "Quan hệ nào dưới đây là quan hệ pháp luật?",
+    options: [
+      "A và B tổ chức đám cưới.",
+      "A và B đăng ký kết hôn và được cấp giấy chứng nhận đăng ký kết hôn.",
+      "A và B sống chung.",
+      "A và B tổ chức đám hỏi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quan hệ pháp luật."
+  },
+  {
+    stt: 91,
+    question: "Thành phần của quan hệ pháp luật bao gồm:",
+    options: [
+      "Khách thể, chủ thể, nội dung của quan hệ pháp luật.",
+      "Mặt khách quan, chủ thể, nội dung của quan hệ pháp luật.",
+      "Mặt chủ quan, chủ thể, nội dung của quan hệ pháp luật.",
+      "Mặt chủ quan, chủ thể, nội dung của quan hệ pháp luật."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quan hệ pháp luật."
+  },
+  {
+    stt: 92,
+    question: "Năng lực pháp luật của cá nhân xuất hiện từ khi nào:",
+    options: [
+      "Từ khi cá nhân sinh ra.",
+      "Khi cá nhân đạt đủ 15 tuổi.",
+      "Khi cá nhân đủ 18 tuổi.",
+      "Từ khi cá nhân sinh ra đến khi cá nhân mất đi."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 93,
+    question: "Năng lực hành vi của cá nhân phụ thuộc vào:",
+    options: [
+      "Độ tuổi, sức khỏe.",
+      "Quyết định của cơ quan nhà nước có thẩm quyền.",
+      "Khả năng nhận thức và điều khiển hành vi của mình.",
+      "Độ tuổi, sức khỏe; Quyết định của cơ quan nhà nước có thẩm quyền; Khả năng nhận thức và điều khiển hành vi của mình."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 94,
+    question: "“Công dân có nghĩa vụ nộp thuế theo quy định của pháp luật”. Quy phạm pháp luật trên muốn đề cập đến loại năng lực nào dưới đây:",
+    options: [
+      "Năng lực chủ thể pháp luật.",
+      "Năng lực hành vi.",
+      "Năng lực pháp luật.",
+      "Năng lực khách thể của pháp luật."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 95,
+    question: "“Người thành niên có quyền lập di chúc định đoạt tài sản của mình cho người khác”. Quy phạm pháp luật trên muốn đề cập đến loại năng lực nào dưới đây:",
+    options: [
+      "Năng lực chủ thể pháp luật.",
+      "Năng lực hành vi.",
+      "Năng lực pháp luật.",
+      "Năng lực khách thể của pháp luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 96,
+    question: "Khẳng định nào sau đây là đúng:",
+    options: [
+      "Cá nhân là chủ thể của mọi quan hệ pháp luật.",
+      "Nhà nước là chủ thể đặc biệt trong một số quan hệ pháp luật quan trọng.",
+      "Năng lực pháp luật và năng lực hành vi của cá nhân xuất hiện đồng thời.",
+      "Năng lực hành vi là khả năng mà pháp luật quy định cho chủ thể được hưởng các quyền và nghĩa vụ pháp lý."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 97,
+    question: "Một cá nhân được xem là có đầy đủ năng lực hành vi lao động khi chủ thể đủ bao nhiêu tuổi:",
+    options: [
+      "Đủ 15 tuổi.",
+      "Đủ 18 tuổi.",
+      "Đủ 21 tuổi.",
+      "Đủ 13 tuổi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 98,
+    question: "Một cá nhân được xem là có năng lực hành vi dân sự khi chủ thể đủ bao nhiêu tuổi:",
+    options: [
+      "Đủ 15 tuổi.",
+      "Đủ 18 tuổi.",
+      "Đủ 21 tuổi.",
+      "Đủ 13 tuổi."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A (lưu ý đối chiếu Bộ luật Dân sự 2015: đủ 18 tuổi).",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 99,
+    question: "Cá nhân chưa đủ 5 tuổi được xem là:",
+    options: [
+      "Không có năng lực hành vi dân sự.",
+      "Có năng lực hành vi dân sự chưa đầy đủ.",
+      "Bị mất năng lực hành vi dân sự.",
+      "Bị hạn chế năng lực hành vi dân sự."
+    ],
+    answer: 3,
+    flag: "Tài liệu PDF ghi đáp án D (lưu ý đối chiếu BLDS 2015).",
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 100,
+    question: "Cá nhân bao gồm:",
+    options: [
+      "Công dân.",
+      "Người nước ngoài.",
+      "Người không quốc tịch.",
+      "Công dân, người nước ngoài, người không quốc tịch."
+    ],
+    answer: 2,
+    flag: "Tài liệu PDF ghi đáp án C (lưu ý đối chiếu nội dung phương án D).",
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể của quan hệ pháp luật."
+  },
+  {
+    stt: 101,
+    question: "Trong các tổ chức dưới đây, tổ chức nào không có tư cách pháp nhân:",
+    options: [
+      "Công ty TNHH MTV ABC.",
+      "Hội đồng nhân dân tỉnh X.",
+      "Doanh nghiệp tư nhân XYZ.",
+      "Mặt trận tổ quốc Việt Nam."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A (lưu ý đối chiếu DNTN).",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Pháp nhân."
+  },
+  {
+    stt: 102,
+    question: "Quyền chủ thể là những cách thức xử sự mà pháp luật.........chủ thể được tiến hành nhằm đáp ứng các lợi ích của mình.",
+    options: [
+      "Cho phép",
+      "Bắt buộc.",
+      "Cấm.",
+      "Yêu cầu."
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nội dung quan hệ pháp luật."
+  },
+  {
+    stt: 103,
+    question: "Nghĩa vụ chủ thể là những cách thức xử sự .......mà chủ thể phải tiến hành theo quy định của pháp luật nhằm đáp ứng quyền và lợi ích của chủ thể khác:",
+    options: [
+      "Cho phép",
+      "Bắt buộc.",
+      "Cấm.",
+      "Yêu cầu."
+    ],
+    answer: 3,
+    flag: "Tài liệu PDF ghi đáp án D.",
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Nội dung quan hệ pháp luật."
+  },
+  {
+    stt: 104,
+    question: "Sự kiện pháp lý làm phát sinh quan hệ pháp luật:",
+    options: [
+      "A dùng dao giết B chết.",
+      "A bị điều chuyển công việc từ nhân viên điều dưỡng sang làm hộ lý bệnh viện.",
+      "A và B ly hôn.",
+      "A dùng dao giết B chết, A bị điều chuyển công việc từ nhân viên điều dưỡng sang làm hộ lý bệnh viện, A và B ly hôn."
+    ],
+    answer: 2,
+    flag: "Tài liệu PDF ghi đáp án C.",
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Sự kiện pháp lý."
+  },
+  {
+    stt: 105,
+    question: "Sự kiện pháp lý làm chấm dứt quan hệ pháp luật:",
+    options: [
+      "A dùng dao giết B chết.",
+      "A bị điều chuyển công việc từ nhân viên điều dưỡng sang làm hộ lý bệnh viện.",
+      "A và B ly hôn.",
+      "A và B đăng ký kết hôn."
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Sự kiện pháp lý."
+  },
+  {
+    stt: 106,
+    question: "Trong các trường hợp dưới đây, trường hợp nào được xem là sự biến pháp lý:",
+    options: [
+      "A cướp giật tài sản của B.",
+      "A bị lũ cuốn trôi và mất tích.",
+      "A hủy hoại tài sản của B.",
+      "A dùng cây đập vào đầu B cho đến chết."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A.",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Sự kiện pháp lý."
+  },
+  {
+    stt: 107,
+    question: "Trong các trường hợp dưới đây, trường hợp nào được xem là hành vi pháp lý:",
+    options: [
+      "A nhận hối lộ tiền.",
+      "A bị lũ cuốn trôi và mất tích.",
+      "A bị điện giật chết.",
+      "A ngã xuống hố sâu và chết."
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Sự kiện pháp lý."
+  },
+  {
+    stt: 108,
+    question: "...được hiểu là quy tắc xử sự của con người, dùng để điều chỉnh mối quan hệ giữa người với người trong xã hội.",
+    options: [
+      "Quy phạm pháp luật",
+      "Quy phạm xã hội",
+      "Quy phạm tập quán",
+      "Quy phạm tôn giáo"
+    ],
+    answer: 2,
+    flag: "Tài liệu PDF ghi đáp án C.",
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quy phạm xã hội."
+  },
+  {
+    stt: 109,
+    question: "... là những quy tắc xử sự của con người được hình thành từ các quan điểm, quan niệm của con người về điều thiện, điều ác, điều tốt, điều xấu trong xã hội.",
+    options: [
+      "Quy phạm pháp luật",
+      "Quy phạm xã hội",
+      "Quy phạm đạo đức",
+      "Quy phạm tôn giáo"
+    ],
+    answer: 3,
+    flag: "Tài liệu PDF ghi đáp án D.",
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quy phạm đạo đức."
+  },
+  {
+    stt: 110,
+    question: "Quy phạm tập quán được hiểu là những quy tắc xử sự chung của những người ở trong một ... hay một vùng nhất định.",
+    options: [
+      "Tôn giáo",
+      "Tổ chức",
+      "Hiệp hội",
+      "Địa phương"
+    ],
+    answer: 2,
+    flag: "Tài liệu PDF ghi đáp án C.",
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quy phạm tập quán."
+  },
+  {
+    stt: 111,
+    question: "Nội dung nào sau đây là đặc điểm của quy phạm pháp luật:",
+    options: [
+      "Là những quy tắc xử sự của một địa phương",
+      "Vừa mang tính giai cấp vừa mang tính xã hội",
+      "Là những quy tắc xử sự có hiệu lực bắt buộc chung",
+      "Chỉ áp dụng cho một số đối tượng nhất định"
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Đặc điểm quy phạm pháp luật."
+  },
+  {
+    stt: 112,
+    question: "Quy tắc xử sự chung được hiểu là:",
+    options: [
+      "Quy tắc này áp dụng cho một số chủ thể",
+      "Quy tắc này áp dụng cho tất cả chủ thể",
+      "Quy tắc này áp dụng cho một chủ thể",
+      "Quy tắc này áp dụng cho các tổ chức"
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A.",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Đặc điểm quy phạm pháp luật."
+  },
+  {
+    stt: 113,
+    question: "Điểm khác biệt giữa quy phạm pháp luật so với các quy phạm xã hội khác bởi nó là:",
+    options: [
+      "Quy tắc xử sự chung và có hiệu lực bắt buộc chung",
+      "Quy tắc xử sự riêng và có hiệu lực chung",
+      "Quy tắc xử sự và có hiệu lực bắt buộc chung",
+      "Quy tắc xử sự chung"
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Đặc điểm quy phạm pháp luật."
+  },
+  {
+    stt: 114,
+    question: "Quy phạm nào sau đây có thể là quy tắc xử sự chung cho nhiều chủ thể nhưng không có hiệu lực bắt buộc:",
+    options: [
+      "Quy phạm tôn giáo",
+      "Quy phạm đạo đức",
+      "Quy phạm xã hội",
+      "Quy phạm pháp luật"
+    ],
+    answer: 3,
+    flag: "Tài liệu PDF ghi đáp án D.",
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quy phạm xã hội."
+  },
+  {
+    stt: 115,
+    question: "Chủ thể nào sau đây đảm bảo thực hiện các quy phạm pháp luật:",
+    options: [
+      "Các tổ chức chính trị - xã hội",
+      "Các pháp nhân",
+      "Các cá nhân",
+      "Nhà nước"
+    ],
+    answer: 2,
+    flag: "Tài liệu PDF ghi đáp án C.",
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quy phạm pháp luật."
+  },
+  {
+    stt: 116,
+    question: "Cơ cấu của quy phạm pháp luật gồm có:",
+    options: [
+      "Một bộ phận.",
+      "Hai bộ phận.",
+      "Ba bộ phận.",
+      "Bốn bộ phận."
+    ],
+    answer: 3,
+    flag: "Tài liệu PDF ghi đáp án D.",
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 117,
+    question: "Cơ cấu của một quy phạm pháp luật gồm có các bộ phận sau:",
+    options: [
+      "Giả định, quy định, quy phạm.",
+      "Quy định, quy phạm, chế tài.",
+      "Giả định, chế tài, quy phạm.",
+      "Giả định, quy định, chế tài."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A.",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 118,
+    question: "..........là bộ phận của quy phạm pháp luật nêu những điều kiện, hoàn cảnh có thể xảy ra và cá nhân hay tổ chức trong những điều kiện đó chịu sự tác động của quy phạm pháp luật”.",
+    options: [
+      "Giả định.",
+      "Quy định.",
+      "Chế tài.",
+      "Quy phạm."
+    ],
+    answer: 1,
+    flag: "Tài liệu PDF ghi đáp án B.",
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ phận giả định."
+  },
+  {
+    stt: 119,
+    question: "Bộ phận giả định của quy phạm pháp luật chứa đựng:",
+    options: [
+      "Mệnh lệnh của nhà nước.",
+      "Điều kiện, hoàn cảnh.",
+      "Biện pháp tác động.",
+      "Biện pháp cưỡng chế."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A.",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ phận giả định."
+  },
+  {
+    stt: 120,
+    question: "... là bộ phận của quy phạm pháp luật, chứa đựng mệnh lệnh của nhà nước, nêu cách thức xử sự của chủ thể trong hoàn cảnh đã nêu tại bộ phận giả định”.",
+    options: [
+      "Quy định",
+      "Giả định",
+      "Chế tài",
+      "Quy phạm"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ phận quy định."
+  },
+  {
+    stt: 121,
+    question: "Cách xác định bộ phận chế tài của quy phạm pháp luật là trả lời câu hỏi:",
+    options: [
+      "Chủ thể phải gánh chịu hậu quả bất lợi gì?",
+      "Chủ thể được làm gì?",
+      "Chủ thể không được làm gì?",
+      "Chủ thể đạt được lợi ích gì?"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ phận chế tài."
+  },
+  {
+    stt: 122,
+    question: "Nhận định nào sau đây sai:",
+    options: [
+      "Chỉ có quy phạm xã hội mới được nhà nước đảm bảo giá trị thực hiện bằng biện pháp cưỡng chế.",
+      "Chỉ có quy phạm pháp luật mới được nhà nước đảm bảo giá trị thực hiện bằng biện pháp cưỡng chế.",
+      "Quy phạm pháp luật chỉ do nhà nước bảo đảm thực hiện.",
+      "Chỉ có quy phạm pháp luật mang tính bắt buộc chung và có hiệu lực bắt buộc chung."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Đặc điểm quy phạm pháp luật."
+  },
+  {
+    stt: 123,
+    question: "Nhận định nào sau đây đúng:",
+    options: [
+      "Trật tự các bộ phận giả định, quy định, chế tài trong một quy phạm pháp luật có thể bị thay đổi.",
+      "Trật tự các bộ phận giả định, quy định, chế tài trong một quy phạm pháp luật không thể bị thay đổi.",
+      "Một quy phạm pháp luật bắt buộc phải có đầy đủ cả ba bộ phận.",
+      "Bộ phận chế tài của pháp luật chứa đựng mệnh lệnh của nhà nước."
+    ],
+    answer: 0,
+    flag: "Tài liệu PDF ghi đáp án A (bảng đối chiếu 51-450 có B, cần lưu ý kiểm tra lại).",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 124,
+    question: "Một điều luật bắt buộc phải có đầy đủ ba bộ phận:",
+    options: [
+      "Đúng, vì cơ cấu của một điều luật có ba bộ phận.",
+      "Sai, vì một điều luật không nhất thiết phải có đầy đủ ba bộ phận.",
+      "Đúng, vì một điều luật phải có đủ giả định, quy định và chế tài.",
+      "Sai, vì trật tự của các bộ phận có thể thay đổi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 125,
+    question: "Điều 116 BLDS năm 2015 quy định: “Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.” Quy phạm pháp luật này gồm có:",
+    options: [
+      "Giả định “giao dịch dân sự” và chế tài “là hợp đồng.... dân sự”",
+      "Giả định “giao dịch dân sự” và quy định “là hợp đồng.... dân sự”",
+      "Quy định “giao dịch dân sự là hợp đồng.... chấm dứt” và giả định “quyền, nghĩa vụ dân sự”",
+      "Chế tài “là hợp đồng.... dân sự” và giả định “giao dịch”"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 126,
+    question: "Khoản 1, Điều 125 của BLHS năm 2015: “Người nào giết người trong trạng thái tinh thần bị kích động mạnh do hành vi trái pháp luật nghiêm trọng của nạn nhân đối với người đó hoặc đối với người thân thích của người đó, thì bị phạt tù từ 06 tháng đến 03 năm.” Quy phạm pháp luật này gồm có:",
+    options: [
+      "Giả định và chế tài",
+      "Giả định, quy định và chế tài",
+      "Chế tài, quy định và giả định",
+      "Chế tài và giả định"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 127,
+    question: "Khoản 1 Điều 2 Luật Dược năm 2016 quy định: “Dược là thuốc và nguyên liệu làm thuốc.” Quy phạm pháp luật này gồm có:",
+    options: [
+      "Hai bộ phận là giả định và chế tài",
+      "Ba bộ phận là giả định, quy định và chế tài",
+      "Một bộ phận là giả định",
+      "Hai bộ phận là giả định và quy định"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 128,
+    question: "Khoản 1, Điều 19 Luật Hôn nhân và gia đình năm 2014 quy định: “Vợ chồng có nghĩa vụ thương yêu, chung thủy, tôn trọng, quan tâm, chăm sóc, giúp đỡ nhau; cùng nhau chia sẻ, thực hiện các công việc trong gia đình.” Quy phạm pháp luật này gồm có các bộ phận:",
+    options: [
+      "Giả định “vợ chồng” và chế tài “có nghĩa vụ.... gia đình”",
+      "Quy định “cùng nhau chia sẻ.... gia đình” và giả định “vợ chồng.... giúp đỡ nhau”",
+      "Chế tài “có nghĩa vụ.... gia đình” và giả định “vợ chồng”",
+      "Giả định “vợ chồng” và quy định “có nghĩa vụ.... gia đình”"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 129,
+    question: "Khoản 3, Điều 5 Nghị định 100/2019/NĐ-CP quy định: “Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: a) Điều khiển xe chạy quá tốc độ quy định từ 05 km/h đến dưới $10~km/h$; b) Bấm còi, rú ga liên tục; bấm còi hơi, sử dụng đèn chiếu xa trong đô thị, khu đông dân cư, trừ các xe ưu tiên đang đi làm nhiệm vụ theo quy định;” Quy phạm pháp luật này gồm có các bộ phận:",
+    options: [
+      "Giả định và chế tài",
+      "Giả định, quy định và chế tài",
+      "Chế tài, quy định và giả định",
+      "Chế tài và giả định"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Cơ cấu quy phạm pháp luật."
+  },
+  {
+    stt: 130,
+    question: "Chọn nhận định Đúng:",
+    options: [
+      "Vi phạm pháp luật có thể có lỗi hoặc không có lỗi",
+      "Lỗi là dấu hiệu bắt buộc của vi phạm pháp luật",
+      "Lỗi là biểu hiện bắt buộc của mặt khách quan",
+      "Vi phạm pháp luật không có lỗi"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Vi phạm pháp luật."
+  },
+  {
+    stt: 131,
+    question: "Chính phủ là cơ quan có thẩm quyền ban hành văn bản quy phạm pháp luật dưới hình thức:",
+    options: [
+      "Nghị định, Lệnh",
+      "Nghị quyết",
+      "Quyết định",
+      "Nghị định"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Văn bản quy phạm pháp luật."
+  },
+  {
+    stt: 132,
+    question: "Văn bản quy phạm pháp luật và văn bản áp dụng quy phạm pháp luật đều được:",
+    options: [
+      "Nhà nước đảm bảo giá trị thi hành.",
+      "Tổ chức đảm bảo giá trị thi hành.",
+      "Cá nhân đảm bảo giá trị thi hành.",
+      "Pháp nhân đảm bảo giá trị thi hành."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thực hiện pháp luật."
+  },
+  {
+    stt: 133,
+    question: "Văn bản áp dụng quy phạm pháp luật được áp dụng cho:",
+    options: [
+      "Tất cả mọi người",
+      "Đối tượng cụ thể",
+      "Những người trong một tôn giáo nhất định",
+      "Cho những người đã có năng lực hành vi dân sự"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 134,
+    question: "Thành tố nhỏ nhất của hệ thống pháp luật là:",
+    options: [
+      "Đối tượng điều chỉnh của ngành luật",
+      "Quy phạm pháp luật",
+      "Chế định luật",
+      "Phương pháp điều chỉnh của ngành luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hệ thống pháp luật."
+  },
+  {
+    stt: 135,
+    question: "Chọn nhận định đúng:",
+    options: [
+      "Áp dụng pháp luật là việc thực hiện pháp luật của tổ chức.",
+      "Áp dụng pháp luật là việc thực hiện pháp luật của cá nhân.",
+      "Áp dụng pháp luật là việc thực hiện pháp luật của cơ quan nhà nước và cá nhân được trao quyền.",
+      "Bất kỳ cá nhân, tổ chức nào cũng được áp dụng pháp luật."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 136,
+    question: "Chủ thể có thẩm quyền áp dụng pháp luật là:",
+    options: [
+      "Tổ chức xã hội.",
+      "Cơ quan nhà nước, cá nhân có thẩm quyền, tổ chức được Nhà nước trao quyền.",
+      "Bất kỳ cá nhân nào cũng được áp dụng pháp luật",
+      "Bất kỳ tổ chức nào cũng được áp dụng pháp luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 137,
+    question: "Thi hành pháp luật là hình thức thực hiện pháp luật, trong đó:",
+    options: [
+      "Chủ thể thực hiện cách xử sự mà pháp luật cho phép.",
+      "Chủ thể kiềm chế mình không thực hiện hành vi pháp luật cấm.",
+      "Chủ thể bằng hành động tích cực thực hiện hành vi pháp luật yêu cầu.",
+      "Chủ thể áp dụng quy định pháp luật để giải quyết các vụ việc"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Các hình thức thực hiện pháp luật."
+  },
+  {
+    stt: 138,
+    question: "Tuân thủ pháp luật là hình thức thực hiện pháp luật, trong đó:",
+    options: [
+      "Chủ thể thực hiện cách xử sự mà pháp luật cho phép.",
+      "Chủ thể kiềm chế mình không thực hiện điều pháp luật cấm.",
+      "Chủ thể bằng hành vi hành động tích cực thực hiện điều pháp luật yêu cầu.",
+      "Chủ thể áp dụng quy định pháp luật để giải quyết các vụ việc"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Các hình thức thực hiện pháp luật."
+  },
+  {
+    stt: 139,
+    question: "Sử dụng pháp luật là:",
+    options: [
+      "Không được làm những điều mà pháp luật cấm bằng hành vi thụ động.",
+      "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép.",
+      "Tích cực thực hiện những điều pháp luật yêu cầu.",
+      "Chủ thể áp dụng quy định pháp luật để giải quyết các vụ việc"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Các hình thức thực hiện pháp luật."
+  },
+  {
+    stt: 140,
+    question: "Thực hiện pháp luật gồm:",
+    options: [
+      "Tuân thủ pháp luật.",
+      "Thi hành pháp luật.",
+      "Sử dụng pháp luật và áp dụng pháp luật.",
+      "Tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật và áp dụng pháp luật."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Các hình thức thực hiện pháp luật."
+  },
+  {
+    stt: 141,
+    question: "Đây là hình thức tuân thủ pháp luật:",
+    options: [
+      "Lừa đảo chiếm đoạt tài sản.",
+      "Không cứu giúp người khác đang trong tình trạng nguy hiểm đến tính mạng.",
+      "Không lạm dụng tín nhiệm chiếm đoạt tài sản.",
+      "Khởi kiện yêu cầu ly hôn."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tuân thủ pháp luật."
+  },
+  {
+    stt: 142,
+    question: "Đây là hình thức thi hành pháp luật:",
+    options: [
+      "Cướp giật tài sản.",
+      "Tố giác tội phạm",
+      "Mua bán hàng hoá.",
+      "Khởi kiện yêu cầu ly hôn."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thi hành pháp luật."
+  },
+  {
+    stt: 143,
+    question: "Đây là hình thức sử dụng pháp luật:",
+    options: [
+      "Buôn lậu.",
+      "Lạm dụng tín nhiệm chiếm đoạt tài sản.",
+      "Kết hôn.",
+      "Toà án xét xử các vụ án."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Sử dụng pháp luật."
+  },
+  {
+    stt: 144,
+    question: "Đây là hình thức áp dụng pháp luật:",
+    options: [
+      "Nam công dân thực hiện nghĩa vụ quân sự.",
+      "Xử phạt vi phạm hành chính trong lĩnh vực giao thông.",
+      "Ký kết hợp đồng xây dựng.",
+      "Đăng ký kết hôn."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 145,
+    question: "Đây là hình thức tuân thủ pháp luật:",
+    options: [
+      "Không cố ý gây thương tích.",
+      "Nhận nuôi con nuôi.",
+      "Ly hôn.",
+      "Đăng ký kết hôn."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Tuân thủ pháp luật."
+  },
+  {
+    stt: 146,
+    question: "Đây là hình thức thi hành pháp luật:",
+    options: [
+      "Đeo khẩu trang ở nơi công cộng trong thời gian phòng chống dịch bệnh Covid 19.",
+      "Buôn lậu.",
+      "Khiếu nại về quyết định thu hồi đất của Chủ tịch UBND tỉnh.",
+      "Đăng ký kết hôn."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thi hành pháp luật."
+  },
+  {
+    stt: 147,
+    question: "Đây là hình thức áp dụng pháp luật:",
+    options: [
+      "UBND cấp xã cấp Giấy chứng nhận kết hôn.",
+      "Đăng ký kinh doanh.",
+      "Không tham ô.",
+      "Khởi kiện đòi nợ."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 148,
+    question: "Đây là hình thức áp dụng pháp luật:",
+    options: [
+      "Giám đốc bệnh viện ban hành Quyết định tuyển dụng công chức năm 2020.",
+      "Tổ chức sử dụng ma tuý.",
+      "Kinh doanh pháo.",
+      "Khởi kiện đòi nợ."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 149,
+    question: "Biểu hiện quan trọng nhất thuộc mặt chủ quan của vi phạm pháp luật là:",
+    options: [
+      "Động cơ.",
+      "Mục đích.",
+      "Lỗi.",
+      "Độ tuổi."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Cấu thành vi phạm pháp luật."
+  },
+  {
+    stt: 150,
+    question: "Biểu hiện quan trọng nhất thuộc mặt khách quan của vi phạm pháp luật là:",
+    options: [
+      "Thiệt hại cho xã hội.",
+      "Hành vi trái pháp luật.",
+      "Mối liên hệ nhân quả giữa hành vi - thiệt hại cho xã hội.",
+      "Các yếu tố khác: công cụ, thời gian, địa điểm."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Cấu thành vi phạm pháp luật."
+  },
+  {
+    stt: 151,
+    question: "Dấu hiệu vi phạm pháp luật gồm:",
+    options: [
+      "Hành vi xác định của con người.",
+      "Hành vi trái pháp luật, có lỗi.",
+      "Chủ thể thực hiện hành vi có năng lực trách nhiệm pháp lý.",
+      "Hành vi trái pháp luật, có lỗi, chủ thể thực hiện hành vi có năng lực trách nhiệm pháp lý, quan hệ xã hội được pháp luật bảo vệ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Dấu hiệu vi phạm pháp luật."
+  },
+  {
+    stt: 152,
+    question: "Đây không phải biểu hiện thuộc mặt khách quan của vi phạm pháp luật:",
+    options: [
+      "Suy nghĩ trái pháp luật.",
+      "Hành vi trái pháp luật.",
+      "Hậu quả của hành vi.",
+      "Mối liên hệ hành vi - hậu quả."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Cấu thành vi phạm pháp luật."
+  },
+  {
+    stt: 153,
+    question: "Xác định lỗi: Sau khi gây tai nạn cho nạn nhân, tài xế A thực hiện hành vi lùi xe và điều khiển xe chèn qua người nạn nhân hai lần khiến nạn nhân tử vong.",
+    options: [
+      "Cố ý trực tiếp.",
+      "Cố ý gián tiếp.",
+      "Vô ý do cẩu thả.",
+      "Vô ý do quá tự tin."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Lỗi trong vi phạm pháp luật."
+  },
+  {
+    stt: 154,
+    question: "Xác định hành vi vi phạm pháp luật: Anh A trốn khỏi khu cách ly của cơ quan y tế về thăm bạn gái ở xã lân cận.",
+    options: [
+      "Trốn khỏi khu cách ly.",
+      "Thăm bạn gái.",
+      "Trốn khỏi khu cách ly, thăm bạn gái.",
+      "Bạn gái của A không khai báo về việc A về thăm mình."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hành vi trái pháp luật."
+  },
+  {
+    stt: 155,
+    question: "Xác định động cơ của vi phạm pháp luật: A đăng thông tin sai sự thật trên mạng xã hội về dịch bệnh Covid 19 để tăng số lượng người theo dõi tài khoản của mình.",
+    options: [
+      "Tăng số lượng người theo dõi tài khoản cá nhân.",
+      "Đăng thông tin sai sự thật về dịch bệnh Covid.",
+      "Kiếm tiền thông qua quảng cáo online.",
+      "Tìm người yêu có cùng sở thích."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Mặt chủ quan của vi phạm pháp luật."
+  },
+  {
+    stt: 156,
+    question: "Xác định động cơ của vi phạm pháp luật: A ghen tuông với B - vợ của nhân tình, A gửi 6 ly trà sữa có pha chất độc xyanua và gửi tới phòng làm việc của B, khiến 1 đồng nghiệp của B tử vong do uống nhầm ly trà sữa có độc tố.",
+    options: [
+      "Giải quyết mâu thuẫn tình cảm.",
+      "Tước đoạt tính mạng của B.",
+      "Cảnh cáo B.",
+      "Giải quyết mâu thuẫn với đồng nghiệp của B"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Mặt chủ quan của vi phạm pháp luật."
+  },
+  {
+    stt: 157,
+    question: "Xác định năng lực chịu trách nhiệm pháp lý: Trẻ em 5 tuổi vặn tay ga khiến xe máy tông vào người đi đường.",
+    options: [
+      "Cố ý gián tiếp.",
+      "Cố ý trực tiếp.",
+      "Không có năng lực chịu trách nhiệm pháp lý.",
+      "Không có lỗi"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể vi phạm pháp luật."
+  },
+  {
+    stt: 158,
+    question: "Xác định lỗi: Vì gấp rút đưa người chấn thương do tai nạn tới bệnh viện, anh A đã có hành vi điều khiển xe ôtô vượt đèn đỏ.",
+    options: [
+      "Cố ý trực tiếp.",
+      "Cố ý gián tiếp.",
+      "Không có lỗi",
+      "Vô ý do cẩu thả"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tình thế cấp thiết / Lỗi."
+  },
+  {
+    stt: 159,
+    question: "Xác định loại vi phạm pháp luật: Nhân viên công ty An Minh đi làm muộn 30 phút so với quy định.",
+    options: [
+      "Vi phạm hành chính.",
+      "Vi phạm hình sự.",
+      "Vi phạm dân sự.",
+      "Vi phạm kỷ luật"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Phân loại vi phạm pháp luật."
+  },
+  {
+    stt: 160,
+    question: "Cấu thành của vi phạm pháp luật gồm:",
+    options: [
+      "Mặt khách quan và mặt chủ quan.",
+      "Chủ thể và khách thể.",
+      "Giả định, quy định, chế tài.",
+      "Mặt khách quan và mặt chủ quan, chủ thể và khách thể"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Cấu thành vi phạm pháp luật."
+  },
+  {
+    stt: 161,
+    question: "Xác định khách thể của vi phạm pháp luật: A vay B một khoản tiền và không trả lại tiền khi đáo hạn.",
+    options: [
+      "Khoản tiền vay",
+      "Quyền sở hữu về tài sản của B",
+      "Năng lực vay tiền của A",
+      "Nghĩa vụ trả tiền của A"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Khách thể vi phạm pháp luật."
+  },
+  {
+    stt: 162,
+    question: "Biện pháp trách nhiệm pháp lý nghiêm khắc nhất là:",
+    options: [
+      "Trách nhiệm pháp lý hành chính.",
+      "Trách nhiệm pháp lý hình sự",
+      "Trách nhiệm kỷ luật.",
+      "Trách nhiệm pháp lý dân sự."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm pháp lý."
+  },
+  {
+    stt: 163,
+    question: "Vi phạm pháp luật nào gây hậu quả nguy hiểm nhất cho xã hội:",
+    options: [
+      "Vi phạm dân sự.",
+      "Vi phạm hình sự",
+      "Vi phạm hành chính.",
+      "Vi phạm kỷ luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại vi phạm pháp luật."
+  },
+  {
+    stt: 164,
+    question: "Trách nhiệm pháp lý bao gồm:",
+    options: [
+      "Trách nhiệm pháp lý dân sự.",
+      "Trách nhiệm pháp lý hành chính.",
+      "Trách nhiệm pháp lý hình sự và trách nhiệm kỷ luật.",
+      "Trách nhiệm pháp lý dân sự, trách nhiệm pháp lý hành chính, trách nhiệm pháp lý hình sự và trách nhiệm kỷ luật."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Trách nhiệm pháp lý."
+  },
+  {
+    stt: 165,
+    question: "Chủ thể của vi phạm pháp luật là:",
+    options: [
+      "Cá nhân",
+      "Tổ chức",
+      "Cá nhân hoặc tổ chức",
+      "Pháp nhân"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể vi phạm pháp luật."
+  },
+  {
+    stt: 166,
+    question: "Đây là biện pháp trách nhiệm pháp lý:",
+    options: [
+      "Phạt tiền vì hành vi trốn thuế",
+      "Cưỡng chế tiêu hủy gia cầm mắc bệnh cúm",
+      "Tước chứng chỉ hành nghề do vi phạm quy định hành nghề",
+      "Phạt tiền vì hành vi trốn thuế, cưỡng chế tiêu hủy gia cầm mắc bệnh cúm, Tước chứng chỉ hành nghề do vi phạm quy định hành nghề."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Trách nhiệm pháp lý."
+  },
+  {
+    stt: 167,
+    question: "Cơ quan có thẩm quyền truy cứu trách nhiệm pháp lý là:",
+    options: [
+      "Cơ quan, tổ chức xã hội.",
+      "Cơ quan, tổ chức được Nhà nước trao quyền.",
+      "Tổ chức chính trị.",
+      "Pháp nhân."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Truy cứu trách nhiệm pháp lý."
+  },
+  {
+    stt: 168,
+    question: "Vi phạm pháp luật được phân loại thành:",
+    options: [
+      "Tội phạm và các vi phạm pháp luật khác.",
+      "Tội phạm.",
+      "Vi phạm hành chính, vi phạm hình sự, vi phạm dân sự, vi phạm kỷ luật",
+      "Vi phạm tài chính, vi phạm đất đai, vi phạm môi trường."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Phân loại vi phạm pháp luật."
+  },
+  {
+    stt: 169,
+    question: "Vi phạm pháp luật gây ra thiệt hại thể hiện dưới dạng:",
+    options: [
+      "Vật chất",
+      "Tinh thần",
+      "Tinh thần hoặc vật chất",
+      "Phi vật chất"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Mặt khách quan vi phạm pháp luật."
+  },
+  {
+    stt: 170,
+    question: "Hình thức thực hiện pháp luật nào cần sự tham gia của Nhà nước:",
+    options: [
+      "Tuân thủ pháp luật.",
+      "Thi hành pháp luật.",
+      "Sử dụng pháp luật.",
+      "Áp dụng pháp luật"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Áp dụng pháp luật."
+  },
+  {
+    stt: 171,
+    question: "Xác định loại vi phạm pháp luật: Anh A sử dụng vắc xin hết hạn sử dụng để tiêm cho bệnh nhân.",
+    options: [
+      "Vi phạm hình sự.",
+      "Vi phạm hành chính và hình sự, tùy theo mức độ.",
+      "Vi phạm dân sự.",
+      "Vi phạm kỷ luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại vi phạm pháp luật."
+  },
+  {
+    stt: 172,
+    question: "Trường hợp nào sau đây là vi phạm pháp luật:",
+    options: [
+      "Người tâm thần đập phá tài sản của người khác",
+      "Gây thương tích cho người khác trong tình huống phòng vệ chính đáng",
+      "Thuê chứng chỉ hành nghề dược",
+      "Giết người trong trường hợp phòng vệ chính đáng"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Vi phạm pháp luật."
+  },
+  {
+    stt: 173,
+    question: "Anh A sau khi uống rượu điều khiển xe trên đường quốc lộ bị cảnh sát giao thông yêu cầu dừng xe kiểm tra nồng độ cồn, kết quả đo được là $0.6mg/l$ khí thở. Trách nhiệm pháp lý áp dụng cho anh A là:",
+    options: [
+      "Trách nhiệm hình sự",
+      "Trách nhiệm hành chính.",
+      "Trách nhiệm dân sự.",
+      "Trách nhiệm kỷ luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 174,
+    question: "Cá nhân được miễn trách nhiệm pháp lý trong các trường hợp sau:",
+    options: [
+      "Chích hút ma túy dẫn tới không có khả năng nhận thức và điều khiển hành vi.",
+      "Mắc bệnh dẫn tới mất khả năng nhận thức và điều khiển hành vi",
+      "Say rượu dẫn tới không có khả năng nhận thức và điều khiển hành vi.",
+      "Giết người do vượt quá giới hạn phòng vệ chính đáng"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Miễn trách nhiệm pháp lý."
+  },
+  {
+    stt: 175,
+    question: "Trường hợp không phải chịu trách nhiệm pháp luật hình sự:",
+    options: [
+      "Thi công công trình xây dựng không có giấy phép xây dựng",
+      "Người say rượu thực hiện hành vi giết người",
+      "Dược sĩ bán không đúng thuốc đã kê trong đơn.",
+      "Trẻ em 4 tuổi nghịch lửa gây hoả hoạn cháy nhà hàng xóm"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Tuổi chịu trách nhiệm hình sự."
+  },
+  {
+    stt: 176,
+    question: "Do có nhu cầu tiêu xài cá nhân, A dự định ăn trộm tài sản của B. A mua dụng cụ phá khoá về nhưng chưa tìm được thời điểm thích hợp để hành động. A vẫn giữ dụng cụ trong nhà.",
+    options: [
+      "Hành vi của A là vi phạm pháp luật.",
+      "Hành vi của A không vi phạm pháp luật",
+      "Hành vi của A có lỗi.",
+      "Hành vi của A là trái pháp luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hành vi trái pháp luật."
+  },
+  {
+    stt: 177,
+    question: "Xác định loại vi phạm pháp luật: Ông A có hành vi tung tin đồn sai sự thật về người khác trên mạng xã hội.",
+    options: [
+      "Vi phạm hình sự.",
+      "Vi phạm hành chính hoặc hình sự, tùy mức độ.",
+      "Vi phạm kỷ luật.",
+      "Vi phạm dân sự."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại vi phạm pháp luật."
+  },
+  {
+    stt: 178,
+    question: "Trường hợp nào sau đây là vi phạm pháp luật:",
+    options: [
+      "Ký hợp đồng lao động với người 16 tuổi",
+      "Người tâm thần thực hiện hành vi trốn khỏi bệnh viện",
+      "Người mộng du đập phá tài sản của hàng xóm",
+      "Anh A nhập cư trái phép vào Việt Nam"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Vi phạm pháp luật."
+  },
+  {
+    stt: 179,
+    question: "Chọn nhận định đúng:",
+    options: [
+      "Vi phạm pháp luật phải là hành vi gây thiệt hại cho xã hội.",
+      "Hành vi chưa gây thiệt hại cho xã hội có thể là vi phạm pháp luật",
+      "Vi phạm pháp luật phải là hành vi cố ý gây thiệt hại cho xã hội.",
+      "Vi phạm pháp luật phải là hành vi vô ý gây thiệt hại cho xã hội."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Dấu hiệu vi phạm pháp luật."
+  },
+  {
+    stt: 180,
+    question: "A thực hiện hành vi tự xưng là Công an, gọi điện cho khách hàng yêu cầu khách hàng cung cấp thông tin về tài khoản ngân hàng để điều tra vụ việc hình sự nhằm chiếm đoạt tài sản trong tài khoản của khách hàng. Trách nhiệm pháp lý áp dụng với A là:",
+    options: [
+      "Trách nhiệm pháp lý hình sự.",
+      "Trách nhiệm pháp lý hành chính.",
+      "Trách nhiệm pháp lý dân sự.",
+      "Trách nhiệm kỷ luật."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Trách nhiệm hình sự."
+  },
+  {
+    stt: 181,
+    question: "Xác định khách thể của vi phạm pháp luật: Chị A cố ý “cầm nhầm” giỏ xách của chị B khi hai người ngồi kế bên nhau trong quán cà phê.",
+    options: [
+      "Chị B",
+      "Chiếc giỏ xách",
+      "Quyền sở hữu tài sản của chị B",
+      "Quyền sử dụng tài sản của chị B"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Khách thể vi phạm pháp luật."
+  },
+  {
+    stt: 182,
+    question: "Cơ quan chức năng phát hiện tiệm thuốc An Thảo lợi dụng tình trạng khan hiếm khẩu trang trong dịch bệnh Covid 19 để tăng giá bán khẩu trang. Trách nhiệm pháp lý áp dụng cho tiệm thuốc này là:",
+    options: [
+      "Trách nhiệm pháp lý dân sự",
+      "Trách nhiệm pháp lý hành chính",
+      "Trách nhiệm kỷ luật",
+      "Trách nhiệm pháp lý hình sự"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 183,
+    question: "Đây không phải biện pháp trách nhiệm pháp lý:",
+    options: [
+      "Buộc xã A thực hiện giãn cách xã hội 15 ngày vì có người cư trú mắc bệnh Covid 19",
+      "Cảnh cáo.",
+      "Phạt tiền",
+      "Tước chứng chỉ hành nghề"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Biện pháp trách nhiệm pháp lý."
+  },
+  {
+    stt: 184,
+    question: "Đây không phải biện pháp trách nhiệm pháp lý:",
+    options: [
+      "Buộc anh A bồi thường giá trị tài sản do A làm hỏng cho siêu thị",
+      "Buộc anh A vào trại cách ly do tiếp xúc với người nhiễm bệnh Covid 19",
+      "Buộc anh A phá dỡ công trình xây dựng trái phép",
+      "Buộc A chấp hành hình phạt tù do thực hiện hành vi cướp tài sản"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Biện pháp trách nhiệm pháp lý."
+  },
+  {
+    stt: 185,
+    question: "Chọn nhận định Đúng:",
+    options: [
+      "Chủ thể không nhận thức được hậu quả do hành vi của mình gây ra thì không có lỗi.",
+      "Chủ thể phải nhận thức được hậu quả do hành vi của mình gây ra thì mới có lỗi.",
+      "Chủ thể không mong muốn hậu quả xảy ra thì không có lỗi.",
+      "Chủ thể không nhận thức được hậu quả do hành vi của mình gây ra có thể có lỗi."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Lỗi vô ý."
+  },
+  {
+    stt: 186,
+    question: "Nhận định nào đúng:",
+    options: [
+      "Mọi hành vi trái pháp luật là vi phạm pháp luật.",
+      "Mọi hành vi vi phạm pháp luật có thể có lỗi, có thể không có lỗi.",
+      "Hành vi trái pháp luật có thể là vi phạm pháp luật, có thể không phải vi phạm pháp luật.",
+      "Mọi hành vi vi phạm pháp luật không có lỗi."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Vi phạm pháp luật."
+  },
+  {
+    stt: 187,
+    question: "Chọn nhận định đúng:",
+    options: [
+      "Vi phạm pháp luật là hành vi do bất kỳ cá nhân nào thực hiện.",
+      "Vi phạm pháp luật có thể có lỗi hoặc không có lỗi.",
+      "Vi phạm pháp luật là hành vi do chủ thể có năng lực trách nhiệm pháp lý thực hiện.",
+      "Vi phạm pháp luật không có lỗi."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể vi phạm pháp luật."
+  },
+  {
+    stt: 188,
+    question: "Chọn nhận định đúng:",
+    options: [
+      "Vi phạm pháp luật có thể có lỗi hoặc không có lỗi.",
+      "Lỗi là dấu hiệu bắt buộc của vi phạm pháp luật",
+      "Lỗi là biểu hiện bắt buộc của mặt khách quan.",
+      "Vi phạm pháp luật không có lỗi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Cấu thành vi phạm pháp luật."
+  },
+  {
+    stt: 189,
+    question: "Chọn nhận định đúng:",
+    options: [
+      "Mọi biện pháp cưỡng chế của Nhà nước đều là trách nhiệm pháp lý.",
+      "Trách nhiệm pháp lý là biện pháp cưỡng chế của Nhà nước đối với chủ thể vi phạm pháp luật.",
+      "Trách nhiệm pháp lý là biện pháp cưỡng chế bất kỳ của Nhà nước.",
+      "Trách nhiệm pháp lý là biện pháp cưỡng chế của Nhà nước đối với chủ thể thực hiện hành vi trái luật."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm pháp lý."
+  },
+  {
+    stt: 190,
+    question: "Nền kinh tế thị trường Việt Nam hiện nay có bản chất:",
+    options: [
+      "Nền kinh tế thị trường tự nhiên.",
+      "Nền kinh tế thị trường có sự chi phối của Nhà nước.",
+      "Nền kinh tế thị trường định hướng XHCN.",
+      "Nền kinh tế thị trường tư bản chủ nghĩa"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 191,
+    question: "Hiến pháp 2013 có bao nhiêu chương, điều:",
+    options: [
+      "11 chương với 120 điều",
+      "11 chương với 121 điều",
+      "12 chương với 122 điều",
+      "13 chương với 123 điều"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 192,
+    question: "Hiến pháp 2013 có hiệu lực kể từ ngày tháng năm nào:",
+    options: [
+      "01/01/2013",
+      "01/01/2014",
+      "01/07/2013",
+      "01/07/2014"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 193,
+    question: "Kể từ khi thành lập đến nay, nước CHXHCN Việt Nam đã có bao nhiêu bản Hiến pháp:",
+    options: ["3", "4", "5", "6"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Lịch sử lập hiến Việt Nam."
+  },
+  {
+    stt: 194,
+    question: "Giấy tờ chứng minh quốc tịch Việt Nam bao gồm:",
+    options: [
+      "Giấy khai sinh",
+      "Căn cước công dân",
+      "Hộ chiếu",
+      "Giấy khai sinh, căn cước công dân và hộ chiếu"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quốc tịch Việt Nam."
+  },
+  {
+    stt: 195,
+    question: "Người nào sau đây không đủ điều kiện nhập quốc tịch Việt Nam:",
+    options: [
+      "Mất năng lực hành vi dân sự",
+      "Đang bị truy cứu trách nhiệm hình sự",
+      "Đã có quốc tịch nào khác",
+      "Mất năng lực hành vi dân sự, Đang bị truy cứu trách nhiệm hình sự, Đã có quốc tịch nào khác"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quốc tịch Việt Nam."
+  },
+  {
+    stt: 196,
+    question: "Ai có quyền cho nhập quốc tịch Việt Nam:",
+    options: [
+      "Tổng bí thư",
+      "Chủ tịch nước",
+      "Thủ tướng chính phủ",
+      "Chủ tịch Quốc hội"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quốc tịch Việt Nam."
+  },
+  {
+    stt: 197,
+    question: "Người từ 16 tuổi trở lên phải chịu trách nhiệm hành chính trong trường hợp thực hiện lỗi........",
+    options: [
+      "Vô ý",
+      "Vô ý hoặc cố ý",
+      "Cố ý",
+      "Suy đoán"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 198,
+    question: "Hiến pháp 2013 của Việt Nam ghi nhận và bảo vệ quyền và lợi ích của:",
+    options: [
+      "Công dân Việt Nam",
+      "Người nước ngoài sinh sống ở Việt Nam",
+      "Người không quốc tịch sinh sống ở Việt Nam",
+      "Công dân Việt Nam, Người nước ngoài sinh sống ở Việt Nam, Người không quốc tịch sinh sống ở Việt Nam."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 199,
+    question: "Chế định “Quyền và nghĩa vụ cơ bản của công dân” thuộc đối tượng điều chỉnh của ngành luật:",
+    options: [
+      "Ngành Luật hôn nhân gia đình.",
+      "Ngành Luật hình sự.",
+      "Ngành Luật lao động.",
+      "Ngành Luật hiến pháp."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Luật Hiến pháp."
+  },
+  {
+    stt: 200,
+    question: "Hệ thống chính trị ở Việt Nam bao gồm:",
+    options: [
+      "Đảng CSVN",
+      "Nhà nước CHXHCN Việt Nam",
+      "Mặt trận TQ Việt Nam và các Đoàn thể",
+      "Nhà nước CHXHCN Việt Nam, Đảng CSVN, Mặt trận TQ Việt Nam và các Đoàn thể."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống chính trị Việt Nam."
   }
 ];
 

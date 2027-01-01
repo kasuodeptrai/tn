@@ -1215,8 +1215,8 @@ const QUESTION_BANK = [
     explanation: "Đáp án theo tài liệu PDF và BLDS 2015: B (đủ 18 tuổi).",
     theory: "Chủ thể của quan hệ pháp luật."
   },
-  {
-   stt: 99,
+ {
+    stt: 99,
     question: "Cá nhân chưa đủ 5 tuổi được xem là:",
     options: [
       "Không có năng lực hành vi dân sự.",

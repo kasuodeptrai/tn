@@ -1289,8 +1289,8 @@ const QUESTION_BANK = [
       "A và B ly hôn.",
       "A dùng dao giết B chết, A bị điều chuyển công việc từ nhân viên điều dưỡng sang làm hộ lý bệnh viện, A và B ly hôn."
     ],
-    answer: 0,
-    explanation: "Đáp án đúng: A (Làm phát sinh quan hệ pháp luật hình sự).",
+    answer: 3,
+    explanation: "Đáp án đúng: D (Làm phát sinh quan hệ pháp luật hình sự).",
     theory: "Sự kiện pháp lý."
   },
   {
@@ -2547,8 +2547,8 @@ const QUESTION_BANK = [
       "Kinh tế",
       "Giáo dục và đào tạo Khoa học và công nghệ"
     ],
-    answer: 0,
-    explanation: "Đáp án theo tài liệu PDF: A.",
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
     theory: "Hiến pháp 2013."
   },
   {
@@ -2569,8 +2569,8 @@ const QUESTION_BANK = [
     stt: 203,
     question: "Độ tuổi chịu trách nhiệm hành chính đầy đủ là:",
     options: ["Đủ 14 tuổi", "Đủ 16 tuổi", "Đủ 18 tuổi", "Đủ 20 tuổi"],
-    answer: 1,
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
     theory: "Trách nhiệm hành chính."
   },
   {
@@ -2802,8 +2802,8 @@ const QUESTION_BANK = [
       "Cảnh cáo",
       "Phạt tiền - Phạt tiền và tước bằng lái - Cảnh cáo"
     ],
-    answer: 1,
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
     theory: "Xử phạt vi phạm hành chính."
   },
   {

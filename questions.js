@@ -1489,6 +1489,19 @@ const QUESTION_BANK = [
     theory: "Bộ phận giả định."
   },
   {
+    stt: 120,
+    question: "........là bộ phận của quy phạm pháp luật, chứa đựng mệnh lệnh của nhà nước, nêu cách thức xử sự của chủ thể trong hoàn cảnh đã nêu tại bộ phận giả định.",
+    options: [
+      "Quy định",
+      "Giả định",
+      "Chế tài",
+      "Quy phạm"
+    ],
+    answer: 0,
+    explanation: "Đáp án đúng: A (Quy định).",
+    theory: "Bộ phận quy định."
+  },
+  {
     stt: 121,
     question: "Cách xác định bộ phận chế tài của quy phạm pháp luật là trả lời câu hỏi:",
     options: [

@@ -1216,7 +1216,7 @@ const QUESTION_BANK = [
     theory: "Chủ thể của quan hệ pháp luật."
   },
   {
-    stt: 99,
+   stt: 99,
     question: "Cá nhân chưa đủ 5 tuổi được xem là:",
     options: [
       "Không có năng lực hành vi dân sự.",
@@ -1224,9 +1224,8 @@ const QUESTION_BANK = [
       "Bị mất năng lực hành vi dân sự.",
       "Bị hạn chế năng lực hành vi dân sự."
     ],
-    answer: 3,
-    flag: "Tài liệu PDF ghi đáp án D (lưu ý đối chiếu BLDS 2015).",
-    explanation: "Đáp án theo tài liệu PDF: D.",
+    answer: 0,
+    explanation: "Đáp án đúng: A. Theo BLDS 2015, người chưa đủ 6 tuổi không có năng lực hành vi dân sự.",
     theory: "Chủ thể của quan hệ pháp luật."
   },
   {
@@ -1238,9 +1237,8 @@ const QUESTION_BANK = [
       "Người không quốc tịch.",
       "Công dân, người nước ngoài, người không quốc tịch."
     ],
-    answer: 2,
-    flag: "Tài liệu PDF ghi đáp án C (lưu ý đối chiếu nội dung phương án D).",
-    explanation: "Đáp án theo tài liệu PDF: C.",
+    answer: 3,
+    explanation: "Đáp án đúng: D. Cá nhân bao gồm công dân Việt Nam, người nước ngoài và người không quốc tịch.",
     theory: "Chủ thể của quan hệ pháp luật."
   },
   {
@@ -1253,7 +1251,7 @@ const QUESTION_BANK = [
       "Mặt trận tổ quốc Việt Nam."
     ],
     answer: 2,
-    explanation: "Đáp án theo tài liệu PDF: C (Doanh nghiệp tư nhân không có tư cách pháp nhân).",
+    explanation: "Đáp án đúng: C (Doanh nghiệp tư nhân không có tư cách pháp nhân).",
     theory: "Pháp nhân."
   },
   {
@@ -1265,9 +1263,8 @@ const QUESTION_BANK = [
       "Cấm.",
       "Yêu cầu."
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 0,
+    explanation: "Đáp án đúng: A (Cho phép).",
     theory: "Nội dung quan hệ pháp luật."
   },
   {
@@ -1279,9 +1276,8 @@ const QUESTION_BANK = [
       "Cấm.",
       "Yêu cầu."
     ],
-    answer: 3,
-    flag: "Tài liệu PDF ghi đáp án D.",
-    explanation: "Đáp án theo tài liệu PDF: D.",
+    answer: 1,
+    explanation: "Đáp án đúng: B (Bắt buộc).",
     theory: "Nội dung quan hệ pháp luật."
   },
   {
@@ -1293,9 +1289,8 @@ const QUESTION_BANK = [
       "A và B ly hôn.",
       "A dùng dao giết B chết, A bị điều chuyển công việc từ nhân viên điều dưỡng sang làm hộ lý bệnh viện, A và B ly hôn."
     ],
-    answer: 2,
-    flag: "Tài liệu PDF ghi đáp án C.",
-    explanation: "Đáp án theo tài liệu PDF: C.",
+    answer: 0,
+    explanation: "Đáp án đúng: A (Làm phát sinh quan hệ pháp luật hình sự).",
     theory: "Sự kiện pháp lý."
   },
   {
@@ -1307,9 +1302,8 @@ const QUESTION_BANK = [
       "A và B ly hôn.",
       "A và B đăng ký kết hôn."
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 2,
+    explanation: "Đáp án đúng: C (A và B ly hôn làm chấm dứt quan hệ hôn nhân).",
     theory: "Sự kiện pháp lý."
   },
   {
@@ -1321,9 +1315,8 @@ const QUESTION_BANK = [
       "A hủy hoại tài sản của B.",
       "A dùng cây đập vào đầu B cho đến chết."
     ],
-    answer: 0,
-    flag: "Tài liệu PDF ghi đáp án A.",
-    explanation: "Đáp án theo tài liệu PDF: A.",
+    answer: 1,
+    explanation: "Đáp án đúng: B (Sự biến xảy ra ngoài ý muốn con người).",
     theory: "Sự kiện pháp lý."
   },
   {
@@ -1335,9 +1328,8 @@ const QUESTION_BANK = [
       "A bị điện giật chết.",
       "A ngã xuống hố sâu và chết."
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 0,
+    explanation: "Đáp án đúng: A (Hành vi do ý chí con người thực hiện).",
     theory: "Sự kiện pháp lý."
   },
   {
@@ -1349,9 +1341,8 @@ const QUESTION_BANK = [
       "Quy phạm tập quán",
       "Quy phạm tôn giáo"
     ],
-    answer: 2,
-    flag: "Tài liệu PDF ghi đáp án C.",
-    explanation: "Đáp án theo tài liệu PDF: C.",
+    answer: 1,
+    explanation: "Đáp án đúng: B (Quy phạm xã hội).",
     theory: "Quy phạm xã hội."
   },
   {
@@ -1363,9 +1354,8 @@ const QUESTION_BANK = [
       "Quy phạm đạo đức",
       "Quy phạm tôn giáo"
     ],
-    answer: 3,
-    flag: "Tài liệu PDF ghi đáp án D.",
-    explanation: "Đáp án theo tài liệu PDF: D.",
+    answer: 2,
+    explanation: "Đáp án đúng: C (Quy phạm đạo đức).",
     theory: "Quy phạm đạo đức."
   },
   {
@@ -1377,9 +1367,8 @@ const QUESTION_BANK = [
       "Hiệp hội",
       "Địa phương"
     ],
-    answer: 2,
-    flag: "Tài liệu PDF ghi đáp án C.",
-    explanation: "Đáp án theo tài liệu PDF: C.",
+    answer: 3,
+    explanation: "Đáp án đúng: D (Địa phương).",
     theory: "Quy phạm tập quán."
   },
   {
@@ -1391,9 +1380,8 @@ const QUESTION_BANK = [
       "Là những quy tắc xử sự có hiệu lực bắt buộc chung",
       "Chỉ áp dụng cho một số đối tượng nhất định"
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 2,
+    explanation: "Đáp án đúng: C (Là những quy tắc xử sự có hiệu lực bắt buộc chung).",
     theory: "Đặc điểm quy phạm pháp luật."
   },
   {
@@ -1405,9 +1393,8 @@ const QUESTION_BANK = [
       "Quy tắc này áp dụng cho một chủ thể",
       "Quy tắc này áp dụng cho các tổ chức"
     ],
-    answer: 0,
-    flag: "Tài liệu PDF ghi đáp án A.",
-    explanation: "Đáp án theo tài liệu PDF: A.",
+    answer: 1,
+    explanation: "Đáp án đúng: B (Áp dụng cho tất cả chủ thể).",
     theory: "Đặc điểm quy phạm pháp luật."
   },
   {
@@ -1419,9 +1406,8 @@ const QUESTION_BANK = [
       "Quy tắc xử sự và có hiệu lực bắt buộc chung",
       "Quy tắc xử sự chung"
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 0,
+    explanation: "Đáp án đúng: A (Quy tắc xử sự chung và có hiệu lực bắt buộc chung).",
     theory: "Đặc điểm quy phạm pháp luật."
   },
   {
@@ -1433,9 +1419,8 @@ const QUESTION_BANK = [
       "Quy phạm xã hội",
       "Quy phạm pháp luật"
     ],
-    answer: 3,
-    flag: "Tài liệu PDF ghi đáp án D.",
-    explanation: "Đáp án theo tài liệu PDF: D.",
+    answer: 2,
+    explanation: "Đáp án đúng: C (Quy phạm xã hội).",
     theory: "Quy phạm xã hội."
   },
   {
@@ -1447,9 +1432,8 @@ const QUESTION_BANK = [
       "Các cá nhân",
       "Nhà nước"
     ],
-    answer: 2,
-    flag: "Tài liệu PDF ghi đáp án C.",
-    explanation: "Đáp án theo tài liệu PDF: C.",
+    answer: 3,
+    explanation: "Đáp án đúng: D (Nhà nước).",
     theory: "Quy phạm pháp luật."
   },
   {
@@ -1461,9 +1445,8 @@ const QUESTION_BANK = [
       "Ba bộ phận.",
       "Bốn bộ phận."
     ],
-    answer: 3,
-    flag: "Tài liệu PDF ghi đáp án D.",
-    explanation: "Đáp án theo tài liệu PDF: D.",
+    answer: 2,
+    explanation: "Đáp án đúng: C (Ba bộ phận: giả định, quy định, chế tài).",
     theory: "Cơ cấu quy phạm pháp luật."
   },
   {
@@ -1475,9 +1458,8 @@ const QUESTION_BANK = [
       "Giả định, chế tài, quy phạm.",
       "Giả định, quy định, chế tài."
     ],
-    answer: 0,
-    flag: "Tài liệu PDF ghi đáp án A.",
-    explanation: "Đáp án theo tài liệu PDF: A.",
+    answer: 3,
+    explanation: "Đáp án đúng: D (Giả định, quy định, chế tài).",
     theory: "Cơ cấu quy phạm pháp luật."
   },
   {
@@ -1489,9 +1471,8 @@ const QUESTION_BANK = [
       "Chế tài.",
       "Quy phạm."
     ],
-    answer: 1,
-    flag: "Tài liệu PDF ghi đáp án B.",
-    explanation: "Đáp án theo tài liệu PDF: B.",
+    answer: 0,
+    explanation: "Đáp án đúng: A (Giả định).",
     theory: "Bộ phận giả định."
   },
   {
@@ -1503,23 +1484,9 @@ const QUESTION_BANK = [
       "Biện pháp tác động.",
       "Biện pháp cưỡng chế."
     ],
-    answer: 0,
-    flag: "Tài liệu PDF ghi đáp án A.",
-    explanation: "Đáp án theo tài liệu PDF: A.",
+    answer: 1,
+    explanation: "Đáp án đúng: B (Điều kiện, hoàn cảnh).",
     theory: "Bộ phận giả định."
-  },
-  {
-    stt: 120,
-    question: "... là bộ phận của quy phạm pháp luật, chứa đựng mệnh lệnh của nhà nước, nêu cách thức xử sự của chủ thể trong hoàn cảnh đã nêu tại bộ phận giả định”.",
-    options: [
-      "Quy định",
-      "Giả định",
-      "Chế tài",
-      "Quy phạm"
-    ],
-    answer: 0,
-    explanation: "Đáp án theo tài liệu PDF: A.",
-    theory: "Bộ phận quy định."
   },
   {
     stt: 121,
@@ -5647,9 +5614,9 @@ const QUESTION_BANK = [
     61:'C',62:'D',63:'B',64:'B',65:'A',66:'D',67:'A',68:'C',69:'B',70:'A',
     71:'C',72:'C',73:'A',74:'D',75:'A',76:'B',77:'A',78:'B',79:'A',80:'A',
     81:'C',82:'D',83:'A',84:'A',85:'B',86:'C',87:'D',88:'D',89:'D',90:'B',
-    91:'A',92:'D',93:'D',94:'C',95:'B',96:'B',97:'B',98:'B',99:'D',100:'C',
-    101:'C',102:'B',103:'D',104:'C',105:'B',106:'A',107:'B',108:'C',109:'D',110:'C',
-    111:'B',112:'A',113:'B',114:'D',115:'C',116:'D',117:'A',118:'B',119:'A',120:'A',
+    91:'A',92:'D',93:'D',94:'C',95:'B',96:'B',97:'B',98:'B',99:'A',100:'D',
+    101:'C',102:'A',103:'B',104:'A',105:'C',106:'B',107:'A',108:'B',109:'C',110:'D',
+    111:'C',112:'B',113:'A',114:'C',115:'D',116:'C',117:'D',118:'A',119:'B',120:'A',
     121:'A',122:'A',123:'A',124:'B',125:'B',126:'A',127:'D',128:'D',129:'D',130:'B',
     131:'A',132:'A',133:'B',134:'B',135:'C',136:'B',137:'C',138:'B',139:'B',140:'D',
     141:'C',142:'B',143:'C',144:'B',145:'A',146:'A',147:'A',148:'A',149:'C',150:'B',

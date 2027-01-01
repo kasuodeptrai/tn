@@ -2558,6 +2558,947 @@ const QUESTION_BANK = [
     answer: 3,
     explanation: "Đáp án theo tài liệu PDF: D.",
     theory: "Hệ thống chính trị Việt Nam."
+  },
+  {
+    stt: 201,
+    question: "Chính sách nào ở Việt Nam được coi là quốc sách hàng đầu:",
+    options: [
+      "Giáo dục và đào tạo",
+      "Khoa học và công nghệ",
+      "Kinh tế",
+      "Giáo dục và đào tạo Khoa học và công nghệ"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 202,
+    question: "Phương pháp điều chỉnh của Luật hành chính là:",
+    options: [
+      "Mệnh lệnh - phục tùng",
+      "Bình đẳng - hợp tác",
+      "Bình đẳng - thoả thuận",
+      "Mệnh lệnh - thoả thuận"
+    ],
+    answer: 0,
+    flag: "Bảng đối chiếu 51-450 ghi B, nhưng cột đáp án trang 36-37 ghi A (Mệnh lệnh - phục tùng).",
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Luật Hành chính."
+  },
+  {
+    stt: 203,
+    question: "Độ tuổi chịu trách nhiệm hành chính đầy đủ là:",
+    options: ["Đủ 14 tuổi", "Đủ 16 tuổi", "Đủ 18 tuổi", "Đủ 20 tuổi"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 204,
+    question: "Cơ quan hành chính Nhà nước CHXHCN Việt Nam bao gồm:",
+    options: [
+      "Chính phủ",
+      "Uỷ ban nhân dân các cấp",
+      "Bộ, cơ quan ngang bộ",
+      "Chính phủ, Uỷ ban nhân dân các cấp, Bộ, cơ quan ngang bộ"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bộ máy hành chính Nhà nước."
+  },
+  {
+    stt: 205,
+    question: "Độ tuổi tối thiểu phải chịu trách nhiệm hành chính là:",
+    options: ["Đủ 14 tuổi", "Đủ 16 tuổi", "Đủ 18 tuổi", "Đủ 20 tuổi"],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 206,
+    question: "... là hình thức xử phạt vi phạm hành chính:",
+    options: [
+      "Cảnh cáo",
+      "Trục xuất",
+      "Phạt tiền",
+      "Cảnh cáo, trục xuất, phạt tiền"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 207,
+    question: "... là hình thức xử phạt hành chính bổ sung:",
+    options: [
+      "Phạt tiền",
+      "Cảnh cáo",
+      "Tịch thu phương tiện đi lại",
+      "Phạt tù"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 208,
+    question: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm trong trường hợp thực hiện lỗi.......",
+    options: ["Vô ý", "Vô ý hoặc cố ý", "Cố ý", "Suy đoán"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Trách nhiệm hành chính."
+  },
+  {
+    stt: 209,
+    question: "Xử phạt vi phạm hành chính là hoạt động của các....... có thẩm quyền, căn cứ vào các quy định pháp luật hiện hành về xử phạt hành chính và các biện pháp hành chính khác đối với các ... vi phạm hành chính.",
+    options: [
+      "Cá nhân - xử phạt - tổ chức",
+      "Chủ thể - cưỡng chế - tổ chức, cá nhân",
+      "Cá nhân - xử phạt - cá nhân",
+      "Chủ thể - xử phạt - cá nhân"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 210,
+    question: "Đây là biện pháp xử phạt hành chính áp dụng với cá nhân, tổ chức vi phạm nhỏ, lần đầu, có tình tiết giảm nhẹ hoặc do người chưa thành niên vi phạm:",
+    options: ["Phạt tiền", "Cảnh cáo và phạt tiền", "Cảnh cáo", "Trục xuất"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 211,
+    question: "Đây là hình thức xử phạt chính:",
+    options: [
+      "Tước giấy phép hành nghề",
+      "Tịch thu phương tiện đi lại",
+      "Cảnh cáo",
+      "Tước giấy phép hành nghề - Tịch thu phương tiện đi lại - Cảnh cáo."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 212,
+    question: "Đây là cơ quan hành chính Nhà nước:",
+    options: [
+      "Bộ Tư pháp",
+      "Hội đồng nhân dân cấp xã",
+      "Toà án",
+      "Viện kiểm sát"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ máy hành chính Nhà nước."
+  },
+  {
+    stt: 213,
+    question: "Đây là cơ quan hành chính Nhà nước:",
+    options: [
+      "Quốc hội",
+      "Uỷ ban nhân dân cấp xã",
+      "Hội đồng nhân dân cấp tỉnh",
+      "Toà án nhân dân cấp tỉnh"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ máy hành chính Nhà nước."
+  },
+  {
+    stt: 214,
+    question: "Việc xử phạt hành chính chỉ tiến hành khi có hành vi:",
+    options: [
+      "Vi phạm dân sự",
+      "Vi phạm hành chính",
+      "Vi phạm hình sự",
+      "Vi phạm kỉ luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 215,
+    question: "Xử phạt vi phạm hành chính trong trường hợp nào sau đây:",
+    options: [
+      "Người thực hiện hành vi vi phạm hành chính say rượu",
+      "Phòng vệ chính đáng",
+      "Tình thế cấp thiết",
+      "Sự kiện bất ngờ"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 216,
+    question: "Phương pháp quản lý hành chính gồm:",
+    options: [
+      "Phương pháp thuyết phục",
+      "Phương pháp kinh tế",
+      "Phương pháp cưỡng chế và phương pháp hành chính",
+      "Phương pháp thuyết phục - Phương pháp kinh tế - Phương pháp cưỡng chế và phương pháp hành chính."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quản lý hành chính Nhà nước."
+  },
+  {
+    stt: 217,
+    question: "Đây không phải Bộ trực thuộc Chính phủ:",
+    options: ["Bộ Tư pháp", "Bộ Chính trị", "Bộ Y tế", "Bộ Tài chính"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ máy hành chính Nhà nước."
+  },
+  {
+    stt: 218,
+    question: "Theo Hiến pháp 2013, Chính phủ là cơ quan ... Nhà nước cao nhất.",
+    options: ["Lập pháp", "Hành chính", "Hành pháp", "Tư pháp"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 219,
+    question: "Thủ tướng Chính phủ nước CHXHCN Việt Nam do:",
+    options: [
+      "Dân bầu",
+      "Quốc hội bầu",
+      "Chính phủ bầu",
+      "Chủ tịch nước bổ nhiệm"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hiến pháp 2013."
+  },
+  {
+    stt: 220,
+    question: "Cơ quan chức năng phát hiện anh A lái xe tải chở 1 xác lợn nặng 80kg không rõ nguồn gốc từ Phú Ninh ra Đà Nẵng để tiêu thụ. Hành vi của anh A sẽ bị xử lý như thế nào?",
+    options: ["Cảnh cáo", "Tịch thu xe", "Phạt tiền", "Cảnh cáo - Tịch thu xe"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 221,
+    question: "Anh A điều khiển xe gắn máy vượt đèn đỏ. Hành vi của A sẽ bị xử lý như thế nào?",
+    options: ["Cảnh cáo", "Trục xuất", "Phạt tiền", "Cảnh cáo và trục xuất"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 222,
+    question: "Công ty ABC có hành vi xả nước thải chưa qua xử lý xuống mương nước, gây ô nhiễm môi trường, hành vi của công ty ABC là:",
+    options: [
+      "Vi phạm hình sự",
+      "Vi phạm hành chính",
+      "Vi phạm dân sự",
+      "Vi phạm kỷ luật"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Vi phạm hành chính."
+  },
+  {
+    stt: 223,
+    question: "Cơ quan chức năng phát hiện chị A thuê chứng chỉ hành nghề để bán thuốc. Hành vi của chị A sẽ bị xử lý như thế nào?",
+    options: ["Phạt tiền", "Phạt tù", "Trục xuất", "Cảnh cáo"],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 224,
+    question: "Anh A điều khiển xe chạy quá tốc độ cho phép. Hành vi của anh A sẽ bị xử lý như thế nào?",
+    options: [
+      "Phạt tiền",
+      "Phạt tiền và tước bằng lái",
+      "Cảnh cáo",
+      "Phạt tiền - Phạt tiền và tước bằng lái - Cảnh cáo"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 225,
+    question: "Bộ trưởng nước CHXHCN Việt Nam do:",
+    options: [
+      "Quốc hội phê chuẩn, chủ tịch nước bổ nhiệm",
+      "Mặt trận tổ quốc bầu",
+      "Chính phủ bầu",
+      "Dân bầu"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ máy Nhà nước Việt Nam."
+  },
+  {
+    stt: 226,
+    question: "Trong giai đoạn thành phố Hồ Chí Minh tăng cường phòng tránh dịch bệnh Covid 19, ngày 10/8/2020 chị A không đeo khẩu trang khi đi mua sắm tại siêu thị. Hành vi của chị A sẽ bị xử lý như thế nào?",
+    options: ["Cảnh cáo", "Cảnh cáo và phạt tiền", "Phạt tiền", "Trục xuất"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 227,
+    question: "Trong tháng 6/2020, cơ quan chức năng của Việt Nam phát hiện 10 người nước ngoài nhập cảnh trái phép vào Việt Nam. Hành vi của họ sẽ bị xử lý như thế nào?",
+    options: ["Cảnh cáo", "Trục xuất", "Phạt tù", "Phạt tiền"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 228,
+    question: "Trong giai đoạn dịch tả lợn Châu Phi đang lây lan tại các địa phương nuôi heo. Cơ quan chức năng phát hiện một số hộ dân ham lợi nên đã mổ heo mắc bệnh và bán trên thị trường. Hành vi của họ sẽ bị xử lý như thế nào?",
+    options: ["Cảnh cáo", "Trục xuất", "Phạt tiền", "Phạt tù"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Xử phạt vi phạm hành chính."
+  },
+  {
+    stt: 229,
+    question: "Có mấy nguyên tắc cơ bản của pháp Luật Dân sự:",
+    options: ["2", "3", "5", "7"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Dân sự."
+  },
+  {
+    stt: 230,
+    question: "Bộ luật dân sự mới nhất của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam là:",
+    options: [
+      "Bộ luật dân sự 2014",
+      "Bộ luật dân sự 2015",
+      "Bộ luật dân sự 2016",
+      "Bộ luật dân sự 2017"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Dân sự."
+  },
+  {
+    stt: 231,
+    question: "Đối tượng điều chỉnh của ngành luật dân sự là:",
+    options: [
+      "Nhóm quan hệ tài sản",
+      "Nhóm quan hệ nhân thân",
+      "Nhóm quan hệ tài sản và nhóm quan hệ nhân thân",
+      "Nhóm quan hệ giữa thương nhân Việt Nam và thương nhân nước ngoài."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Dân sự."
+  },
+  {
+    stt: 232,
+    question: "Phương pháp nào sau đây điều chỉnh ngành luật dân sự?",
+    options: [
+      "Phương pháp quyền uy.",
+      "Phương pháp thỏa thuận.",
+      "Phương pháp tự định đoạt.",
+      "Phương pháp thoả thuận và phương pháp tự định đoạt."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Luật Dân sự."
+  },
+  {
+    stt: 233,
+    question: "Văn bản nào sau đây là nguồn của luật dân sự?",
+    options: [
+      "Hiến pháp năm 2013.",
+      "Bộ luật hình sự năm 2015.",
+      "Luật tố tụng hành chính 2015.",
+      "Luật phòng, chống tham nhũng 2019."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Nguồn luật dân sự."
+  },
+  {
+    stt: 234,
+    question: "Phạm vi điều chỉnh của Bộ luật Dân sự năm 2015 được quy định như thế nào?",
+    options: [
+      "Tội phạm và hình phạt.",
+      "Trật tự quản lý hành chính nhà nước.",
+      "Quy định về địa vị pháp lý của các chủ thể kinh doanh.",
+      "Các quan hệ về nhân thân và tài sản."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 235,
+    question: "Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của cá nhân là gì?",
+    options: [
+      "Là khả năng của cá nhân có quyền dân sự.",
+      "Là khả năng của cá nhân có nghĩa vụ dân sự.",
+      "Là khả năng của cá nhân có quyền dân sự và nghĩa vụ dân sự.",
+      "Là khả năng của cá nhân chịu trách nhiệm pháp luật dân sự."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 236,
+    question: "Theo Bộ luật Dân sự năm 2015, năng lực hành vi dân sự của cá nhân là gì?",
+    options: [
+      "Là khả năng của cá nhân bằng hành vi của mình xác lập, thực hiện quyền, nghĩa vụ dân sự.",
+      "Là khả năng của cá nhân thực hiện quyền, nghĩa vụ dân sự.",
+      "Là khả năng của cá nhân xác lập quyền, nghĩa vụ dân sự.",
+      "Là khả năng cá nhân chịu trách nhiệm hình sự nếu phạm tội."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 237,
+    question: "Bộ luật Dân sự năm 2015 quy định như thế nào về nơi cư trú của cá nhân?",
+    options: [
+      "Nơi cư trú của cá nhân là nơi người đó thường xuyên sinh sống.",
+      "Nơi cư trú của cá nhân là nơi người đó thường xuyên công tác.",
+      "Nơi cư trú của cá nhân là nơi cư trú của cha mẹ.",
+      "Nơi cư trú của cá nhân là nơi người đó có nhiều tài sản hiện diện."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 238,
+    question: "Bộ luật Dân sự 2015 quy định các quyền khác đối với tài sản bao gồm các quyền gì?",
+    options: [
+      "Quyền đối với bất động sản liền kề; quyền hưởng dụng; quyền bề mặt.",
+      "Quyền hưởng dụng.",
+      "Quyền bề mặt.",
+      "Quyền chiếm đoạt"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 239,
+    question: "Hiệu lực thi hành của Bộ luật Tố tụng dân sự năm 2015 được quy định như thế nào?",
+    options: [
+      "Bộ luật Tố tụng dân sự năm 2015 có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016.",
+      "Bộ luật Tố tụng dân sự năm 2015 có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2017.",
+      "Bộ luật Tố tụng dân sự năm 2015 có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016 và từ ngày 01 tháng 01 năm 2017 đối với một số trường hợp.",
+      "Bộ luật Tố tụng dân sự năm 2015 có hiệu lực thi hành kể từ ngày 01 tháng 07 năm 2015."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 240,
+    question: "Theo Luật Tố tụng dân sự năm 2015, cơ quan tiến hành tố tụng bao gồm những cơ quan nào?",
+    options: [
+      "Tòa án, Viện kiểm sát.",
+      "Cơ quan điều tra, Viện kiểm sát, Tòa án.",
+      "Thẩm phán, Kiểm sát viên.",
+      "Điều tra viên, Thẩm tra viên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 241,
+    question: "Theo Bộ luật Dân sự năm 2015, tài sản bao gồm những gì?",
+    options: [
+      "Chỉ bao gồm vật và tiền.",
+      "Vật, tiền, giấy tờ có giá và quyền tài sản.",
+      "Bất động sản và động sản có đăng ký.",
+      "Vật, tiền và sức lao động."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tài sản - BLDS 2015."
+  },
+  {
+    stt: 242,
+    question: "Quyền sở hữu tài sản theo Bộ luật Dân sự năm 2015 bao gồm:",
+    options: [
+      "Quyền chiếm hữu và quyền sử dụng.",
+      "Quyền sử dụng và quyền định đoạt.",
+      "Quyền chiếm hữu, quyền sử dụng và quyền định đoạt.",
+      "Quyền chiếm hữu và quyền định đoạt."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quyền sở hữu - BLDS 2015."
+  },
+  {
+    stt: 243,
+    question: "Chủ thể nào sau đây có quyền định đoạt tài sản theo quy định của pháp luật dân sự?",
+    options: [
+      "Chủ sở hữu hoặc người được chủ sở hữu ủy quyền, pháp luật cho phép.",
+      "Bất kỳ người nào đang giữ tài sản.",
+      "Người mượn tài sản.",
+      "Người thuê tài sản."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quyền định đoạt - BLDS 2015."
+  },
+  {
+    stt: 244,
+    question: "Theo Bộ luật Dân sự năm 2015, hình thức của giao dịch dân sự có thể là:",
+    options: [
+      "Chỉ bằng văn bản có công chứng.",
+      "Chỉ bằng lời nói hoặc hành vi cụ thể.",
+      "Lời nói, văn bản hoặc hành vi cụ thể (bao gồm cả thông điệp dữ liệu).",
+      "Bắt buộc phải lập thành văn bản."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Giao dịch dân sự - BLDS 2015."
+  },
+  {
+    stt: 245,
+    question: "Hợp đồng dân sự là:",
+    options: [
+      "Hành vi pháp lý đơn phương của một bên.",
+      "Sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+      "Quyết định hành chính của cơ quan nhà nước.",
+      "Cam kết miệng không có giá trị pháp lý."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hợp đồng dân sự - BLDS 2015."
+  },
+  {
+    stt: 246,
+    question: "Người chưa thành niên theo quy định của Bộ luật Dân sự năm 2015 là người:",
+    options: [
+      "Chưa đủ 16 tuổi.",
+      "Chưa đủ 18 tuổi.",
+      "Dưới 20 tuổi.",
+      "Chưa đủ 15 tuổi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Năng lực hành vi dân sự."
+  },
+  {
+    stt: 247,
+    question: "Giao dịch dân sự của người chưa đủ 6 tuổi do ai xác lập, thực hiện?",
+    options: [
+      "Tự mình xác lập.",
+      "Người đại diện theo pháp luật của người đó.",
+      "Chủ tịch UBND cấp xã.",
+      "Bạn bè cùng trang lứa."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Năng lực hành vi dân sự."
+  },
+  {
+    stt: 248,
+    question: "Thời điểm mở thừa kế theo quy định của Bộ luật Dân sự năm 2015 là:",
+    options: [
+      "Thời điểm người để lại di sản lập di chúc.",
+      "Thời điểm các đồng thừa kế họp mặt.",
+      "Thời điểm người có tài sản chết (hoặc bị Tòa án tuyên bố là đã chết).",
+      "Sau 100 ngày kể từ khi người đó chết."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thừa kế - BLDS 2015."
+  },
+  {
+    stt: 249,
+    question: "Di sản thừa kế bao gồm:",
+    options: [
+      "Chỉ bao gồm tiền mặt và bất động sản.",
+      "Tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác.",
+      "Toàn bộ tài sản của gia đình người chết.",
+      "Chỉ bao gồm tài sản có đăng ký quyền sở hữu."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thừa kế - BLDS 2015."
+  },
+  {
+    stt: 250,
+    question: "Hàng thừa kế thứ nhất theo pháp luật bao gồm:",
+    options: [
+      "Ông nội, bà nội, ông ngoại, bà ngoại.",
+      "Anh ruột, chị ruột, em ruột của người chết.",
+      "Cô, dì, chú, bác, cậu ruột của người chết.",
+      "Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Thừa kế theo pháp luật."
+  },
+  {
+    stt: 251,
+    question: "Di chúc hợp pháp phải đáp ứng điều kiện nào sau đây?",
+    options: [
+      "Người lập di chúc minh mẫn, sáng suốt, không bị lừa dối, đe dọa, cưỡng ép; nội dung không vi phạm điều cấm của luật.",
+      "Bắt buộc phải có chữ ký của tất cả các con.",
+      "Chỉ cần người lập di chúc dưới 15 tuổi tự viết.",
+      "Phải chia đều tài sản cho tất cả mọi người."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thừa kế theo di chúc."
+  },
+  {
+    stt: 252,
+    question: "Hàng thừa kế thứ hai theo pháp luật bao gồm:",
+    options: [
+      "Vợ, chồng, con đẻ, con nuôi.",
+      "Cụ nội, cụ ngoại của người chết.",
+      "Ông nội, bà nội, ông ngoại, bà ngoại, anh ruột, chị ruột, em ruột của người chết; cháu ruột gọi người chết là ông, bà.",
+      "Tất cả những người có quan hệ họ hàng."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thừa kế theo pháp luật."
+  },
+  {
+    stt: 253,
+    question: "Người nào sau đây thuộc diện hưởng thừa kế không phụ thuộc vào nội dung của di chúc?",
+    options: [
+      "Con chưa thành niên, cha, mẹ, vợ, chồng; con thành niên mà không có khả năng lao động.",
+      "Anh ruột, chị ruột, em ruột của người chết.",
+      "Ông nội, bà nội của người chết.",
+      "Hàng xóm thân thiết của người chết."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thừa kế theo di chúc."
+  },
+  {
+    stt: 254,
+    question: "Trách nhiệm bồi thường thiệt hại ngoài hợp đồng phát sinh khi:",
+    options: [
+      "Có sự thỏa thuận trước bằng văn bản.",
+      "Có hành vi trái pháp luật gây thiệt hại về tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín, tài sản của người khác.",
+      "Một bên không thực hiện đúng hợp đồng mua bán.",
+      "Người bị thiệt hại tự mình gây ra."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bồi thường thiệt hại ngoài hợp đồng."
+  },
+  {
+    stt: 255,
+    question: "Theo Bộ luật Dân sự 2015, đại diện theo pháp luật của cá nhân có thể là:",
+    options: [
+      "Cha, mẹ đối với con chưa thành niên.",
+      "Bạn thân của cá nhân.",
+      "Người thuê nhà.",
+      "Đồng nghiệp cùng cơ quan."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Đại diện - BLDS 2015."
+  },
+  {
+    stt: 256,
+    question: "Đối tượng điều chỉnh của Luật Hình sự là:",
+    options: [
+      "Các quan hệ tài sản và nhân thân.",
+      "Các quan hệ quản lý hành chính nhà nước.",
+      "Các quan hệ xã hội phát sinh giữa Nhà nước và người phạm tội, pháp nhân thương mại phạm tội.",
+      "Các quan hệ lao động."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Hình sự."
+  },
+  {
+    stt: 257,
+    question: "Phương pháp điều chỉnh của Luật Hình sự là:",
+    options: [
+      "Phương pháp quyền uy.",
+      "Phương pháp bình đẳng, thỏa thuận.",
+      "Phương pháp tự định đoạt.",
+      "Phương pháp hợp tác."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Luật Hình sự."
+  },
+  {
+    stt: 258,
+    question: "Theo Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung 2017), tội phạm được phân thành mấy loại?",
+    options: ["3 loại.", "4 loại.", "5 loại.", "2 loại."],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại tội phạm - BLHS 2015."
+  },
+  {
+    stt: 259,
+    question: "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt là:",
+    options: [
+      "Phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm.",
+      "Phạt tù đến 05 năm.",
+      "Phạt tù đến 07 năm.",
+      "Phạt tù đến 15 năm."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Phân loại tội phạm - BLHS 2015."
+  },
+  {
+    stt: 260,
+    question: "Tội phạm nghiêm trọng là tội phạm có mức cao nhất của khung hình phạt từ:",
+    options: [
+      "Trên 03 năm tù đến 05 năm tù.",
+      "Trên 03 năm tù đến 07 năm tù.",
+      "Trên 07 năm tù đến 15 năm tù.",
+      "Trên 15 năm tù đến 20 năm tù."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại tội phạm - BLHS 2015."
+  },
+  {
+    stt: 261,
+    question: "Tội phạm rất nghiêm trọng là tội phạm có mức cao nhất của khung hình phạt từ:",
+    options: [
+      "Trên 07 năm tù đến 15 năm tù.",
+      "Trên 03 năm tù đến 07 năm tù.",
+      "Trên 15 năm tù đến 20 năm tù.",
+      "Tù chung thân hoặc tử hình."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Phân loại tội phạm - BLHS 2015."
+  },
+  {
+    stt: 262,
+    question: "Tội phạm đặc biệt nghiêm trọng là tội phạm có mức cao nhất của khung hình phạt:",
+    options: [
+      "Từ trên 07 năm tù đến 15 năm tù.",
+      "Đến 10 năm tù.",
+      "Từ trên 15 năm tù đến 20 năm tù, tù chung thân hoặc tử hình.",
+      "Chỉ bao gồm tử hình."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Phân loại tội phạm - BLHS 2015."
+  },
+  {
+    stt: 263,
+    question: "Theo Bộ luật Hình sự 2015, người từ đủ bao nhiêu tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm?",
+    options: ["Đủ 14 tuổi.", "Đủ 16 tuổi.", "Đủ 18 tuổi.", "Đủ 15 tuổi."],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tuổi chịu trách nhiệm hình sự."
+  },
+  {
+    stt: 264,
+    question: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về:",
+    options: [
+      "Mọi tội phạm.",
+      "Tất cả các tội phạm ít nghiêm trọng.",
+      "Tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một số điều luật cụ thể của BLHS.",
+      "Không phải chịu trách nhiệm hình sự."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tuổi chịu trách nhiệm hình sự."
+  },
+  {
+    stt: 265,
+    question: "Hình phạt chính nào sau đây KHÔNG áp dụng đối với cá nhân phạm tội?",
+    options: ["Cảnh cáo.", "Phạt tiền.", "Tù có thời hạn.", "Đình chỉ hoạt động vĩnh viễn."],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống hình phạt - BLHS 2015."
+  },
+  {
+    stt: 266,
+    question: "Hình phạt nào sau đây là hình phạt bổ sung đối với cá nhân phạm tội?",
+    options: ["Tử hình.", "Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định.", "Tù chung thân.", "Cải tạo không giam giữ."],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hệ thống hình phạt - BLHS 2015."
+  },
+  {
+    stt: 267,
+    question: "Không áp dụng hình phạt tử hình đối với đối tượng nào sau đây?",
+    options: [
+      "Người trên 50 tuổi.",
+      "Người chưa đủ 20 tuổi.",
+      "Người dưới 18 tuổi khi phạm tội, phụ nữ có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi, người đủ 75 tuổi trở lên.",
+      "Người phạm tội lần đầu."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình phạt tử hình - BLHS 2015."
+  },
+  {
+    stt: 268,
+    question: "Tình trạng nào sau đây KHÔNG được coi là tội phạm?",
+    options: [
+      "Cố ý gây thương tích.",
+      "Trộm cắp tài sản.",
+      "Lừa đảo chiếm đoạt tài sản.",
+      "Phòng vệ chính đáng, tình thế cấp thiết, sự kiện bất ngờ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Những trường hợp loại trừ trách nhiệm hình sự."
+  },
+  {
+    stt: 269,
+    question: "Theo BLHS 2015, cơ quan nào có thẩm quyền quyết định hình phạt đối với người phạm tội?",
+    options: ["Tòa án.", "Viện kiểm sát.", "Cơ quan điều tra.", "Chính phủ."],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Nguyên tắc Luật Hình sự."
+  },
+  {
+    stt: 270,
+    question: "Pháp nhân thương mại phải chịu trách nhiệm hình sự khi hành vi phạm tội được thực hiện:",
+    options: [
+      "Vì lợi ích cá nhân của giám đốc.",
+      "Nhân danh pháp nhân thương mại, vì lợi ích của pháp nhân thương mại và có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân.",
+      "Do nhân viên tự ý thực hiện ngoài giờ làm việc.",
+      "Mọi hành vi vi phạm hành chính."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Trách nhiệm hình sự của pháp nhân thương mại."
+  },
+  {
+    stt: 271,
+    question: "Hình phạt chính áp dụng đối với pháp nhân thương mại phạm tội bao gồm:",
+    options: [
+      "Cảnh cáo, phạt tiền.",
+      "Tù có thời hạn.",
+      "Cải tạo không giam giữ.",
+      "Phạt tiền, đình chỉ hoạt động có thời hạn, đình chỉ hoạt động vĩnh viễn."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hình phạt đối với pháp nhân thương mại."
+  },
+  {
+    stt: 272,
+    question: "Động cơ phạm tội là yếu tố thuộc:",
+    options: [
+      "Mặt khách quan của tội phạm.",
+      "Mặt chủ quan của tội phạm.",
+      "Khách thể của tội phạm.",
+      "Chủ thể của tội phạm."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Cấu thành tội phạm."
+  },
+  {
+    stt: 273,
+    question: "Thời hạn tù có thời hạn tối đa đối với một tội phạm theo BLHS 2015 là:",
+    options: ["10 năm.", "15 năm.", "20 năm.", "30 năm."],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình phạt tù có thời hạn."
+  },
+  {
+    stt: 274,
+    question: "Cố ý thực hiện tội phạm cùng nhau của hai người trở lên được gọi là:",
+    options: ["Đồng phạm.", "Tái phạm.", "Phạm tội nhiều lần.", "Chuẩn bị phạm tội."],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Đồng phạm - BLHS 2015."
+  },
+  {
+    stt: 275,
+    question: "Những người đồng phạm bao gồm:",
+    options: [
+      "Người thực hành và người giúp sức.",
+      "Người tổ chức và người xúi giục.",
+      "Người tổ chức, người thực hành, người xúi giục, người giúp sức.",
+      "Người chủ mưu và người bị hại."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Đồng phạm - BLHS 2015."
+  },
+  {
+    stt: 276,
+    question: "Tự ý nửa chừng chấm dứt việc phạm tội là:",
+    options: [
+      "Bị bắt khi đang thực hiện tội phạm.",
+      "Thực hiện tội phạm nhưng không thành do bị chống trả.",
+      "Tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản.",
+      "Bỏ trốn sau khi đã gây án."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Các giai đoạn thực hiện tội phạm."
+  },
+  {
+    stt: 277,
+    question: "Người nào không có năng lực trách nhiệm hình sự?",
+    options: [
+      "Người đang trong tình trạng say rượu.",
+      "Người đang mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức hoặc điều khiển hành vi.",
+      "Người dùng chất kích thích mạnh.",
+      "Người chưa đủ 21 tuổi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Năng lực trách nhiệm hình sự."
+  },
+  {
+    stt: 278,
+    question: "Hình thức lỗi trong Luật Hình sự bao gồm:",
+    options: [
+      "Chỉ có lỗi cố ý.",
+      "Chỉ có lỗi vô ý.",
+      "Lỗi cố ý (trực tiếp, gián tiếp) và lỗi vô ý (do quá tự tin, do cẩu thả).",
+      "Lỗi chủ quan và lỗi khách quan."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Lỗi - BLHS 2015."
+  },
+  {
+    stt: 279,
+    question: "Chủ thể của tội phạm theo BLHS năm 2015 bao gồm:",
+    options: [
+      "Chỉ có cá nhân.",
+      "Cá nhân và pháp nhân thương mại.",
+      "Mọi tổ chức xã hội.",
+      "Chỉ có công dân Việt Nam."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chủ thể tội phạm."
+  },
+  {
+    stt: 280,
+    question: "Theo Luật Tố tụng hình sự 2015, cơ quan tiến hành tố tụng bao gồm:",
+    options: [
+      "Tòa án và Chính phủ.",
+      "Viện kiểm sát và Bộ Tư pháp.",
+      "Cơ quan điều tra và Ủy ban nhân dân.",
+      "Cơ quan điều tra, Viện kiểm sát, Tòa án."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Luật Tố tụng hình sự 2015."
   }
 ];
 

@@ -290,8 +290,7 @@
       // Question
       document.getElementById('qBadge').textContent = `Câu #${q.stt}`;
       const flagEl = document.getElementById('qFlag');
-      if (q.flag) { flagEl.textContent = `⚠️ ${q.flag}`; flagEl.classList.remove('hidden'); }
-      else flagEl.classList.add('hidden');
+      flagEl.classList.add('hidden');
       document.getElementById('qText').textContent = q.question;
 
       // Options

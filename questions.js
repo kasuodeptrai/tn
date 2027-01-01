@@ -3499,6 +3499,2146 @@ const QUESTION_BANK = [
     answer: 3,
     explanation: "Đáp án theo tài liệu PDF: D.",
     theory: "Luật Tố tụng hình sự 2015."
+  },
+  {
+    stt: 281,
+    question: "Trong các trường hợp sau, bên vận chuyển có thể từ chối chuyên chở hành khách?",
+    options: [
+      "Anh Lưu có dắt theo 02 trẻ nhỏ.",
+      "Ông Hào đã trên 100 tuổi.",
+      "Anh Kong Long Xeng vừa trốn khỏi khu cách ly theo quy định của pháp luật.",
+      "Chị Luyến mang thai 8 tháng."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hợp đồng vận chuyển hành khách."
+  },
+  {
+    stt: 282,
+    question: "Bộ luật Dân sự năm 2015 quy định như thế nào về căn cứ xác lập quyền đối với bất động sản liền kề?",
+    options: [
+      "Quyền đối với bất động sản liền kề được xác lập do địa thế tự nhiên, theo quy định của luật, theo thỏa thuận hoặc theo di chúc.",
+      "Quyền đối với bất động sản liền kề được xác lập theo di chúc.",
+      "Quyền đối với bất động sản liền kề được xác lập theo thỏa thuận.",
+      "Quyền đối với bất động sản liền kề phụ thuộc vào ý chí của chủ sở hữu bất động sản đó."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Dân sự 2015."
+  },
+  {
+    stt: 283,
+    question: "Theo Bộ luật Dân sự năm 2015, một tổ chức được công nhận là pháp nhân trong trường hợp nào sau đây?",
+    options: [
+      "Được thành lập theo quy định của Bộ luật dân sự, luật khác có liên quan; có cơ cấu tổ chức theo quy định; có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình; nhân danh mình tham gia quan hệ pháp luật một cách độc lập.",
+      "Được thành lập theo quy định của Bộ luật dân sự, luật khác có liên quan.",
+      "Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình.",
+      "Tổ chức đó được thành lập hợp pháp."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Pháp nhân - BLDS 2015."
+  },
+  {
+    stt: 284,
+    question: "Theo Bộ luật Dân sự năm 2015, quyền sở hữu chấm dứt trong trường hợp nào sau đây?",
+    options: [
+      "Chủ sở hữu không còn ở Việt Nam.",
+      "Tài sản đã được tiêu dùng hoặc bị tiêu hủy.",
+      "Chủ sở hữu chuyển quyền sở hữu của mình cho người khác; tài sản đã được tiêu dùng hoặc bị tiêu huỷ.",
+      "Chủ sở hữu để lại thừa kế."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quyền sở hữu - BLDS 2015."
+  },
+  {
+    stt: 285,
+    question: "Bộ luật Tố tụng dân sự năm 2015 quy định đơn kháng cáo của đương sự phải gửi cho cơ quan nào?",
+    options: [
+      "Tòa án cấp sơ thẩm đã ra bản án, quyết định.",
+      "Tòa án cấp phúc thẩm.",
+      "Viện Kiểm sát cùng cấp với Toà án cấp sơ thẩm đã ra bản án, quyết định.",
+      "Viện Kiểm sát cấp trên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 286,
+    question: "Bộ luật Tố tụng dân sự năm 2015 quy định Tòa án phải gửi bản án, quyết định cho những cá nhân, tổ chức, cơ quan nào?",
+    options: [
+      "Các đương sự, cơ quan, tổ chức, cá nhân khởi kiện.",
+      "Toà án cấp trên.",
+      "Các đương sự, cơ quan, tổ chức, cá nhân khởi kiện; Viện kiểm sát cùng cấp.",
+      "Viện Kiểm sát cấp trên."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 287,
+    question: "Theo Bộ luật Tố tụng dân sự năm 2015, có bao nhiêu phương thức gửi đơn khởi kiện cho Tòa án, đó là những phương thức nào?",
+    options: [
+      "Nộp trực tiếp tại Tòa án, gửi đến Tòa án qua đường dịch vụ bưu chính.",
+      "Nộp trực tiếp tại Tòa án; gửi đến Tòa án theo đường dịch vụ bưu chính; gửi trực tuyến bằng hình thức điện tử qua Cổng thông tin điện tử của Tòa án (nếu có).",
+      "Nộp trực tiếp cho Tòa án để vào sổ nhận đơn.",
+      "Nộp trực tiếp tại Tòa án; gửi đến Tòa án theo đường dịch vụ bưu chính; gửi trực tuyến bằng hình thức điện tử qua Cổng thông tin điện tử của Tòa án (nếu có); Thư ký tòa án sẽ đến tận nơi người nộp đơn để nhận đơn khởi kiện."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 288,
+    question: "Theo Bộ luật Tố tụng dân sự năm 2015 thì quy định nào sau đây là ĐÚNG?",
+    options: [
+      "Khi xét xử vụ án dân sự, Thẩm phán và Hội thẩm nhân dân không ngang quyền với nhau.",
+      "Thẩm phán, Hội thẩm nhân dân xét xử vụ án dân sự, Thẩm phán giải quyết việc dân sự độc lập và chỉ tuân theo pháp luật.",
+      "Khi xét xử vụ án dân sự Thẩm phán độc lập và chỉ tuân theo pháp luật.",
+      "Hội thẩm nhân dân phải phụ thuộc vào quyết định của Thẩm phán."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 289,
+    question: "Anh Nghĩa khởi kiện chị Địa yêu cầu xin ly hôn. Tòa án ra bản án chấp nhận yêu cầu ly hôn của Nghĩa. Sau khi bản án cho ly hôn có hiệu lực pháp luật thì anh Nghĩa và chị Địa có tranh chấp với nhau về giải quyết tài sản chung là quyền sử dụng mảnh đất diện tích 1000m². Anh Nghĩa khởi kiện chị Địa ra Tòa án yêu cầu giải quyết tranh chấp về tài sản chung là quyền sử dụng mảnh đất này. Đây thuộc loại tranh chấp nào?",
+    options: [
+      "Tranh chấp về hôn nhân và gia đình.",
+      "Tranh chấp về đất đai.",
+      "Tranh chấp về quyền sở hữu.",
+      "Tranh chấp về kinh doanh thương mại."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 290,
+    question: "Vào tháng 03/2020, ông Bất Tử trong lúc bị bệnh đột quỵ thì có lập di chúc bằng miệng với sự chứng kiến của gia đình, bác sĩ. Tuy nhiên, sau một thời gian thì ông phục hồi sức khỏe, minh mẫn, sáng suốt như bình thường. Như vậy, di chúc bằng miệng của ông Bất Tử sẽ mặc nhiên bị hủy bỏ từ thời điểm nào?",
+    options: ["5/2020", "6/2020", "6/2021", "5/2022"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thừa kế theo di chúc - BLDS 2015."
+  },
+  {
+    stt: 291,
+    question: "Bà Nụ là người dân tộc thiểu số ở vùng miền núi, do điều kiện khó khăn nên bà không biết chữ. Nay bà Nụ sức khỏe đã già yếu và muốn lập di chúc để lại cho các con của mình một số của cải. Như vậy, trường hợp bà Nụ không biết chữ thì di chúc đó có cần công chứng hoặc chứng thực hay không?",
+    options: [
+      "Có.",
+      "Không cần thiết.",
+      "Tuỳ vào ý chí của bà Nụ.",
+      "Chỉ công chứng hoặc chứng thực khi có yêu cầu của cơ quan nhà nước có thẩm quyền."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hình thức di chúc - BLDS 2015."
+  },
+  {
+    stt: 292,
+    question: "Trước đây, khi đăng ký khai sinh, anh Phạm Tiên đặt tên cho con là Phạm Nguyệt Lan. Khi con được 6 tháng tuổi, vợ chồng anh Tiên cho con về quê nội thăm ông bà, họ hàng. Tuy nhiên, khi nghe tên đầy đủ của cháu, thì thấy trùng tên của bà cô tổ trong họ nên ông nội cháu yêu cầu phải đổi tên cho cháu, tránh phạm húy tới các bậc tiền bối. Trong trường hợp này, vợ chồng anh Tiên có thể thay đổi tên cho con được không?",
+    options: [
+      "Không được.",
+      "Tuỳ vào sự đồng ý của cơ quan có thẩm quyền.",
+      "Được.",
+      "Tuỳ vào tập quán từng địa phương."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quyền thay đổi tên - BLDS 2015."
+  },
+  {
+    stt: 293,
+    question: "Ngày 12/01/2020, Tòa án nhân dân huyện A tuyên bố ông Phạm Văn Trí là đã chết. Sau khi quyết định của Tòa án tuyên bố ông Trí chết có hiệu lực pháp luật, những người thừa kế theo pháp luật là vợ và con ông đã thỏa thuận chia tài sản thừa kế của ông để lại. Ngày 27/8/2020 vừa qua, có người thân gọi điện báo có gặp ông Trí tại cơ sở chăm sóc người vô gia cư nhưng trong tình trạng mất trí nhớ. Sau đó, người nhà ông Trí đã đến xác minh và khẳng định đó chính là ông Trí. Trường hợp này, gia đình ông Trí có thể:",
+    options: [
+      "Trường hợp xác định đúng ông Trí vẫn còn sống thì gia đình ông Trí có thể đề nghị cơ quan có thẩm quyền hủy bỏ quyết định tuyên bố ông Trí đã chết.",
+      "Trường hợp xác định đúng ông Trí vẫn còn sống thì gia đình ông Trí có thể đề nghị cơ quan có thẩm quyền giữ nguyên quyết định tuyên bố ông Trí đã chết.",
+      "Trường hợp xác định đúng ông Trí vẫn còn sống thì gia đình ông Trí có thể tiến hành chia di sản của ông Trí.",
+      "Trường hợp xác định đúng ông Trí vẫn còn sống thì gia đình ông Trí có thể đề nghị cơ quan có thẩm quyền ra quyết định buộc ông Trí ở lại cơ sở chăm sóc người vô gia cư."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Tuyên bố một người đã chết - BLDS 2015."
+  },
+  {
+    stt: 294,
+    question: "Chị Như và nghệ sĩ Quý là bạn bè trên mạng xã hội facebook. Vừa qua, chị Quý đi khám ở bệnh viện được biết mình mắc bệnh ung thư dạ dày nên đã chia sẻ thông tin với một số người bạn thân thiết, trong đó có chị Như. Mặc dù chưa hỏi ý kiến của nghệ sĩ Quý, nhưng chị Như đã đăng tải thông tin nghệ sĩ Quý đang lâm trọng bệnh trên mạng xã hội Facebook. Hỏi hành vi của chị Như có vi phạm pháp luật không?",
+    options: [
+      "Hành vi của chị Như không vi phạm do Như và Quý là bạn bè của nhau.",
+      "Hành vi của Như vi phạm quy định pháp luật về quyền bảo vệ bí mật cá nhân của người khác.",
+      "Hành vi của chị Như không vi phạm vì chị Như và chị Quý chỉ quen biết nhau qua Facebook.",
+      "Hành vi của chị Như không vi phạm pháp luật do chị Quý không có thiệt hại nào trong hành vi của chị Như."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quyền nhân thân - BLDS 2015."
+  },
+  {
+    stt: 295,
+    question: "Theo Bộ luật Tố tụng dân sự năm 2015, tranh chấp nào sau đây là tranh chấp về lao động thuộc thẩm quyền giải quyết của Tòa án?",
+    options: [
+      "Về giao dịch dân sự, hợp đồng dân sự.",
+      "Về bồi thường thiệt hại ngoài hợp đồng.",
+      "Về bồi thường thiệt hại, trợ cấp khi chấm dứt hợp đồng lao động.",
+      "Tranh chấp về quyền sử dụng đất."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bộ luật Tố tụng dân sự 2015."
+  },
+  {
+    stt: 296,
+    question: "Ngày 27/9/2020, ca sĩ Hiếu Chủ Nhật có thực hiện phẫu thuật nâng mũi tại trung tâm trị liệu và thẩm mỹ, thuộc bệnh viện Không Nên Tin. Trong quá trình thực hiện phẫu thuật thẩm mỹ, Trung (y tá của bệnh viện tham gia ekip phẫu thuật) cho ca sĩ đã quay lại clip và đăng tải trên trang mạng xã hội Facebook. Chỉ vài giờ sau khi clip ca sĩ Hiếu Chủ Nhật phẫu thuật thẩm mỹ được đăng lên, đã có rất nhiều khán giả, bạn đọc bình luận những điều trái chiều không thiện cảm với ca sĩ Hiếu Chủ Nhật, khiến cô này bị thiệt hại về tinh thần và nhiều hợp đồng quảng cáo có giá trị. Trong trường hợp này, ca sĩ Hiếu Chủ Nhật làm gì để bảo vệ quyền và lợi ích hợp pháp của mình?",
+    options: [
+      "Ca sĩ Hiếu Chủ Nhật không thể làm gì vì đó là điện thoại, Facebook cá nhân của Trung và cô là người của công chúng.",
+      "Ca sĩ Hiếu Chủ Nhật hoàn toàn có quyền khởi kiện trung tâm trị liệu và phẫu thuật, bệnh viện X để yêu cầu người vi phạm chấm dứt hành vi, xin lỗi và bồi thường thiệt hại do vi phạm pháp luật về quyền bảo vệ đời sống riêng tư, bí mật cá nhân của cô.",
+      "Ca sĩ Hiếu Chủ Nhật có thể yêu cầu bệnh viện Không Nên Tin miễn phí cho những lần phẫu thuật thẩm mỹ lần sau.",
+      "Ca sĩ Hiếu Chủ Nhật có thể yêu cầu Giám đốc bệnh viện Không Nên Tin ra Quyết định kỷ luật buộc thôi việc với Trung."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quyền bảo vệ đời sống riêng tư - BLDS 2015."
+  },
+  {
+    stt: 297,
+    question: "Ông Trần Tiến Đạt được tòa xử cho ly hôn với vợ là bà Hally Win, do ông Đạt phát hiện người con chung duy nhất của hai người không phải là con của ông. Một năm sau, trên báo Tuổi Xế Chiều có đăng tải bài viết “Hạnh phúc gia đình” có nội dung viết về phiên tòa ly hôn của ông Đạt và bà Hally của tác giả T.C. Trong trường hợp này, ông Đạt có thể khởi kiện tác giả T.C và tờ báo Tuổi Xế Chiều về hành vi nêu trên và yêu cầu cấm tái bản, cấm lưu hành bài viết, đồng thời đăng cải chính xin lỗi trên báo, bồi thường cho ông Đạt hay không?",
+    options: [
+      "Không được do cá nhân không thể đồng thời kiện một pháp nhân và một cá nhân.",
+      "Được do những thông tin liên quan đến vụ việc li hôn của ông Đạt với bà Hally là những thông tin riêng giữa hai vợ chồng, không thể “bị” công bố khi chưa được sự đồng ý của bản thân những người liên quan hoặc quyết định theo pháp luật của cơ quan có thẩm quyền.",
+      "Không được do tác giả T.C đã được sự đồng ý của thẩm phán chủ toạ phiên toà xét xử.",
+      "Không được do bài báo được viết ra để nhằm mục đích phổ cập kiến thức hôn nhân gia đình đến mọi người."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quyền bảo vệ đời sống riêng tư - BLDS 2015."
+  },
+  {
+    stt: 298,
+    question: "Ông Bùi Kiệm hiện tại có vợ và 02 người con gái. Năm 2018, ông có lập di chúc để lại tài sản của mình là một số bất động sản cho bà hàng xóm. Tuy nhiên, sau khi suy nghĩ lại thì ông muốn thay đổi nội dung của di chúc trước đó đã lập. Vậy theo quy định thì ông có thể sửa đổi, bổ sung di chúc đã lập ở thời điểm nào?",
+    options: [
+      "Bất cứ lúc nào",
+      "Khi di chúc chưa được công chứng hoặc chứng thực",
+      "Khi di chúc chưa được ký tên",
+      "Khi việc sửa đổi, bổ sung di chúc đó có người làm chứng."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Sửa đổi, bổ sung di chúc - BLDS 2015."
+  },
+  {
+    stt: 299,
+    question: "Theo bộ luật lao động hiện hành, có bao nhiêu loại hợp đồng lao động:",
+    options: ["1.", "2.", "3.", "4"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 300,
+    question: "Hợp đồng 24 tháng là loại hợp đồng lao động nào dưới đây:",
+    options: [
+      "Hợp đồng mùa vụ.",
+      "Hợp đồng xác định thời hạn.",
+      "Hợp đồng không xác định thời hạn.",
+      "Không phải tất cả các loại hợp đồng trên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 301,
+    question: "Loại hợp đồng nào dưới đây mà người lao động không phải thử việc?",
+    options: [
+      "Hợp đồng có thời hạn dưới 1 tháng.",
+      "Hợp đồng xác định thời hạn.",
+      "Hợp đồng không xác định thời hạn.",
+      "Hợp đồng dưới 3 năm."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thử việc - BLLĐ 2019."
+  },
+  {
+    stt: 302,
+    question: "Thời gian làm việc trong một ngày được xác định như thế nào?",
+    options: [
+      "Sáng từ 7h - 11h, chiều từ 13h - 17h.",
+      "Sáng từ 8h – 12h, chiều từ 13h - 17h.",
+      "Sáng từ 7h30 – 11h30, chiều từ 13h – 17h.",
+      "Tùy thuộc vào sự thỏa thuận của các bên nhưng không vượt quá 8h/ngày."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Thời giờ làm việc - BLLĐ 2019."
+  },
+  {
+    stt: 303,
+    question: "Thời giờ làm việc và làm thêm tối đa trong một ngày là bao nhiêu:",
+    options: [
+      "Không quá $12~gi\\hat{o}/ng\\hat{a}y.$",
+      "Không quá 8 giờ/ngày.",
+      "Không giới hạn, tùy thuộc vào sự thỏa thuận của các bên.",
+      "Tùy thuộc vào ngành nghề làm việc và sự thỏa thuận giữa các bên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thời giờ làm thêm - BLLĐ 2019."
+  },
+  {
+    stt: 304,
+    question: "Thời giờ làm thêm tối đa trong một ngày là bao nhiêu?",
+    options: [
+      "Không quá 4 giờ/ngày.",
+      "Không quá 6 giờ/ngày.",
+      "Không giới hạn, tùy thuộc vào sự thỏa thuận của các bên.",
+      "Tùy thuộc vào ngành nghề làm việc và sự thỏa thuận giữa các bên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thời giờ làm thêm - BLLĐ 2019."
+  },
+  {
+    stt: 305,
+    question: "Thời giờ làm việc ban đêm được tính từ:",
+    options: [
+      "18 giờ tối trở đi.",
+      "18 giờ tối trở đi đến hết 5 giờ sáng hôm sau.",
+      "22 giờ tối đến hết 6 giờ sáng hôm sau.",
+      "19 giờ tối trở đi."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thời giờ làm việc ban đêm - BLLĐ 2019."
+  },
+  {
+    stt: 306,
+    question: "Khi người lao động làm việc theo hợp đồng lao động không xác định thời hạn muốn đơn phương chấm dứt hợp đồng lao động phải thông báo trước cho người sử dụng lao động bao nhiêu ngày:",
+    options: [
+      "15 ngày.",
+      "30 ngày.",
+      "45 ngày.",
+      "Tùy thuộc vào thỏa thuận giữa các bên."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chấm dứt hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 307,
+    question: "Khi người lao động làm việc theo hợp đồng lao động xác định thời hạn muốn đơn phương chấm dứt hợp đồng lao động phải thông báo trước cho người sử dụng lao động bao nhiêu ngày:",
+    options: [
+      "15 ngày.",
+      "30 ngày.",
+      "45 ngày.",
+      "Tùy thuộc vào thỏa thuận giữa các bên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chấm dứt hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 308,
+    question: "Người sử dụng lao động được ký tối đa bao nhiêu lần hợp đồng lao động xác định thời hạn với người lao động:",
+    options: [
+      "1.",
+      "2.",
+      "3.",
+      "Không giới hạn, phụ thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 309,
+    question: "Người sử dụng lao động có hành vi cung cấp thông tin không trung thực làm ảnh hưởng đến việc thực hiện hợp đồng lao động thì quyền đơn phương chấm dứt hợp đồng lao động của người lao động được quy định như thế nào?",
+    options: [
+      "Người lao động có quyền chấm dứt hợp đồng lao động nhưng phải báo trước 15 ngày.",
+      "Người lao động có quyền chấm dứt hợp đồng lao động nhưng phải báo trước 30 ngày.",
+      "Người lao động có quyền chấm dứt hợp đồng lao động nhưng phải báo trước 45 ngày.",
+      "Người lao động có quyền chấm dứt hợp đồng lao động và không cần phải báo trước."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Chấm dứt hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 310,
+    question: "Hình thức của hợp đồng lao động bao gồm:",
+    options: [
+      "Lời nói, hành vi, văn bản.",
+      "Lời nói, văn bản.",
+      "Chỉ bằng văn bản.",
+      "Chỉ bằng hành vi."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 311,
+    question: "Loại hợp đồng nào dưới đây không bắt buộc phải ký bằng văn bản?",
+    options: [
+      "Hợp đồng xác định thời hạn hợp đồng dưới 12 tháng.",
+      "Hợp đồng xác định thời hạn dưới 1 tháng hoặc mùa vụ.",
+      "Hợp đồng lao động giúp việc nhà.",
+      "Hợp đồng lao động không xác định thời hạn."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hình thức hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 312,
+    question: "Người lao động làm thêm giờ vào ngày nghỉ hàng tuần thì tiền lương được xác định như thế nào?",
+    options: [
+      "Ít nhất bằng 150% lương ngày làm việc bình thường.",
+      "Ít nhất bằng 200% lương ngày làm việc bình thường.",
+      "Ít nhất bằng 300% lương ngày làm việc bình thường.",
+      "Tùy thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tiền lương làm thêm giờ - BLLĐ 2019."
+  },
+  {
+    stt: 313,
+    question: "Người lao động làm thêm vào ngày làm việc bình thường thì tiền lương được xác định như thế nào?",
+    options: [
+      "Ít nhất bằng 150% lương ngày làm việc bình thường.",
+      "Ít nhất bằng 200% lương ngày làm việc bình thường.",
+      "Ít nhất bằng 300% lương ngày làm việc bình thường.",
+      "Tùy thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Tiền lương làm thêm giờ - BLLĐ 2019."
+  },
+  {
+    stt: 314,
+    question: "Bộ luật lao động năm 2019 đã bỏ đi loại hợp đồng nào?",
+    options: [
+      "Hợp đồng mùa vụ.",
+      "Hợp đồng xác định thời hạn.",
+      "Hợp đồng không xác định thời hạn.",
+      "Không bỏ đi loại hợp đồng nào."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 315,
+    question: "Lao động nữ mang thai muốn đơn phương chấm dứt hợp đồng lao động thì thời hạn thông báo cho người sử dụng lao động là bao lâu?",
+    options: [
+      "15 ngày.",
+      "30 ngày.",
+      "45 ngày.",
+      "Tùy thuộc vào sự chỉ định của bác sĩ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Lao động nữ - BLLĐ 2019."
+  },
+  {
+    stt: 316,
+    question: "Loại hợp đồng nào mà người lao động muốn đơn phương chấm dứt hợp đồng chỉ cần thực hiện thủ tục thông báo mà không cần phải nêu rõ lý do khi đơn phương chấm dứt hợp đồng lao động?",
+    options: [
+      "Hợp đồng xác định thời hạn.",
+      "Hợp đồng mùa vụ hoặc công việc dưới 12 tháng.",
+      "Hợp đồng không xác định thời hạn.",
+      "Không có loại hợp đồng nào."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chấm dứt hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 317,
+    question: "Người lao động làm đủ 12 tháng trong năm liên tục thì được nghỉ tối thiểu bao nhiêu ngày nghỉ hàng năm nếu làm trong điều kiện làm việc bình thường:",
+    options: [
+      "12 ngày.",
+      "14 ngày.",
+      "16 ngày.",
+      "Tùy vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Nghỉ hàng năm - BLLĐ 2019."
+  },
+  {
+    stt: 318,
+    question: "Người lao động làm đủ 12 tháng trong năm liên tục thì được nghỉ bao nhiêu ngày nghỉ hàng năm nếu làm trong điều kiện làm việc đặc biệt nặng nhọc, độc hại, nguy hiểm:",
+    options: [
+      "12 ngày.",
+      "14 ngày.",
+      "16 ngày.",
+      "Tùy vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nghỉ hàng năm - BLLĐ 2019."
+  },
+  {
+    stt: 319,
+    question: "Người lao động làm đủ 12 tháng trong năm liên tục thì được nghỉ bao nhiêu ngày nghỉ hàng năm nếu làm trong điều kiện làm việc nặng nhọc, độc hại, nguy hiểm:",
+    options: [
+      "12 ngày.",
+      "14 ngày.",
+      "16 ngày.",
+      "Tùy vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nghỉ hàng năm - BLLĐ 2019."
+  },
+  {
+    stt: 320,
+    question: "Trong một tháng, người lao động được nghỉ hàng tuần tối thiểu bao nhiêu ngày?",
+    options: [
+      "4 ngày.",
+      "5 ngày.",
+      "6 ngày.",
+      "Tùy thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 321,
+    question: "Trong một năm, người lao động được nghỉ lễ, tết tối thiểu bao nhiêu ngày?",
+    options: ["8.", "9", "10", "11."],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 322,
+    question: "Theo quy định của BLLĐ 2019, nếu Anh A kết hôn với chị B thì thời gian anh A được nghỉ là bao lâu?",
+    options: [
+      "3 ngày.",
+      "4 ngày.",
+      "5 ngày.",
+      "Tùy vào sự cho phép của người sử dụng lao động."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 323,
+    question: "Người lao động làm thêm vào ngày nghỉ lễ, tết có hưởng lương thì tiền lương được xác định như thế nào?",
+    options: [
+      "150% lương ngày làm việc bình thường.",
+      "200% lương ngày làm việc bình thường.",
+      "300% lương ngày làm việc bình thường.",
+      "Tùy thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tiền lương làm thêm giờ - BLLĐ 2019."
+  },
+  {
+    stt: 324,
+    question: "Người lao động nước ngoài làm việc tại Việt Nam thì phải đạt độ tuổi tối thiểu là bao nhiêu?",
+    options: [
+      "Đủ 15 tuổi.",
+      "Đủ 18 tuổi.",
+      "Đủ 21 tuổi.",
+      "Tùy thuộc vào sự thỏa thuận giữa các bên."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 325,
+    question: "Người lao động có hành vi gây thiệt hại cho tài sản của người sử dụng lao động khi thực hiện công việc được giao thì phải bồi thường thiệt hại cho người sử dụng lao động, trừ trường hợp xảy ra sự kiện bất khả kháng. Quy định này thể hiện nguyên tắc nào dưới đây của luật lao động?",
+    options: [
+      "Nguyên tắc bảo vệ người lao động.",
+      "Nguyên tắc bảo vệ quyền và lợi ích hợp pháp của người sử dụng lao động.",
+      "Nguyên tắc bảo vệ công đoàn.",
+      "Nguyên tắc bình đẳng, thỏa thuận."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nguyên tắc của Luật Lao động."
+  },
+  {
+    stt: 326,
+    question: "Khi hợp đồng lao động xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc thì trong thời hạn 30 ngày, kể từ ngày hợp đồng lao động hết hạn, hai bên phải ký kết hợp đồng lao động mới; nếu không ký kết hợp đồng lao động mới, hợp đồng đã giao kết trở thành hợp đồng lao động không xác định thời hạn. Quy định này thể hiện nguyên tắc nào dưới đây của luật lao động?",
+    options: [
+      "Nguyên tắc bảo vệ người lao động.",
+      "Nguyên tắc bảo vệ quyền và lợi ích hợp pháp của người sử dụng lao động.",
+      "Nguyên tắc bảo vệ công đoàn.",
+      "Nguyên tắc bình đẳng, thỏa thuận."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Nguyên tắc của Luật Lao động."
+  },
+  {
+    stt: 327,
+    question: "Tỷ lệ đóng bảo hiểm (bảo hiểm y tế, bảo hiểm xã hội, bảo hiểm thất nghiệp) của người sử dụng lao động hiện nay là bao nhiêu?",
+    options: ["20%.", "21%.", "21.5%.", "22.5%."],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Bảo hiểm xã hội."
+  },
+  {
+    stt: 328,
+    question: "Tỷ lệ đóng bảo hiểm (bảo hiểm y tế, bảo hiểm xã hội, bảo hiểm thất nghiệp) của người lao động hiện nay là bao nhiêu?",
+    options: ["10%.", "10.5%.", "11%.", "11.5%."],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Bảo hiểm xã hội."
+  },
+  {
+    stt: 329,
+    question: "Trong các quan hệ dưới đây, quan hệ nào không được xem là quan hệ lao động?",
+    options: [
+      "Công ty A thanh toán tiền lương cho người lao động.",
+      "Công ty A đóng bảo hiểm xã hội cho người lao động.",
+      "Công ty A tuyển dụng người lao động làm việc theo hợp đồng lao động.",
+      "Công ty A điều chuyển người lao động làm công việc khác so với hợp đồng."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quan hệ lao động."
+  },
+  {
+    stt: 330,
+    question: "Trong quan hệ về ký kết hợp đồng lao động giữa người lao động và người sử dụng lao động, luật lao động sử dụng phương pháp điều chỉnh nào dưới đây?",
+    options: [
+      "Bình đẳng, thỏa thuận.",
+      "Mệnh lệnh phục tùng.",
+      "Quyền uy phục tùng.",
+      "Bình đẳng, thỏa thuận, mệnh lệnh, phục tùng, quyền uy."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Phương pháp điều chỉnh của Luật Lao động."
+  },
+  {
+    stt: 331,
+    question: "Trong quan hệ về xử lý kỷ luật người lao động, luật lao động sử dụng phương pháp điều chỉnh nào dưới đây?",
+    options: [
+      "Bình đẳng, thỏa thuận.",
+      "Mệnh lệnh phục tùng.",
+      "Quyền uy phục tùng.",
+      "Tiền lương cơ bản, phụ cấp lương, các khoản phụ cấp bổ sung."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phương pháp điều chỉnh của Luật Lao động."
+  },
+  {
+    stt: 332,
+    question: "Theo quy định của bộ luật lao động hiện hành, tiền lương bao gồm:",
+    options: [
+      "Tiền lương cơ bản.",
+      "Phụ cấp lương.",
+      "Các khoản phụ cấp bổ sung.",
+      "Tiền lương cơ bản, phụ cấp lương, các khoản phụ cấp bổ sung."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Tiền lương - BLLĐ 2019."
+  },
+  {
+    stt: 333,
+    question: "Tiền lương tối thiểu vùng hiện nay do cơ quan có thẩm quyền nào dưới đây quy định:",
+    options: [
+      "Quốc hội.",
+      "Ủy ban thường vụ Quốc hội",
+      "Chính phủ.",
+      "UBND cấp tỉnh."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tiền lương tối thiểu vùng."
+  },
+  {
+    stt: 334,
+    question: "Luật Hôn nhân và gia đình năm 2014 quy định nam nữ được kết hôn khi đạt độ tuổi nào?",
+    options: [
+      "Nam từ đủ 19 tuổi, nữ từ đủ 18 tuổi",
+      "Nam từ 20 tuổi, nữ từ 18 tuổi",
+      "Nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi",
+      "Nữ từ 18 tuổi trở lên, nam từ 19 tuổi trở lên"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Điều kiện kết hôn - Luật HN&GĐ 2014."
+  },
+  {
+    stt: 335,
+    question: "Đây là trường hợp cấm kết hôn theo Luật Hôn nhân và gia đình năm 2014:",
+    options: [
+      "Giữa người đang có vợ và đang có chồng.",
+      "Người mất năng lực hành vi dân sự.",
+      "Người có dòng máu về trực hệ; có họ trong phạm vi ba đời.",
+      "Giữa người đang có vợ và đang có chồng, Người mất năng lực hành vi dân sự, Người có dòng máu về trực hệ; có họ trong phạm vi ba đời."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Các trường hợp cấm kết hôn."
+  },
+  {
+    stt: 336,
+    question: "Cơ quan có thẩm quyền đăng ký kết hôn là:",
+    options: [
+      "Thôn, bản, khối phố.",
+      "UBND cấp xã nơi hai bên nam, nữ cư trú.",
+      "UBND cấp huyện nơi một trong hai bên nam, nữ cư trú.",
+      "Nhà thờ."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Đăng ký kết hôn."
+  },
+  {
+    stt: 337,
+    question: "Vợ chồng đã ly hôn nay muốn kết hôn lại có cần phải đăng ký kết hôn không?",
+    options: [
+      "Không cần đăng ký.",
+      "Phải đăng ký kết hôn lại.",
+      "Không đăng ký nhưng phải báo cáo UBND cấp xã.",
+      "Không đăng ký nhưng phải báo cáo thôn, khối phố."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật HN&GĐ 2014."
+  },
+  {
+    stt: 338,
+    question: "Khi tổ chức đăng ký kết hôn, hai bên nam nữ có bắt buộc phải có mặt hay không?",
+    options: [
+      "Bắt buộc hai bên nam nữ phải có mặt.",
+      "Chỉ cần một trong hai bên có mặt là được.",
+      "Cả hai bên vắng mặt cũng được nhưng phải ủy quyền cho người khác.",
+      "Tùy từng trường hợp có thể đến, có thể không."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Thủ tục đăng ký kết hôn."
+  },
+  {
+    stt: 339,
+    question: "Cơ quan giải quyết ly hôn:",
+    options: [
+      "UBND cấp xã nơi đã tiến hành đăng ký kết hôn.",
+      "Hội Liên hiệp phụ nữ.",
+      "Cơ quan bảo vệ và chăm sóc trẻ em.",
+      "Tòa án nhân dân."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Ly hôn - Luật HN&GĐ 2014."
+  },
+  {
+    stt: 340,
+    question: "Vợ, chồng có nghĩa vụ và quyền đối với nhau như thế nào?",
+    options: [
+      "Vợ chồng bình đẳng, có nghĩa vụ và quyền ngang nhau về mọi mặt trong gia đình.",
+      "Vợ chồng bình đẳng, có nghĩa vụ và quyền ngang nhau về một số mặt trong gia đình.",
+      "Có nghĩa vụ và quyền khác nhau.",
+      "Chồng có quyền quyết định các vấn đề quan trọng trong gia đình."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quyền và nghĩa vụ giữa vợ và chồng."
+  },
+  {
+    stt: 341,
+    question: "Những tài sản nào sau đây được coi là tài sản chung của vợ và chồng?",
+    options: [
+      "Tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh và những thu nhập hợp pháp khác của vợ chồng trong thời kỳ hôn nhân.",
+      "Tài sản mà vợ chồng được thừa kế chung hoặc được tặng cho chung và những tài sản khác mà vợ chồng thỏa thuận là tài sản chung.",
+      "Quyền sử dụng đất mà vợ chồng có được sau khi kết hôn.",
+      "Tài sản trong thời kỳ hôn nhân, được thừa kế, tặng cho chung và theo sự thỏa thuận là tài sản chung của vợ chồng."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Chế độ tài sản vợ chồng."
+  },
+  {
+    stt: 342,
+    question: "Vợ, chồng có quyền như thế nào trong việc chiếm hữu, sử dụng và định đoạt tài sản chung?",
+    options: [
+      "Chồng có quyền cao hơn vợ.",
+      "Vợ có quyền cao hơn chồng.",
+      "Vợ chồng có quyền ngang nhau.",
+      "Người nào có công nhiều hơn trong việc tạo lập khối tài sản chung thì có quyền cao hơn."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chế độ tài sản vợ chồng."
+  },
+  {
+    stt: 343,
+    question: "Những tài sản nào sau đây là tài sản riêng của vợ chồng?",
+    options: [
+      "Tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân.",
+      "Tài sản được chia riêng cho vợ, chồng trong thời kỳ hôn nhân.",
+      "Tài sản phục vụ nhu cầu thiết yếu của vợ, chồng.",
+      "Tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân; Tài sản được chia riêng cho vợ, chồng trong thời kỳ hôn nhân; Tài sản phục vụ nhu cầu thiết yếu của vợ, chồng."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Tài sản riêng của vợ, chồng."
+  },
+  {
+    stt: 344,
+    question: "Nghĩa vụ và quyền của cha mẹ đối với con như thế nào?",
+    options: [
+      "Thương yêu, trông nom, nuôi dưỡng, chăm sóc, bảo vệ quyền, lợi ích hợp pháp của con; tôn trọng ý kiến của con; chăm lo việc học tập và giáo dục để con phát triển lành mạnh về thể chất, trí tuệ và đạo đức, trở thành người con hiếu thảo của gia đình, công dân có ích cho xã hội.",
+      "Không được phân biệt đối xử giữa các con, ngược đãi, hành hạ, xúc phạm con; không được lạm dụng sức lao động của con chưa thành niên; không được xúi giục, ép buộc con làm những việc trái pháp luật, trái đạo đức xã hội.",
+      "Thương yêu, trông nom, nuôi dưỡng, chăm sóc, bảo vệ quyền, lợi ích hợp pháp của con; tôn trọng ý kiến của con; chăm lo việc học tập và giáo dục để con phát triển lành mạnh về thể chất, trí tuệ và đạo đức, trở thành người con hiếu thảo của gia đình, công dân có ích cho xã hội; Không được phân biệt đối xử giữa các con, ngược đãi, hành hạ, xúc phạm con; không được lạm dụng sức lao động của con chưa thành niên; không được xúi giục, ép buộc con làm những việc trái pháp luật, trái đạo đức xã hội.",
+      "Cha mẹ không có quyền và nghĩa vụ đối với con cái."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quan hệ giữa cha mẹ và con."
+  },
+  {
+    stt: 345,
+    question: "Nghĩa vụ và quyền của con đối với cha mẹ như thế nào?",
+    options: [
+      "Con có bổn phận yêu quý, kính trọng, biết ơn, hiếu thảo với cha mẹ.",
+      "Con có nghĩa vụ và quyền chăm sóc, nuôi dưỡng cha mẹ.",
+      "Nghiêm cấm con có hành vi ngược đãi, hành hạ, xúc phạm cha mẹ.",
+      "Con có bổn phận yêu quý, kính trọng, biết ơn, hiếu thảo với cha mẹ; Con có nghĩa vụ và quyền chăm sóc, nuôi dưỡng cha mẹ; Nghiêm cấm con có hành vi ngược đãi, hành hạ, xúc phạm cha mẹ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quan hệ giữa cha mẹ và con."
+  },
+  {
+    stt: 346,
+    question: "Con sinh ra trong thời kỳ nào thì được coi là con chung của vợ chồng?",
+    options: [
+      "Con sinh ra trước ngày đăng ký kết hôn và được cha mẹ thừa nhận.",
+      "Con sinh ra trong thời kỳ hôn nhân hoặc vợ đã có thai trong thời kỳ đó.",
+      "Con sinh ra trong thời hạn 300 ngày kể từ thời điểm chấm dứt hôn nhân.",
+      "Con sinh ra trong thời kỳ hôn nhân hoặc trong thời hạn 300 ngày kể từ thời điểm chấm dứt hôn nhân."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Xác định cha, mẹ, con."
+  },
+  {
+    stt: 347,
+    question: "Cơ quan nào có thẩm quyền giải quyết việc ly hôn?",
+    options: [
+      "Tòa án nhân dân.",
+      "Trưởng thôn, trưởng khối.",
+      "UBND cấp xã.",
+      "Toà án nhân dân."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Ly hôn - Luật HN&GĐ 2014."
+  },
+  {
+    stt: 348,
+    question: "Ai có quyền yêu cầu Tòa án giải quyết việc ly hôn?",
+    options: [
+      "Chỉ người chồng mới có quyền yêu cầu ly hôn.",
+      "Vợ, chồng hoặc cả hai người đều có quyền yêu cầu.",
+      "Chỉ người vợ mới có quyền yêu cầu ly hôn.",
+      "Cha mẹ của con có quyền yêu cầu ly hôn cho con."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quyền yêu cầu ly hôn."
+  },
+  {
+    stt: 349,
+    question: "Khi vợ chồng có yêu cầu xin ly hôn thì Tòa án phải làm gì?",
+    options: [
+      "Xem xét thụ lý.",
+      "Tiến hành hòa giải, nếu không thành thì mở phiên toà xét xử.",
+      "Xem xét thụ lý, chuẩn bị xét xử và mở phiên tòa theo thủ tục.",
+      "Yêu cầu vợ chồng hòa giải một lần nữa trước khi nộp đơn."
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thủ tục ly hôn."
+  },
+  {
+    stt: 350,
+    question: "Những căn cứ nào để Tòa án giải quyết cho ly hôn:",
+    options: [
+      "Tình trạng trầm trọng, đời sống chung không thể kéo dài, mục đích hôn nhân không đạt được.",
+      "Khi vợ chồng mâu thuẫn.",
+      "Khi vợ chồng tranh chấp tài sản.",
+      "Vợ hoặc chồng bị tâm thần"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Căn cứ cho ly hôn."
+  },
+  {
+    stt: 351,
+    question: "Việc chia tài sản khi ly hôn được thực hiện theo nguyên tắc nào?",
+    options: [
+      "Tài sản chung của vợ chồng được chia đôi.",
+      "Tài sản chung của vợ chồng về nguyên tắc được chia đôi, nhưng có xem xét hoàn cảnh của mỗi bên, tình trạng tài sản, công sức đóng góp của mỗi bên vào việc tạo lập, duy trì, phát triển tài sản này",
+      "Người nào nuôi con thì được hưởng nhiều hơn.",
+      "Vợ chồng tự do thỏa thuận"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chia tài sản khi ly hôn."
+  },
+  {
+    stt: 352,
+    question: "Pháp luật hôn nhân và gia đình Việt Nam có thừa nhận hôn nhân giữa những người cùng giới tính hay không?",
+    options: [
+      "Không",
+      "Có",
+      "Có, trong một số trường hợp đặc biệt",
+      "Có, sau khi tổ chức lễ cưới"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Luật HN&GĐ 2014."
+  },
+  {
+    stt: 353,
+    question: "Khi vợ chồng ly hôn, Toà án quyết định giao con cho một bên trực tiếp nuôi căn cứ:",
+    options: [
+      "Quyền lợi mọi mặt của con",
+      "Nguyện vọng của con từ 7 tuổi trở lên",
+      "Xem xét nguyện vọng của con từ 7 tuổi trở lên và quyền lợi của con",
+      "Nguyện vọng của con"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nuôi con sau ly hôn."
+  },
+  {
+    stt: 354,
+    question: "A và B kết hôn năm 2015, chung sống được 2 năm thì A bị tâm thần. Mẹ của A có được yêu cầu giải quyết ly hôn giữa A và B hay không?",
+    options: [
+      "Không được",
+      "Được",
+      "Do thoả thuận giữa các bên",
+      "Được nếu các bên đồng ý"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quyền yêu cầu ly hôn."
+  },
+  {
+    stt: 355,
+    question: "Trường hợp nào chồng không có quyền yêu cầu ly hôn?",
+    options: [
+      "Vợ đang nuôi con dưới 12 tháng tuổi",
+      "Vợ đang mang thai",
+      "Vợ đang mang thai hoặc nuôi con dưới 12 tháng tuổi",
+      "Vợ bị hạn chế năng lực hành vi dân sự"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hạn chế quyền yêu cầu ly hôn."
+  },
+  {
+    stt: 356,
+    question: "Thời điểm chấm dứt quan hệ hôn nhân là khi nào?",
+    options: [
+      "Khi vợ chồng không còn chung sống",
+      "Khi vợ chồng ly thân",
+      "Khi bản án ly hôn có hiệu lực pháp luật",
+      "Khi vợ chồng ký vào Văn bản thỏa thuận ly hôn"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chấm dứt hôn nhân."
+  },
+  {
+    stt: 357,
+    question: "Hôn nhân giữa A, B chấm dứt khi nào?",
+    options: [
+      "Khi A hoặc B biệt tích.",
+      "Khi bản án ly hôn có hiệu lực pháp luật.",
+      "Khi một trong hai người bị mất tích.",
+      "Khi một trong hai người bị mất năng lực hành vi dân sự."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Chấm dứt hôn nhân."
+  },
+  {
+    stt: 358,
+    question: "Vợ chồng A, B đang sống tại căn nhà là tài sản riêng của A. Ngày 03/01/2017, A, B ly hôn, B gặp khó khăn về chỗ ở thì có được ở lại nhà A không?",
+    options: [
+      "Không được",
+      "Được, tối đa 03 tháng",
+      "Được, tối đa 06 tháng",
+      "Được, tối đa 12 tháng"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Quyền lưu cư của vợ hoặc chồng."
+  },
+  {
+    stt: 359,
+    question: "Toàn và Hạnh sống chung với nhau như vợ chồng từ 2010, có một con chung. Cho tới thời điểm hiện tại, hai người có phải là vợ chồng không?",
+    options: [
+      "Phải, vì đã có con chung với nhau.",
+      "Phải, vì đã chung sống 9 năm với nhau",
+      "Không phải vì chưa đăng ký kết hôn",
+      "Phải nếu gia đình hai bên đồng ý"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nam nữ chung sống không đăng ký kết hôn."
+  },
+  {
+    stt: 360,
+    question: "A và B chung sống với nhau như vợ chồng, có 1 con chung. Sau đó đi đăng ký kết hôn. Quan hệ hôn nhân giữa A,B được xác lập từ thời điểm nào?",
+    options: [
+      "Từ lúc cùng sống chung",
+      "Từ lúc có con",
+      "Từ lúc đăng ký kết hôn",
+      "Từ khi tổ chức lễ cưới"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Hôn nhân và gia đình 2014."
+  },
+  {
+    stt: 361,
+    question: "Ông X, bà Y kết hôn và sống với nhau trong căn nhà là tài sản chung của XY. Các hành động sau của ông X, hành động nào sai?",
+    options: [
+      "Tự ý bán nhà, không hỏi ý kiến bà Y.",
+      "Bán nhà sau khi hỏi ý kiến bà Y, hai vợ chồng cùng ký vào hợp đồng bán nhà",
+      "Thỏa thuận hợp đồng tặng cho tài sản với bà A",
+      "Chia tài sản với bà A"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Tài sản chung của vợ chồng."
+  },
+  {
+    stt: 362,
+    question: "Nam, nữ chung sống với nhau như vợ chồng mà không đăng ký kết hôn thì có quyền và nghĩa vụ với con chung hay không?",
+    options: [
+      "Không có nghĩa vụ với con chung",
+      "Có nghĩa vụ với con chung",
+      "Có quyền và nghĩa vụ đối với con chung",
+      "Có quyền và nghĩa vụ đối với con chung dưới 6 tuổi"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Hôn nhân và gia đình 2014."
+  },
+  {
+    stt: 363,
+    question: "Bà A vì tin bói toán nên ép con gái là B kết hôn với C. Hành vi của bà A vi phạm nguyên tắc nào sau đây:",
+    options: [
+      "Nguyên tắc một vợ, một chồng",
+      "Nguyên tắc tự nguyện khi kết hôn",
+      "Nguyên tắc bình đẳng giữa vợ và chồng",
+      "Nguyên tắc hôn nhân tiến bộ"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nguyên tắc kết hôn."
+  },
+  {
+    stt: 364,
+    question: "Ông A, bà B cấm con gái là C kết hôn với anh D do cho rằng hai gia đình không môn đăng hộ đối. Hành vi của ông bà A, B vi phạm:",
+    options: [
+      "Nguyên tắc một vợ, một chồng",
+      "Nguyên tắc tự nguyện khi kết hôn",
+      "Nguyên tắc bình đẳng giữa vợ và chồng",
+      "Nguyên tắc hôn nhân tiến bộ"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nguyên tắc kết hôn."
+  },
+  {
+    stt: 365,
+    question: "A, B là vợ chồng, trong thời gian chung sống mẹ của A tặng cho 2 vợ chồng một mảnh đất để làm ăn. Vậy mảnh đất đó là:",
+    options: [
+      "Tài sản riêng của A",
+      "Tài sản riêng của B",
+      "Tài sản chung của A, B",
+      "Tài sản của mẹ A"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Tài sản chung của vợ chồng."
+  },
+  {
+    stt: 366,
+    question: "A, B là vợ chồng, trong thời gian A,B sống ly thân, anh A có tìm hiểu và kết hôn với chị C. Sau đó anh đi công tác ở tỉnh khác, làm quen và chung sống như vợ chồng với chị D. Hành vi của anh A:",
+    options: [
+      "Vi phạm nguyên tắc tự nguyện khi kết hôn",
+      "Vi phạm nguyên tắc một vợ một chồng",
+      "Vi phạm nguyên tắc bình đẳng giữa vợ và chồng",
+      "Vi phạm nguyên tắc hôn nhân tiến bộ"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Nguyên tắc một vợ, một chồng."
+  },
+  {
+    stt: 367,
+    question: "A, B là vợ chồng. Sau 4 năm kết hôn, anh A có hành vi ngoại tình dẫn tới hôn nhân lâm vào tình trạng trầm trọng, chị B nộp đơn yêu cầu ly hôn. Khi chia tài sản chung của vợ chồng thì anh A có gặp bất lợi gì hay không?",
+    options: [
+      "Không vì theo nguyên tắc chia đôi tài sản chung",
+      "Không vì A, B đều đóng góp cho tài sản chung",
+      "Có vì anh A có lỗi do đã vi phạm nghĩa vụ người chồng",
+      "Không, vì chia theo công sức đóng góp"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chia tài sản khi ly hôn."
+  },
+  {
+    stt: 368,
+    question: "A và B là vợ chồng. Năm 2013 A,B làm thủ tục ly hôn, AB có con chung là cháu C (15 tháng). Cháu C sẽ do ai trực tiếp nuôi dưỡng?",
+    options: [
+      "Do anh A nuôi dưỡng",
+      "Do chị B nuôi dưỡng vì cháu C dưới 36 tháng tuổi",
+      "Do Tòa án quyết định",
+      "Xét điều kiện của hai bên"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Quyền nuôi con khi ly hôn."
+  },
+  {
+    stt: 369,
+    question: "A, B là người đồng giới, vậy AB có thể nhận cháu C làm con nuôi chung của hai người hay không?",
+    options: [
+      "Có thể nhận con nuôi chung vì A, B tự nguyện",
+      "Có thể nhận con nuôi chung vì A, B đủ tuổi",
+      "Không thể nhận con nuôi chung vì A, B không phải vợ chồng theo pháp luật",
+      "Không thể nhận nuôi con vì A và B là người cùng giới"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Nuôi con nuôi."
+  },
+  {
+    stt: 370,
+    question: "A và B chung sống với nhau như vợ chồng từ 2005. Tới 2010, ông A có quan hệ và kết hôn với C. Bà B liền nộp đơn yêu cầu Toà án huỷ kết hôn trái pháp luật giữa A và C vì ông B là người đang có vợ. Toà có chấp nhận yêu cầu của bà B hay không?",
+    options: [
+      "Có, vì ông B là người đang có vợ",
+      "Không vì ông B và bà A không phải vợ chồng hợp pháp",
+      "Có, vì cả 2 hoàn toàn tự nguyện chung sống",
+      "Không vì bà C đã có Giấy chứng nhận kết hôn"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hủy kết hôn trái pháp luật."
+  },
+  {
+    stt: 371,
+    question: "A muốn xin cháu B làm con nuôi. Vậy A cần hơn cháu B bao nhiêu tuổi:",
+    options: [
+      "15 tuổi trở lên",
+      "22 tuổi trở lên",
+      "20 tuổi trở lên",
+      "30 tuổi trở lên"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Điều kiện nhận nuôi con nuôi."
+  },
+  {
+    stt: 372,
+    question: "Cặp vợ chồng A, B muốn nhận cháu C làm con nuôi. Vậy độ tuổi của cháu C là:",
+    options: [
+      "Từ 18 tuổi trở xuống",
+      "Từ 21 tuổi trở xuống",
+      "Từ 15 tuổi trở xuống",
+      "Từ 17 tuổi trở xuống"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Điều kiện được nhận làm con nuôi."
+  },
+  {
+    stt: 373,
+    question: "Chị A kết hôn với anh B – người từng là bố nuôi của chị A. Vậy A,B có được phép kết hôn hay không?",
+    options: [
+      "Được phép kết hôn vì A,B hoàn toàn tự nguyện",
+      "Được phép kết hôn vì A,B đều đã đủ tuổi theo quy định",
+      "Không được phép kết hôn vì vi phạm trường hợp cấm kết hôn",
+      "Được kết hôn nếu cả hai chứng minh được không có quan hệ nuôi dưỡng"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Trường hợp cấm kết hôn."
+  },
+  {
+    stt: 374,
+    question: "Hợp đồng lao động có hiệu lực khi nào?",
+    options: [
+      "Hợp đồng lao động có hiệu lực kể từ ngày các bên giao kết, trừ trường hợp hai bên có thỏa thuận khác hoặc pháp luật có quy định khác.",
+      "Kể từ ngày hai bên thoả thuận.",
+      "Kể từ ngày người lao động bắt đầu làm việc.",
+      "Hợp đồng lao động có hiệu lực kể từ ngày các bên giao kết, trừ trường hợp hai bên có thỏa thuận khác hoặc pháp luật có quy định khác; Kể từ ngày hai bên thoả thuận; Kể từ ngày người lao động bắt đầu làm việc."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 375,
+    question: "Khi tạm thời chuyển người lao động làm việc khác so với hợp đồng lao động, người sử dụng lao động phải thông báo cho người lao động biết trước bao nhiêu ngày?",
+    options: [
+      "Ít nhất 03 ngày làm việc.",
+      "Ít nhất 05 ngày làm việc.",
+      "Ít nhất 07 ngày làm việc.",
+      "Ít nhất 10 ngày làm việc."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Bộ luật Lao động 2019."
+  },
+  {
+    stt: 376,
+    question: "Trong thời gian thử việc người lao động được trả lương như thế nào?",
+    options: [
+      "Mức lương cơ bản.",
+      "Mức lương do hai bên thỏa thuận.",
+      "Do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+      "Mức lương do hai bên thỏa thuận nhưng ít nhất phải bằng 85% tiền lương của công việc đó."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Tiền lương thử việc - BLLĐ 2019."
+  },
+  {
+    stt: 377,
+    question: "Theo quy định của Bộ luật Lao động 2019 thì Hợp đồng lao động là gì?",
+    options: [
+      "Sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.",
+      "Sự thỏa thuận giữa người lao động và người sử dụng lao động về tiền lương, tiền công trong quan hệ lao động.",
+      "Sự thỏa thuận giữa người lao động và người sử dụng lao động về công việc, tiền lương, thời giờ làm việc, thời giờ nghỉ ngơi và các quyền, nghĩa vụ khác trong quan hệ lao động.",
+      "Sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động."
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hợp đồng lao động - BLLĐ 2019."
+  },
+  {
+    stt: 378,
+    question: "Những hành vi nào sau đây người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động?",
+    options: [
+      "Yêu cầu người lao động phải đặt cọc tiền để đảm bảo cho việc giao kết hợp đồng, giữ chứng minh nhân dân, văn bằng chính của người lao động.",
+      "Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động.",
+      "Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động.",
+      "Yêu cầu người lao động phải đặt cọc tiền để đảm bảo cho việc giao kết hợp đồng, giữ chứng minh nhân dân, văn bằng chính của người lao động; Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động; Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hành vi bị nghiêm cấm - BLLĐ 2019."
+  },
+  {
+    stt: 379,
+    question: "Đối tượng điều chỉnh của Luật Hình sự là:",
+    options: [
+      "Quan hệ xã hội phát sinh khi có vi phạm pháp luật hình sự",
+      "Quan hệ phát sinh giữa Nhà nước và người phạm tội khi có tội phạm xảy ra",
+      "Quan hệ giữa người vi phạm luật hình sự và người bị hại",
+      "Quan hệ nhân thân và tài sản."
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Hình sự."
+  },
+  {
+    stt: 380,
+    question: "Độ tuổi tối thiểu chịu trách nhiệm hình sự là từ đủ:",
+    options: ["12 tuổi", "14 tuổi", "16 tuổi", "18 tuổi"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tuổi chịu trách nhiệm hình sự."
+  },
+  {
+    stt: 381,
+    question: "Chủ thể của tội phạm có thể là:",
+    options: [
+      "Cá nhân",
+      "Cá nhân và tổ chức",
+      "Cá nhân và pháp nhân thương mại",
+      "Công dân Việt Nam"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Chủ thể tội phạm."
+  },
+  {
+    stt: 382,
+    question: "Bộ luật hình sự phân loại tội phạm thành:",
+    options: ["3 loại", "4 loại", "5 loại", "6 loại"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại tội phạm."
+  },
+  {
+    stt: 383,
+    question: "Tùy theo mức độ phạm tội, tội phạm hình sự được chia thành các loại:",
+    options: [
+      "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+      "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng",
+      "Tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng",
+      "Tội phạm ít nghiêm trọng; tội phạm nghiêm trọng; tội phạm rất nghiêm trọng; tội phạm đặc biệt nghiêm trọng"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Phân loại tội phạm."
+  },
+  {
+    stt: 384,
+    question: "Tội phạm ít nghiêm trọng là tội phạm có mức phạt mà khung hình phạt cao nhất là:",
+    options: ["2 năm", "3 năm", "4 năm", "5 năm"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Phân loại tội phạm."
+  },
+  {
+    stt: 385,
+    question: "Tội phạm nghiêm trọng là tội phạm có mức phạt mà khung hình phạt cao nhất là:",
+    options: ["3 năm", "5 năm", "7 năm", "10 năm"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Phân loại tội phạm."
+  },
+  {
+    stt: 386,
+    question: "Tội phạm rất nghiêm trọng là tội phạm có mức phạt mà khung hình phạt cao nhất là:",
+    options: ["5 năm", "7 năm", "10 năm", "15 năm"],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Phân loại tội phạm."
+  },
+  {
+    stt: 387,
+    question: "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm ít nghiêm trọng là:",
+    options: ["3 năm", "5 năm", "7 năm", "10 năm"],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thời hiệu truy cứu trách nhiệm hình sự."
+  },
+  {
+    stt: 388,
+    question: "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm nghiêm trọng là:",
+    options: ["5 năm", "7 năm", "10 năm", "12 năm"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thời hiệu truy cứu trách nhiệm hình sự."
+  },
+  {
+    stt: 389,
+    question: "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm rất nghiêm trọng là:",
+    options: ["5 năm", "10 năm", "15 năm", "20 năm"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thời hiệu truy cứu trách nhiệm hình sự."
+  },
+  {
+    stt: 390,
+    question: "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm đặc biệt nghiêm trọng là:",
+    options: ["10 năm", "15 năm", "20 năm", "25 năm"],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Thời hiệu truy cứu trách nhiệm hình sự."
+  },
+  {
+    stt: 391,
+    question: "Chế định “Hình phạt” thuộc ngành luật nào:",
+    options: [
+      "Ngành luật lao động",
+      "Ngành luật hành chính",
+      "Ngành luật hình sự",
+      "Ngành luật tố tụng hình sự"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Hình sự."
+  },
+  {
+    stt: 392,
+    question: "Luật hình sự quy định bao nhiêu trường hợp loại trừ trách nhiệm hình sự:",
+    options: [
+      "5 trường hợp",
+      "6 trường hợp",
+      "7 trường hợp",
+      "8 trường hợp"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Loại trừ trách nhiệm hình sự."
+  },
+  {
+    stt: 393,
+    question: "Nguyên tắc áp dụng hình phạt chính và hình phạt bổ sung trong pháp luật hình sự và pháp luật hành chính là:",
+    options: [
+      "Có thể áp dụng một lúc nhiều hình phạt chính và nhiều hình phạt bổ sung",
+      "Có thể áp dụng một lúc được nhiều hình phạt chính, và chỉ áp dụng được một hình phạt bổ sung",
+      "Chỉ có thể áp dụng được một hình phạt chính và một hình phạt bổ sung",
+      "Chỉ có thể áp dụng được một hình phạt chính, và áp dụng được nhiều hình phạt bổ sung"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Nguyên tắc áp dụng hình phạt."
+  },
+  {
+    stt: 394,
+    question: "Số lượng các hình phạt trong trách nhiệm hình sự đối với cá nhân:",
+    options: [
+      "Có 10 hình phạt chính và 10 hình phạt bổ sung",
+      "Có 9 hình phạt chính và 9 hình phạt bổ sung",
+      "Có 8 hình phạt chính và 8 hình phạt bổ sung",
+      "Có 7 hình phạt chính và 7 hình phạt bổ sung"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống hình phạt."
+  },
+  {
+    stt: 395,
+    question: "Hình thức xử lý nào sau đây không phải là hình phạt theo Bộ luật Hình sự?",
+    options: [
+      "Tù có thời hạn",
+      "Cải tạo không giam giữ",
+      "Tù chung thân",
+      "Bồi thường thiệt hại."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống hình phạt."
+  },
+  {
+    stt: 396,
+    question: "Trong các hình phạt của trách nhiệm hình sự....",
+    options: [
+      "Phạt tiền là hình phạt chính",
+      "Phạt tiền là hình phạt bổ sung",
+      "Phạt tiền vừa là hình thức xử phạt chính vừa là hình thức xử phạt bổ sung",
+      "Không có hình phạt tiền"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình phạt tiền."
+  },
+  {
+    stt: 397,
+    question: "Trong các hình phạt của trách nhiệm hình sự:",
+    options: [
+      "Trục xuất là hình phạt chính",
+      "Trục xuất là hình phạt bổ sung",
+      "Trục xuất vừa là hình thức xử phạt chính vừa là hình thức xử phạt bổ sung",
+      "Trục xuất không phải là hình phạt trong luật hình sự"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Hình phạt trục xuất."
+  },
+  {
+    stt: 398,
+    question: "Hình phạt tịch thu tài sản:",
+    options: [
+      "Là hình phạt chính",
+      "Là hình phạt bổ sung",
+      "Vừa là hình phạt chính, vừa là hình phạt bổ sung.",
+      "Không phải là hình phạt"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hình phạt bổ sung."
+  },
+  {
+    stt: 399,
+    question: "Hình phạt cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định:",
+    options: [
+      "Là hình phạt chính",
+      "Là hình phạt bổ sung",
+      "Vừa là hình phạt chính, vừa là hình phạt bổ sung",
+      "Không phải là hình phạt"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hình phạt bổ sung."
+  },
+  {
+    stt: 400,
+    question: "Trong các hình phạt của trách nhiệm hình sự:",
+    options: [
+      "Cải tạo không giam giữ chính là án phạt tù treo",
+      "Cải tạo không giam giữ chính là hình phạt cảnh cáo",
+      "Cải tạo không giam giữ chính là án treo, Cải tạo không giam giữ chính là hình phạt cảnh cáo.",
+      "Không có hình phạt cải tạo không giam giữ."
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hệ thống hình phạt."
+  },
+  {
+    stt: 401,
+    question: "Hình phạt nào không áp dụng đối với pháp nhân thương mại?",
+    options: [
+      "Phạt tiền",
+      "Đình chỉ hoạt động",
+      "Cấm kinh doanh, cấm hoạt động",
+      "Tù có thời hạn"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Pháp nhân thương mại phạm tội."
+  },
+  {
+    stt: 402,
+    question: "Biện pháp bắt buộc chữa bệnh là một biện pháp thuộc trường hợp:",
+    options: [
+      "Hình phạt chính",
+      "Hình phạt bổ sung",
+      "Biện pháp tư pháp",
+      "Xử phạt hành chính"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Biện pháp tư pháp."
+  },
+  {
+    stt: 403,
+    question: "Hình phạt tử hình không áp dụng cho:",
+    options: [
+      "Người dưới 18 tuổi",
+      "Người từ đủ 75 tuổi",
+      "Phụ nữ có thai, phụ nữ nuôi con dưới 36 tháng tuổi",
+      "Người dưới 18 tuổi, từ đủ 75 tuổi trở lên, phụ nữ có thai hoặc nuôi con dưới 36 tháng tuổi"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Hình phạt tử hình."
+  },
+  {
+    stt: 404,
+    question: "Trục xuất là hình phạt chỉ áp dụng với:",
+    options: [
+      "Người nước ngoài",
+      "Người không có quốc tịch",
+      "Công dân Việt Nam",
+      "Người nước ngoài và người không có quốc tịch"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hình phạt trục xuất."
+  },
+  {
+    stt: 405,
+    question: "Văn bản pháp luật nào sau đây quy định về trình tự, thủ tục giải quyết vụ án hình sự?",
+    options: [
+      "Bộ luật Hình sự",
+      "Bộ luật tố tụng hình sự",
+      "Bộ luật Dân sự",
+      "Bộ luật Tố tụng hành chính"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Tố tụng hình sự."
+  },
+  {
+    stt: 406,
+    question: "Theo Bộ luật Tố tụng hình sự, cơ quan nào có thẩm quyền khởi tố vụ án hình sự?",
+    options: [
+      "Cơ quan điều tra",
+      "Viện kiểm sát",
+      "Hội đồng xét xử",
+      "Cơ quan điều tra, Viện kiểm sát và Hội đồng xét xử"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Tố tụng hình sự."
+  },
+  {
+    stt: 407,
+    question: "Nguyên tắc nào sau đây thuộc nguyên tắc cơ bản của Luật Tố tụng hình sự?",
+    options: [
+      "Suy đoán vô tội",
+      "Tranh tụng trong xét xử được bảo đảm",
+      "Không ai bị coi là có tội khi chưa có bản án kết tội của Tòa án",
+      "Tất cả các đáp án trên"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Nguyên tắc tố tụng hình sự."
+  },
+  {
+    stt: 408,
+    question: "Người bào chữa trong vụ án hình sự có thể là:",
+    options: [
+      "Luật sư",
+      "Người đại diện của người bị buộc tội",
+      "Bào chữa viên nhân dân, luật sư, người đại diện hoặc người thân thích của người bị buộc tội",
+      "Chỉ có luật sư"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Người bào chữa."
+  },
+  {
+    stt: 409,
+    question: "Thời hạn tạm giam để điều tra đối với tội phạm ít nghiêm trọng là:",
+    options: [
+      "Không quá 01 tháng",
+      "Không quá 03 tháng",
+      "Không quá 02 tháng",
+      "Không quá 04 tháng"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Biện pháp ngăn chặn."
+  },
+  {
+    stt: 410,
+    question: "Cơ quan nào có quyền ra lệnh bắt bị can, bị cáo để tạm giam?",
+    options: [
+      "Chủ tịch UBND",
+      "Cơ quan điều tra, Viện kiểm sát, Tòa án (theo thẩm quyền)",
+      "Công an xã",
+      "Thanh tra nhà nước"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tố tụng hình sự."
+  },
+  {
+    stt: 411,
+    question: "Chế định 'Khiếu nại, tố cáo' thuộc phạm vi điều chỉnh chủ yếu của:",
+    options: [
+      "Luật Khiếu nại, Luật Tố cáo và Luật Hành chính",
+      "Luật Dân sự",
+      "Luật Lao động",
+      "Luật Thương mại"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Khiếu nại, tố cáo."
+  },
+  {
+    stt: 412,
+    question: "Thời hiệu khiếu nại quyết định hành chính, hành vi hành chính là:",
+    options: [
+      "30 ngày",
+      "90 ngày kể từ ngày nhận được hoặc biết được quyết định, hành vi đó",
+      "60 ngày",
+      "180 ngày"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Khiếu nại."
+  },
+  {
+    stt: 413,
+    question: "Sự khác nhau cơ bản giữa khiếu nại và tố cáo là:",
+    options: [
+      "Khiếu nại áp dụng cho cá nhân, tố cáo cho tổ chức",
+      "Khiếu nại không có thời hiệu, tố cáo có thời hiệu",
+      "Khiếu nại nhằm bảo vệ quyền, lợi ích hợp pháp của mình; tố cáo nhằm báo cho cơ quan có thẩm quyền về hành vi vi phạm pháp luật",
+      "Không có sự khác nhau"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Khiếu nại và tố cáo."
+  },
+  {
+    stt: 414,
+    question: "Luật Phòng, chống tham nhũng quy định hành vi nào sau đây là tham nhũng?",
+    options: [
+      "Chậm trễ giải quyết hồ sơ do quá tải",
+      "Nhầm lẫn tính toán thuế",
+      "Nhận hối lộ, tham ô tài sản, lợi dụng chức vụ quyền hạn vì vụ lợi",
+      "Đình công trái pháp luật"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Phòng, chống tham nhũng."
+  },
+  {
+    stt: 415,
+    question: "Cơ quan nào có thẩm quyền giải quyết khiếu nại lần đầu đối với quyết định hành chính của Chủ tịch UBND cấp huyện?",
+    options: [
+      "Chủ tịch UBND cấp tỉnh",
+      "Chủ tịch UBND cấp huyện đó",
+      "Thanh tra Chính phủ",
+      "Tòa án nhân dân cấp huyện"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Giải quyết khiếu nại."
+  },
+  {
+    stt: 416,
+    question: "Người tố cáo có quyền được:",
+    options: [
+      "Tự ý công khai danh tính người bị tố cáo",
+      "Nhận thưởng mọi trường hợp",
+      "Giữ bí mật họ tên, địa chỉ, bút tích và được bảo vệ khi có nguy cơ bị trả thù",
+      "Miễn mọi trách nhiệm pháp lý nếu tố cáo sai sự thật có chủ đích"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Tố cáo."
+  },
+  {
+    stt: 417,
+    question: "Luật Đất đai Việt Nam xác định đất đai thuộc sở hữu:",
+    options: [
+      "Tư nhân",
+      "Toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý",
+      "Tập thể",
+      "Hỗn hợp"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Đất đai."
+  },
+  {
+    stt: 418,
+    question: "Người sử dụng đất có các quyền cơ bản nào sau đây?",
+    options: [
+      "Chuyển đổi, chuyển nhượng",
+      "Cho thuê, cho thuê lại, thừa kế, tặng cho",
+      "Thế chấp, góp vốn",
+      "Tất cả các quyền trên (nếu đáp ứng điều kiện luật định)"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quyền của người sử dụng đất."
+  },
+  {
+    stt: 419,
+    question: "Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất do ai cấp?",
+    options: [
+      "Văn phòng công chứng",
+      "Ngân hàng",
+      "Hội đồng nhân dân",
+      "Cơ quan nhà nước có thẩm quyền theo quy định của pháp luật"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Pháp luật đất đai."
+  },
+  {
+    stt: 420,
+    question: "Tranh chấp đất đai mà đương sự có Giấy chứng nhận hoặc có một trong các loại giấy tờ quy định thuộc thẩm quyền giải quyết của:",
+    options: [
+      "UBND cấp xã",
+      "Tòa án nhân dân (sau khi đã qua hòa giải tại UBND cấp xã không thành)",
+      "Viện kiểm sát",
+      "Phòng Tài nguyên và Môi trường"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Giải quyết tranh chấp đất đai."
+  },
+  {
+    stt: 421,
+    question: "Hành vi tự ý chuyển mục đích sử dụng đất nông nghiệp sang đất phi nông nghiệp mà không được phép là:",
+    options: [
+      "Vi phạm pháp luật đất đai",
+      "Giao dịch dân sự hợp pháp",
+      "Quyền tự do kinh doanh",
+      "Không bị xử lý"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Vi phạm pháp luật đất đai."
+  },
+  {
+    stt: 422,
+    question: "Luật Bảo vệ môi trường quy định nguyên tắc nào là trọng tâm?",
+    options: [
+      "Phát triển kinh tế bằng mọi giá",
+      "Ưu tiên xử lý sau khi gây ô nhiễm",
+      "Phòng ngừa là chính; người gây ô nhiễm phải trả tiền, khắc phục hậu quả",
+      "Miễn trách nhiệm cho doanh nghiệp nhỏ"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Bảo vệ môi trường."
+  },
+  {
+    stt: 423,
+    question: "Đánh giá tác động môi trường (ĐTM) nhằm mục đích:",
+    options: [
+      "Tăng thủ tục hành chính",
+      "Thay thế giấy phép kinh doanh",
+      "Hợp thức hóa dự án sai phạm",
+      "Nhận diện, dự báo tác động môi trường xấu và đề xuất biện pháp giảm thiểu trước khi vận hành"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bảo vệ môi trường."
+  },
+  {
+    stt: 424,
+    question: "Tổ chức, cá nhân xả chất thải vượt quy chuẩn kỹ thuật môi trường có thể bị:",
+    options: [
+      "Xử phạt vi phạm hành chính",
+      "Buộc khắc phục hậu quả, đình chỉ hoạt động",
+      "Truy cứu trách nhiệm hình sự (nếu đủ yếu tố cấu thành tội phạm)",
+      "Tất cả các hình thức trên"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Trách nhiệm về môi trường."
+  },
+  {
+    stt: 425,
+    question: "Luật Doanh nghiệp quy định loại hình doanh nghiệp nào sau đây có tư cách pháp nhân?",
+    options: [
+      "Doanh nghiệp tư nhân",
+      "Hộ kinh doanh",
+      "Công ty TNHH, Công ty cổ phần, Công ty hợp danh",
+      "Tất cả các loại hình trên"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Luật Doanh nghiệp."
+  },
+  {
+    stt: 426,
+    question: "Đặc điểm nổi bật của Doanh nghiệp tư nhân là:",
+    options: [
+      "Có tư cách pháp nhân",
+      "Được phát hành cổ phiếu",
+      "Do một cá nhân làm chủ và chịu trách nhiệm bằng toàn bộ tài sản của mình",
+      "Có tối thiểu 3 thành viên"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Doanh nghiệp tư nhân."
+  },
+  {
+    stt: 427,
+    question: "Thành viên Công ty trách nhiệm hữu hạn chịu trách nhiệm về các khoản nợ và nghĩa vụ tài sản của doanh nghiệp trong phạm vi:",
+    options: [
+      "Toàn bộ tài sản cá nhân",
+      "Số vốn đã góp vào doanh nghiệp",
+      "Gấp đôi vốn điều lệ",
+      "Không chịu trách nhiệm"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Công ty TNHH."
+  },
+  {
+    stt: 428,
+    question: "Vốn điều lệ của Công ty cổ phần được chia thành các phần bằng nhau gọi là:",
+    options: [
+      "Trái phiếu",
+      "Phần vốn góp",
+      "Chứng chỉ quỹ",
+      "Cổ phần"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Công ty cổ phần."
+  },
+  {
+    stt: 429,
+    question: "Cơ quan quản lý nhà nước thực hiện đăng ký doanh nghiệp là:",
+    options: [
+      "Tòa án nhân dân",
+      "Cục Thuế",
+      "Ngân hàng Nhà nước",
+      "Cơ quan đăng ký kinh doanh thuộc Sở Kế hoạch và Đầu tư (theo thẩm quyền)"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Đăng ký doanh nghiệp."
+  },
+  {
+    stt: 430,
+    question: "Hành vi cạnh tranh không lành mạnh bị pháp luật cấm bao gồm:",
+    options: [
+      "Gièm pha doanh nghiệp khác, xâm phạm thông tin bí mật trong kinh doanh, lôi kéo khách hàng bất chính",
+      "Giảm giá khuyến mại đúng quy định",
+      "Cải tiến chất lượng sản phẩm",
+      "Quảng cáo trung thực"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Luật Cạnh tranh."
+  },
+  {
+    stt: 431,
+    question: "Tài sản trí tuệ gồm hai nhóm lớn là:",
+    options: [
+      "Bản quyền và thương mại",
+      "Quyền tác giả (và quyền liên quan), quyền sở hữu công nghiệp, quyền đối với giống cây trồng",
+      "Sáng chế và nhãn hiệu",
+      "Bí mật kinh doanh và tên miền"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Luật Sở hữu trí tuệ."
+  },
+  {
+    stt: 432,
+    question: "Quyền tác giả phát sinh kể từ khi nào?",
+    options: [
+      "Tác phẩm được sáng tạo và thể hiện dưới một hình thức vật chất nhất định (không phụ thuộc đăng ký)",
+      "Được cấp văn bằng bảo hộ",
+      "Được công bố trên báo chí",
+      "Sau 01 năm sáng tác"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Quyền tác giả."
+  },
+  {
+    stt: 433,
+    question: "Đối tượng nào sau đây thuộc quyền sở hữu công nghiệp?",
+    options: [
+      "Bài hát, tiểu thuyết",
+      "Sáng chế, kiểu dáng công nghiệp, nhãn hiệu, chỉ dẫn địa lý",
+      "Bài giảng, tranh vẽ",
+      "Chương trình truyền hình"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Sở hữu công nghiệp."
+  },
+  {
+    stt: 434,
+    question: "Hành vi sao chép, phân phối tác phẩm mà không xin phép chủ sở hữu quyền tác giả có thể dẫn đến:",
+    options: [
+      "Biện pháp dân sự (buộc chấm dứt, bồi thường thiệt hại)",
+      "Xử phạt vi phạm hành chính",
+      "Truy cứu trách nhiệm hình sự (nếu quy mô thương mại/nghiêm trọng)",
+      "Tất cả các chế tài trên"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Xâm phạm quyền SHTT."
+  },
+  {
+    stt: 435,
+    question: "Thuế là khoản thu bắt buộc của Nhà nước nhằm:",
+    options: [
+      "Đầu tư chứng khoán cho cá nhân",
+      "Tài trợ cho doanh nghiệp tư nhân",
+      "Động viên nguồn lực tài chính vào ngân sách nhà nước để chi tiêu công",
+      "Thay thế hoàn toàn phí dịch vụ"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Pháp luật thuế."
+  },
+  {
+    stt: 436,
+    question: "Thuế giá trị gia tăng (GTGT) là loại thuế:",
+    options: [
+      "Thuế trực thu",
+      "Thuế gián thu tính trên giá trị tăng thêm của hàng hóa, dịch vụ",
+      "Thuế tài sản",
+      "Thuế xuất nhập khẩu"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thuế GTGT."
+  },
+  {
+    stt: 437,
+    question: "Hành vi trốn thuế với số tiền lớn hoặc đã bị xử phạt vi phạm hành chính về hành vi trốn thuế có thể bị:",
+    options: [
+      "Nhắc nhở",
+      "Miễn thuế",
+      "Gia hạn nộp thuế vô thời hạn",
+      "Truy cứu trách nhiệm hình sự theo Bộ luật Hình sự"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Quản lý thuế."
+  },
+  {
+    stt: 438,
+    question: "Chủ thể nào có nghĩa vụ kê khai, nộp thuế theo quy định?",
+    options: [
+      "Doanh nghiệp",
+      "Hộ kinh doanh, cá nhân kinh doanh",
+      "Cá nhân có thu nhập chịu thuế (như TNCN)",
+      "Tất cả các chủ thể thuộc diện chịu thuế theo luật"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Nghĩa vụ thuế."
+  },
+  {
+    stt: 439,
+    question: "Luật An ninh mạng nhằm mục đích:",
+    options: [
+      "Hạn chế truy cập internet hợp pháp của công dân",
+      "Thay thế Luật Dân sự",
+      "Bảo vệ an ninh quốc gia và trật tự, an toàn xã hội trên không gian mạng; bảo vệ quyền, lợi ích hợp pháp của tổ chức, cá nhân",
+      "Chỉ áp dụng cho cơ quan báo chí"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "An ninh mạng."
+  },
+  {
+    stt: 440,
+    question: "Hành vi nào sau đây bị nghiêm cấm trên không gian mạng?",
+    options: [
+      "Phát tán mã độc, tấn công hạ tầng thông tin quan trọng",
+      "Chiếm đoạt tài khoản, lừa đảo qua mạng",
+      "Xúc phạm nghiêm trọng danh dự, nhân phẩm, vu khống người khác",
+      "Tất cả các hành vi trên"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "An toàn thông tin."
+  },
+  {
+    stt: 441,
+    question: "Khi phát hiện thông tin giả mạo, lừa đảo trên mạng xã hội, công dân nên:",
+    options: [
+      "Chia sẻ tiếp để cảnh báo không kiểm chứng",
+      "Cung cấp mã OTP cho người tự xưng cơ quan chức năng",
+      "Chuyển tiền xác minh",
+      "Không tương tác, lưu bằng chứng và báo cáo cho nền tảng / cơ quan công an"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Kỹ năng pháp lý số."
+  },
+  {
+    stt: 442,
+    question: "Nguyên tắc 'Pháp chế xã hội chủ nghĩa' đòi hỏi:",
+    options: [
+      "Cơ quan nhà nước được làm trái luật nếu vì mục tiêu nhanh gọn",
+      "Mọi cơ quan, tổ chức, cá nhân đều phải tôn trọng và chấp hành Hiến pháp, pháp luật",
+      "Chỉ người dân phải tuân thủ pháp luật",
+      "Ưu tiên tập quán địa phương hơn Hiến pháp"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Pháp chế XHCN."
+  },
+  {
+    stt: 443,
+    question: "Văn bản quy phạm pháp luật có hiệu lực hồi tố chỉ được áp dụng trong trường hợp:",
+    options: [
+      "Bất kỳ trường hợp nào do cơ quan soạn thảo quyết định",
+      "Thật cần thiết để bảo vệ lợi ích chung của xã hội, thực hiện các quyền, lợi ích của tổ chức, cá nhân được quy định trong luật",
+      "Làm tăng nặng trách nhiệm pháp lý cho hành vi đã xảy ra trước đó",
+      "Không bao giờ có hiệu lực hồi tố"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Hiệu lực của VBQPPL."
+  },
+  {
+    stt: 444,
+    question: "Khi các văn bản quy phạm pháp luật có quy định khác nhau về cùng một vấn đề thì áp dụng:",
+    options: [
+      "Văn bản có hình thức thấp hơn",
+      "Văn bản ban hành cũ nhất",
+      "Văn bản do địa phương ban hành",
+      "Văn bản có hiệu lực pháp lý cao hơn"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Áp dụng VBQPPL."
+  },
+  {
+    stt: 445,
+    question: "Công chứng hợp đồng, giao dịch nhằm mục đích:",
+    options: [
+      "Thay thế Tòa án giải quyết tranh chấp",
+      "Miễn nghĩa vụ thuế cho các bên",
+      "Xác nhận tính hợp pháp của hợp đồng",
+      "Chứng nhận tính xác thực, tính hợp pháp của hợp đồng, giao dịch và giá trị chứng cứ, pháp lý theo luật"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Công chứng, chứng thực."
+  },
+  {
+    stt: 446,
+    question: "Bản án, quyết định của Tòa án đã có hiệu lực pháp luật có giá trị:",
+    options: [
+      "Chỉ mang tính tham khảo",
+      "Bắt buộc thi hành đối với các cơ quan, tổ chức, cá nhân; phải được tôn trọng",
+      "Có thể tự ý sửa đổi bởi UBND cấp xã",
+      "Hết hiệu lực sau 30 ngày"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Thi hành án."
+  },
+  {
+    stt: 447,
+    question: "Hòa giải ở cơ sở có ý nghĩa chủ yếu là:",
+    options: [
+      "Giải quyết các mâu thuẫn, tranh chấp nhỏ trong cộng đồng, giữ gìn đoàn kết, giảm tải cho Tòa án",
+      "Ra bản án cưỡng chế thi hành",
+      "Xử lý tội phạm đặc biệt nghiêm trọng",
+      "Thay thế đăng ký hộ tịch"
+    ],
+    answer: 0,
+    explanation: "Đáp án theo tài liệu PDF: A.",
+    theory: "Hòa giải cơ sở."
+  },
+  {
+    stt: 448,
+    question: "Trách nhiệm bồi thường thiệt hại do người thi hành công vụ gây ra thuộc phạm vi điều chỉnh của:",
+    options: [
+      "Luật Hôn nhân và gia đình",
+      "Luật Lao động",
+      "Luật Ngân sách nhà nước",
+      "Luật Trách nhiệm bồi thường của Nhà nước"
+    ],
+    answer: 3,
+    explanation: "Đáp án theo tài liệu PDF: D.",
+    theory: "Bồi thường nhà nước."
+  },
+  {
+    stt: 449,
+    question: "Mục tiêu cốt lõi của việc học tập môn Pháp luật đại cương là:",
+    options: [
+      "Học vẹt số điều luật",
+      "Hiểu tư duy pháp lý, quyền – nghĩa vụ công dân và biết vận dụng pháp luật vào đời sống, nghề nghiệp",
+      "Thay thế chứng chỉ hành nghề luật sư",
+      "Chỉ để đối phó kiểm tra"
+    ],
+    answer: 1,
+    explanation: "Đáp án theo tài liệu PDF: B.",
+    theory: "Tổng kết môn học."
+  },
+  {
+    stt: 450,
+    question: "Khi xảy ra tranh chấp hợp đồng dân sự, phương thức giải quyết nào thể hiện tính tự nguyện, linh hoạt cao nhất?",
+    options: [
+      "Khởi kiện tại Tòa án",
+      "Cưỡng chế hành chính",
+      "Thương lượng / hòa giải giữa các bên",
+      "Tố cáo lên cơ quan điều tra"
+    ],
+    answer: 2,
+    explanation: "Đáp án theo tài liệu PDF: C.",
+    theory: "Giải quyết tranh chấp."
   }
 ];
 

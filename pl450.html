@@ -53,6 +53,7 @@
     <div class="max-w-md mx-auto px-3 pb-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar whitespace-nowrap">
       <button id="btnAutoNext" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 bg-white text-slate-700">Tự qua câu</button>
       <button id="btnExamModal" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-indigo-200 bg-indigo-50 text-indigo-700">Tạo đề</button>
+      <button id="btnResetQuiz" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-rose-200 bg-rose-50 text-rose-700 active:scale-95">Làm lại</button>
       <button id="btnSuddenDeath" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 bg-white text-slate-700">Cực đoan</button>
       <button id="btnShuffle" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 bg-white text-slate-700">Xáo đáp án</button>
       <button id="btnBackReview" class="hidden px-2.5 py-1.5 rounded-lg text-xs font-medium border border-emerald-200 bg-emerald-50 text-emerald-700">Về ôn tập</button>
@@ -125,8 +126,20 @@
     </div>
   </div>
 
+  <!-- Modal xác nhận làm lại đề -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-white rounded-2xl p-4 space-y-3 shadow-xl">
+      <h2 class="text-base font-bold text-slate-900">Làm lại đề hiện tại?</h2>
+      <p class="text-xs text-slate-600 leading-relaxed" id="resetModalDesc">Toàn bộ đáp án đã chọn trong phiên này sẽ bị xóa và quay về câu 1.</p>
+      <div class="flex gap-2 pt-1">
+        <button id="btnCancelReset" class="flex-1 py-2 rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold">Hủy</button>
+        <button id="btnConfirmReset" class="flex-1 py-2 rounded-xl bg-rose-600 text-white text-sm font-semibold">Làm lại</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Nạp ngân hàng câu hỏi tách riêng -->
-  <script src="data.js"></script>
+  <script src="questions.js"></script>
   <script>
     const STORAGE_KEY = 'quiz_pldc_450_split_state_v1';
     const LETTERS = ['A', 'B', 'C', 'D'];
@@ -415,6 +428,31 @@
     document.getElementById('btnBackReview').onclick = backReview;
     document.getElementById('btnSummaryReview').onclick = backReview;
     document.getElementById('btnRetryExam').onclick = () => modal.classList.remove('hidden');
+
+    const resetModal = document.getElementById('resetModal');
+    document.getElementById('btnResetQuiz').onclick = () => {
+      document.getElementById('resetModalDesc').textContent =
+        state.mode === 'exam'
+          ? 'Toàn bộ đáp án bài thi thử hiện tại sẽ bị xóa, thời gian đếm lại từ 00:00 và quay về câu 1.'
+          : 'Toàn bộ đáp án đã làm trong chế độ ôn tập sẽ bị xóa và quay về câu 1.';
+      resetModal.classList.remove('hidden');
+    };
+    document.getElementById('btnCancelReset').onclick = () => resetModal.classList.add('hidden');
+    document.getElementById('btnConfirmReset').onclick = () => {
+      if (state.mode === 'exam' && state.exam) {
+        state.exam.answers = {};
+        state.exam.currentIndex = 0;
+        state.exam.finished = false;
+        state.exam.startTime = Date.now();
+        document.getElementById('qTimer').textContent = '00:00';
+      } else {
+        state.answers = {};
+        state.currentIndex = 0;
+      }
+      resetModal.classList.add('hidden');
+      saveState();
+      render();
+    };
 
     timerInterval = setInterval(() => {
       if (state.mode === 'exam' && state.exam && !state.exam.finished) {

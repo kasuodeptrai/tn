@@ -1642,8 +1642,8 @@ const QUESTION_BANK = [
       "Nghị định"
     ],
     answer: 3,
-    flag: "Đã cập nhật đáp án A theo đối chiếu PDF gốc (lưu ý: theo Luật Ban hành VBQPPL, Chính phủ chỉ ban hành Nghị định).",
-    explanation: "Đáp án theo tài liệu PDF gốc: A.",
+    flag: "Đã cập nhật đáp án D theo đối chiếu PDF gốc (lưu ý: theo Luật Ban hành VBQPPL, Chính phủ chỉ ban hành Nghị định).",
+    explanation: "Đáp án theo tài liệu PDF gốc: D.",
     theory: "Văn bản quy phạm pháp luật."
   },
   {
